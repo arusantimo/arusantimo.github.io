@@ -9,26 +9,41 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-11-30T06:04:36+00:00",
+    "generatedAt": "2026-11-30T08:35:15+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 15,
     "topRecommendations": [
       {
         "strategy": "pullback",
         "scoreScope": "pullback",
         "name": "현대차",
         "code": "005380",
-        "score": 10.7,
-        "signalScore": 10.7,
-        "strictScore": 10.7,
+        "score": 11.4,
+        "signalScore": 11.4,
+        "strictScore": 11.4,
         "scoreMax": 13.0,
         "grade": "S",
-        "gradeScore": 8.6,
+        "gradeScore": 9.1,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, G2, G3)",
         "entryEligible": false,
-        "currentPrice": 280000
+        "currentPrice": 281000
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "삼성전자",
+        "code": "005930",
+        "score": 9.0,
+        "signalScore": 9.0,
+        "strictScore": 9.0,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 7.2,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G2, G3)",
+        "entryEligible": false,
+        "currentPrice": 190900
       },
       {
         "strategy": "pullback",
@@ -43,22 +58,22 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.2,
         "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G2, G3)",
         "entryEligible": false,
-        "currentPrice": 913000
+        "currentPrice": 914000
       },
       {
-        "strategy": "pullback",
-        "scoreScope": "pullback",
-        "name": "주성엔지니어링",
-        "code": "036930",
-        "score": 9.0,
-        "signalScore": 9.0,
-        "strictScore": 9.0,
-        "scoreMax": 13.0,
-        "grade": "A",
-        "gradeScore": 7.2,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G2, G3, G13)",
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "NAVER",
+        "code": "035420",
+        "score": 8.1,
+        "signalScore": 8.1,
+        "strictScore": 8.1,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.8,
+        "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 165500
+        "currentPrice": 164100
       },
       {
         "strategy": "accumulation",
@@ -74,21 +89,6 @@ window.JONGGA_HISTORY_INDEX = [
         "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
         "entryEligible": false,
         "currentPrice": 303000
-      },
-      {
-        "strategy": "accumulation",
-        "scoreScope": "accumulation",
-        "name": "삼성전자",
-        "code": "005930",
-        "score": 6.8,
-        "signalScore": 6.8,
-        "strictScore": 6.8,
-        "scoreMax": 14.0,
-        "grade": "B",
-        "gradeScore": 5.7,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
-        "entryEligible": false,
-        "currentPrice": 187700
       },
       {
         "strategy": "accumulation",
@@ -119,6 +119,36 @@ window.JONGGA_HISTORY_INDEX = [
         "statusLabel": "매매금지",
         "entryEligible": false,
         "currentPrice": 167300
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "삼성전자",
+        "code": "005930",
+        "score": 5.2,
+        "signalScore": 5.2,
+        "strictScore": 5.2,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 7.4,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 190900
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "삼성SDI",
+        "code": "006400",
+        "score": 5.2,
+        "signalScore": 5.2,
+        "strictScore": 5.2,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 7.4,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 470500
       }
     ],
     "blacklist": [
