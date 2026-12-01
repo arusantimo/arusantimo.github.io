@@ -9,12 +9,42 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-01T06:05:17+00:00",
+    "generatedAt": "2026-12-01T08:34:54+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 15,
     "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "현대차",
+        "code": "005380",
+        "score": 10.7,
+        "signalScore": 10.7,
+        "strictScore": 10.7,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 8.6,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, G2, G3, G13)",
+        "entryEligible": false,
+        "currentPrice": 279000
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "삼성전기",
+        "code": "009150",
+        "score": 9.0,
+        "signalScore": 9.0,
+        "strictScore": 9.0,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 7.2,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G2, G3)",
+        "entryEligible": false,
+        "currentPrice": 942000
+      },
       {
         "strategy": "pullback",
         "scoreScope": "pullback",
@@ -33,8 +63,23 @@ window.JONGGA_HISTORY_INDEX = [
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
-        "name": "SK스퀘어",
-        "code": "402340",
+        "name": "엑스게이트",
+        "code": "356680",
+        "score": 6.1,
+        "signalScore": 6.1,
+        "strictScore": 6.1,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 8.7,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 19660
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "원익홀딩스",
+        "code": "030530",
         "score": 5.2,
         "signalScore": 5.2,
         "strictScore": 5.2,
@@ -43,7 +88,22 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.4,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 805000
+        "currentPrice": 33300
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "에이피알",
+        "code": "278470",
+        "score": 5.2,
+        "signalScore": 5.2,
+        "strictScore": 5.2,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 7.4,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 327000
       }
     ],
     "blacklist": [
@@ -55,18 +115,6 @@ window.JONGGA_HISTORY_INDEX = [
         ],
         "sources": [
           "kind"
-        ],
-        "status": "confirmed"
-      },
-      {
-        "code": "277810",
-        "name": "레인보우로보틱스",
-        "reasons": [
-          "공매도 과열"
-        ],
-        "sources": [
-          "kind",
-          "entry"
         ],
         "status": "confirmed"
       },
@@ -94,14 +142,14 @@ window.JONGGA_HISTORY_INDEX = [
         "status": "confirmed"
       },
       {
-        "code": "356680",
-        "name": "엑스게이트",
+        "code": "277810",
+        "name": "레인보우로보틱스",
         "reasons": [
-          "공매도 과열",
-          "투자 주의"
+          "공매도 과열"
         ],
         "sources": [
-          "kind"
+          "kind",
+          "entry"
         ],
         "status": "confirmed"
       }
