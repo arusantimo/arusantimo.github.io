@@ -1658,5 +1658,25 @@
     "activeFrom": "2026-12-01T15:00:00+09:00",
     "activeUntil": "2026-12-01T15:00:00+09:00",
     "finalStatus": "cancelled"
+  },
+  {
+    "orderId": "20261130|stable|accumulation|108490-stop_touch",
+    "runId": "replay-20261201-060528-78607930",
+    "date": "2026-11-30",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "108490",
+    "name": "로보티즈",
+    "side": "SELL",
+    "orderType": "STOP",
+    "requestedAt": "2026-12-01T15:00:00+09:00",
+    "requestedPrice": 294500.0,
+    "quantityPct": 80.0,
+    "reason": "스윙 손절가 이탈",
+    "sourceEntryKey": "20261130|stable|accumulation|108490",
+    "stageKey": "stop",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-01T15:00:00+09:00",
+    "activeUntil": "2026-12-01T15:00:00+09:00"
   }
 ]

@@ -859,5 +859,26 @@
     "barLow": 166400.0,
     "barClose": 168200.0,
     "fillRule": "openPhase_touch"
+  },
+  {
+    "orderId": "20261130|stable|accumulation|108490-stop_touch",
+    "sourceEntryKey": "20261130|stable|accumulation|108490",
+    "strategy": "accumulation",
+    "code": "108490",
+    "name": "로보티즈",
+    "side": "SELL",
+    "stageKey": "stop",
+    "reason": "스윙 손절가 이탈",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-01T15:00:00+09:00",
+    "fillPrice": 294500.0,
+    "filledQuantityPct": 80.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-01T15:00:00+09:00",
+    "barOpen": 296000.0,
+    "barHigh": 310000.0,
+    "barLow": 293000.0,
+    "barClose": 304500.0,
+    "fillRule": "stop_touch"
   }
 ]

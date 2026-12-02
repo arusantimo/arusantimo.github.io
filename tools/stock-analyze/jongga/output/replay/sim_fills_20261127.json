@@ -712,5 +712,26 @@
     "barLow": 1165000.0,
     "barClose": 1165000.0,
     "fillRule": "openPhase_touch"
+  },
+  {
+    "orderId": "20261127|stable|accumulation|036930-swing_touch",
+    "sourceEntryKey": "20261127|stable|accumulation|036930",
+    "strategy": "accumulation",
+    "code": "036930",
+    "name": "주성엔지니어링",
+    "side": "SELL",
+    "stageKey": "swing",
+    "reason": "스윙 목표가 도달",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-01T15:00:00+09:00",
+    "fillPrice": 173049.0,
+    "filledQuantityPct": 15.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-01T15:00:00+09:00",
+    "barOpen": 167500.0,
+    "barHigh": 173400.0,
+    "barLow": 162000.0,
+    "barClose": 167500.0,
+    "fillRule": "swing_touch"
   }
 ]

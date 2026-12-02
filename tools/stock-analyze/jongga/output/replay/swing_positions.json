@@ -12,18 +12,6 @@
     "sourceEntryKey": "20261127|stable|accumulation|196170"
   },
   {
-    "runId": "replay-20261130-060450-768fd1e6",
-    "entryDate": "2026-11-27",
-    "code": "036930",
-    "name": "주성엔지니어링",
-    "strategy": "accumulation",
-    "entryPrice": 156055.9,
-    "swingTargetPrice": 173049.0,
-    "stopPrice": 151223.0,
-    "qtyPct": 15.0,
-    "sourceEntryKey": "20261127|stable|accumulation|036930"
-  },
-  {
     "runId": "replay-20261201-060528-78607930",
     "entryDate": "2026-11-30",
     "code": "402340",
@@ -58,18 +46,6 @@
     "stopPrice": 185173.0,
     "qtyPct": 60.0,
     "sourceEntryKey": "20261130|stable|accumulation|005930"
-  },
-  {
-    "runId": "replay-20261201-060528-78607930",
-    "entryDate": "2026-11-30",
-    "code": "108490",
-    "name": "로보티즈",
-    "strategy": "accumulation",
-    "entryPrice": 303303.0,
-    "swingTargetPrice": 336330.0,
-    "stopPrice": 294500.0,
-    "qtyPct": 80.0,
-    "sourceEntryKey": "20261130|stable|accumulation|108490"
   },
   {
     "runId": "replay-20261201-060528-78607930",
