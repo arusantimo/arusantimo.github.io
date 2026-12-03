@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-03T06:05:09+00:00",
+    "generatedAt": "2026-12-03T08:34:27+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 11,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -28,7 +28,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 9.1,
         "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G3, G6, G8)",
         "entryEligible": false,
-        "currentPrice": 580000
+        "currentPrice": 604000
       },
       {
         "strategy": "pullback",
@@ -43,7 +43,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 9.1,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, G3, G6, G8)",
         "entryEligible": false,
-        "currentPrice": 2387000
+        "currentPrice": 2430000
       },
       {
         "strategy": "pullback",
@@ -58,7 +58,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.2,
         "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G2, G3)",
         "entryEligible": false,
-        "currentPrice": 1048000
+        "currentPrice": 1071000
       },
       {
         "strategy": "accumulation",
@@ -73,7 +73,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 6.6,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
         "entryEligible": false,
-        "currentPrice": 199000
+        "currentPrice": 200500
       },
       {
         "strategy": "accumulation",
@@ -88,43 +88,28 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 6.6,
         "statusLabel": "매매금지(핵심 Gate 미충족: G4)",
         "entryEligible": false,
-        "currentPrice": 2387000
+        "currentPrice": 2430000
       },
       {
         "strategy": "accumulation",
         "scoreScope": "accumulation",
         "name": "SK스퀘어",
         "code": "402340",
-        "score": 7.1,
-        "signalScore": 7.1,
-        "strictScore": 7.1,
+        "score": 7.2,
+        "signalScore": 7.2,
+        "strictScore": 7.2,
         "scoreMax": 14.0,
         "grade": "B",
-        "gradeScore": 5.9,
+        "gradeScore": 6.0,
         "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 848000
+        "currentPrice": 854000
       },
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
         "name": "대원전선",
         "code": "006340",
-        "score": 7.2,
-        "signalScore": 7.2,
-        "strictScore": 7.2,
-        "scoreMax": 10.0,
-        "grade": "S",
-        "gradeScore": 10.0,
-        "statusLabel": "매매금지",
-        "entryEligible": false,
-        "currentPrice": 11700
-      },
-      {
-        "strategy": "reversal",
-        "scoreScope": "reversal",
-        "name": "SK스퀘어",
-        "code": "402340",
         "score": 6.3,
         "signalScore": 6.3,
         "strictScore": 6.3,
@@ -133,7 +118,37 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 9.0,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 848000
+        "currentPrice": 11690
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "하나에어로",
+        "code": "271160",
+        "score": 5.8,
+        "signalScore": 5.8,
+        "strictScore": 5.8,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 10.0,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 7840
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "삼성전자",
+        "code": "005930",
+        "score": 5.4,
+        "signalScore": 5.4,
+        "strictScore": 5.4,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 7.7,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 200500
       }
     ],
     "blacklist": [
@@ -142,17 +157,6 @@ window.JONGGA_HISTORY_INDEX = [
         "name": "엑스게이트",
         "reasons": [
           "공매도 과열",
-          "투자 주의"
-        ],
-        "sources": [
-          "kind"
-        ],
-        "status": "confirmed"
-      },
-      {
-        "code": "271160",
-        "name": "하나에어로",
-        "reasons": [
           "투자 주의"
         ],
         "sources": [
