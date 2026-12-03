@@ -1,5 +1,168 @@
 window.JONGGA_HISTORY_INDEX = [
   {
+    "date": "2026-12-03",
+    "variant": "stable",
+    "variantLabel": "현재 버전",
+    "jsFile": "jongga/output/202612/jongga_data_20261203.js",
+    "jsonFile": "jongga/output/202612/latest_20261203.json",
+    "inputArchiveFile": "jongga/output/archive/202612/inputs_20261203.json",
+    "inputArchiveVersion": "jongga_inputs.v1",
+    "payloadSourceMode": "live",
+    "rebuildable": true,
+    "generatedAt": "2026-12-03T06:05:09+00:00",
+    "pointInTime": true,
+    "pointInTimeStatus": "confirmed",
+    "status": "partial",
+    "buyCount": 10,
+    "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "HD현대일렉트릭",
+        "code": "267260",
+        "score": 11.4,
+        "signalScore": 11.4,
+        "strictScore": 11.4,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 9.1,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G3, G6, G8)",
+        "entryEligible": false,
+        "currentPrice": 580000
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "효성중공업",
+        "code": "298040",
+        "score": 11.4,
+        "signalScore": 11.4,
+        "strictScore": 11.4,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 9.1,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, G3, G6, G8)",
+        "entryEligible": false,
+        "currentPrice": 2387000
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "삼성전기",
+        "code": "009150",
+        "score": 9.0,
+        "signalScore": 9.0,
+        "strictScore": 9.0,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 7.2,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G2, G3)",
+        "entryEligible": false,
+        "currentPrice": 1048000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "삼성전자",
+        "code": "005930",
+        "score": 7.9,
+        "signalScore": 7.9,
+        "strictScore": 7.9,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.6,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
+        "entryEligible": false,
+        "currentPrice": 199000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "효성중공업",
+        "code": "298040",
+        "score": 7.9,
+        "signalScore": 7.9,
+        "strictScore": 7.9,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.6,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G4)",
+        "entryEligible": false,
+        "currentPrice": 2387000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "SK스퀘어",
+        "code": "402340",
+        "score": 7.1,
+        "signalScore": 7.1,
+        "strictScore": 7.1,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 5.9,
+        "statusLabel": "관심후보",
+        "entryEligible": false,
+        "currentPrice": 848000
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "대원전선",
+        "code": "006340",
+        "score": 7.2,
+        "signalScore": 7.2,
+        "strictScore": 7.2,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 10.0,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 11700
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "SK스퀘어",
+        "code": "402340",
+        "score": 6.3,
+        "signalScore": 6.3,
+        "strictScore": 6.3,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 9.0,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 848000
+      }
+    ],
+    "blacklist": [
+      {
+        "code": "356680",
+        "name": "엑스게이트",
+        "reasons": [
+          "공매도 과열",
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "271160",
+        "name": "하나에어로",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "variant": "stable",
     "variantLabel": "현재 버전",
