@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-04T06:13:37+00:00",
+    "generatedAt": "2026-12-04T08:34:26+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 11,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -41,9 +41,9 @@ window.JONGGA_HISTORY_INDEX = [
         "scoreMax": 13.0,
         "grade": "S",
         "gradeScore": 8.6,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G3, G10)",
+        "statusLabel": "매매금지(핵심 Gate 미충족: G3, G10, G13)",
         "entryEligible": false,
-        "currentPrice": 85200
+        "currentPrice": 84500
       },
       {
         "strategy": "pullback",
@@ -56,21 +56,21 @@ window.JONGGA_HISTORY_INDEX = [
         "scoreMax": 13.0,
         "grade": "S",
         "gradeScore": 8.6,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G1, G2, G3, G8)",
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, G3, G8)",
         "entryEligible": false,
-        "currentPrice": 530500
+        "currentPrice": 537000
       },
       {
         "strategy": "accumulation",
         "scoreScope": "accumulation",
         "name": "삼성에스디에스",
         "code": "018260",
-        "score": 8.7,
-        "signalScore": 8.7,
-        "strictScore": 8.7,
+        "score": 7.9,
+        "signalScore": 7.9,
+        "strictScore": 7.9,
         "scoreMax": 14.0,
-        "grade": "A",
-        "gradeScore": 7.2,
+        "grade": "B",
+        "gradeScore": 6.6,
         "statusLabel": "매매금지(핵심 Gate 미충족: G4, Q1)",
         "entryEligible": false,
         "currentPrice": 239500
@@ -88,7 +88,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 6.4,
         "statusLabel": "매매금지(핵심 Gate 미충족: G4, Q1)",
         "entryEligible": false,
-        "currentPrice": 85200
+        "currentPrice": 84500
       },
       {
         "strategy": "accumulation",
@@ -103,37 +103,22 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 5.7,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
         "entryEligible": false,
-        "currentPrice": 189500
+        "currentPrice": 189300
       },
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
         "name": "LG씨엔에스",
         "code": "064400",
-        "score": 5.8,
-        "signalScore": 5.8,
-        "strictScore": 5.8,
+        "score": 4.9,
+        "signalScore": 4.9,
+        "strictScore": 4.9,
         "scoreMax": 10.0,
         "grade": "A",
-        "gradeScore": 8.3,
+        "gradeScore": 7.0,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 85200
-      },
-      {
-        "strategy": "reversal",
-        "scoreScope": "reversal",
-        "name": "아이씨티케이",
-        "code": "456010",
-        "score": 5.8,
-        "signalScore": 5.8,
-        "strictScore": 5.8,
-        "scoreMax": 10.0,
-        "grade": "A",
-        "gradeScore": 8.3,
-        "statusLabel": "매매금지",
-        "entryEligible": false,
-        "currentPrice": 35200
+        "currentPrice": 84500
       },
       {
         "strategy": "reversal",
@@ -149,6 +134,21 @@ window.JONGGA_HISTORY_INDEX = [
         "statusLabel": "매매금지",
         "entryEligible": false,
         "currentPrice": 166900
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "삼성전기",
+        "code": "009150",
+        "score": 4.0,
+        "signalScore": 4.0,
+        "strictScore": 4.0,
+        "scoreMax": 10.0,
+        "grade": "B",
+        "gradeScore": 5.7,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 973000
       }
     ],
     "blacklist": [
@@ -156,10 +156,22 @@ window.JONGGA_HISTORY_INDEX = [
         "code": "356680",
         "name": "엑스게이트",
         "reasons": [
+          "투자 주의",
+          "공매도 과열"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "456010",
+        "name": "아이씨티케이",
+        "reasons": [
           "투자 주의"
         ],
         "sources": [
-          "toss"
+          "kind"
         ],
         "status": "confirmed"
       }
