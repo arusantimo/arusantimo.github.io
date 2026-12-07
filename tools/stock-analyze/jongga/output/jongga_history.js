@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-07T06:05:09+00:00",
+    "generatedAt": "2026-12-07T08:43:16+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 12,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -28,7 +28,22 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 9.1,
         "statusLabel": "매수추천",
         "entryEligible": true,
-        "currentPrice": 261000
+        "currentPrice": 263000
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 11.4,
+        "signalScore": 11.4,
+        "strictScore": 11.4,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 9.1,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G3, G10)",
+        "entryEligible": false,
+        "currentPrice": 86500
       },
       {
         "strategy": "pullback",
@@ -41,39 +56,9 @@ window.JONGGA_HISTORY_INDEX = [
         "scoreMax": 13.0,
         "grade": "S",
         "gradeScore": 9.1,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G13)",
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1)",
         "entryEligible": false,
-        "currentPrice": 581000
-      },
-      {
-        "strategy": "pullback",
-        "scoreScope": "pullback",
-        "name": "LG씨엔에스",
-        "code": "064400",
-        "score": 10.7,
-        "signalScore": 10.7,
-        "strictScore": 10.7,
-        "scoreMax": 13.0,
-        "grade": "S",
-        "gradeScore": 8.6,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G3, G10, G13)",
-        "entryEligible": false,
-        "currentPrice": 84700
-      },
-      {
-        "strategy": "accumulation",
-        "scoreScope": "accumulation",
-        "name": "SK",
-        "code": "034730",
-        "score": 8.7,
-        "signalScore": 8.7,
-        "strictScore": 8.7,
-        "scoreMax": 14.0,
-        "grade": "A",
-        "gradeScore": 7.2,
-        "statusLabel": "관심후보",
-        "entryEligible": false,
-        "currentPrice": 581000
+        "currentPrice": 592000
       },
       {
         "strategy": "accumulation",
@@ -88,7 +73,37 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 6.6,
         "statusLabel": "매매금지(핵심 Gate 미충족: G4, Q1)",
         "entryEligible": false,
-        "currentPrice": 261000
+        "currentPrice": 263000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "SK",
+        "code": "034730",
+        "score": 7.9,
+        "signalScore": 7.9,
+        "strictScore": 7.9,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.6,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G4)",
+        "entryEligible": false,
+        "currentPrice": 592000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "엑스게이트",
+        "code": "356680",
+        "score": 7.9,
+        "signalScore": 7.9,
+        "strictScore": 7.9,
+        "scoreMax": 14.0,
+        "grade": "A",
+        "gradeScore": 7.2,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G4, Q1)",
+        "entryEligible": false,
+        "currentPrice": 33100
       },
       {
         "strategy": "breakout",
@@ -108,6 +123,36 @@ window.JONGGA_HISTORY_INDEX = [
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
+        "name": "한컴위드",
+        "code": "054920",
+        "score": 6.1,
+        "signalScore": 6.1,
+        "strictScore": 6.1,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 8.7,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 7450
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "아톤",
+        "code": "158430",
+        "score": 6.1,
+        "signalScore": 6.1,
+        "strictScore": 6.1,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 8.7,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 9170
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
         "name": "에스피소프트",
         "code": "443670",
         "score": 5.2,
@@ -121,42 +166,7 @@ window.JONGGA_HISTORY_INDEX = [
         "currentPrice": 7500
       }
     ],
-    "blacklist": [
-      {
-        "code": "356680",
-        "name": "엑스게이트",
-        "reasons": [
-          "투자 주의",
-          "공매도 과열"
-        ],
-        "sources": [
-          "kind"
-        ],
-        "status": "confirmed"
-      },
-      {
-        "code": "158430",
-        "name": "아톤",
-        "reasons": [
-          "투자 주의"
-        ],
-        "sources": [
-          "kind"
-        ],
-        "status": "confirmed"
-      },
-      {
-        "code": "054920",
-        "name": "한컴위드",
-        "reasons": [
-          "투자 주의"
-        ],
-        "sources": [
-          "kind"
-        ],
-        "status": "confirmed"
-      }
-    ]
+    "blacklist": []
   },
   {
     "date": "2026-12-04",
