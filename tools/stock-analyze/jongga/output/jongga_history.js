@@ -1,5 +1,164 @@
 window.JONGGA_HISTORY_INDEX = [
   {
+    "date": "2026-12-07",
+    "variant": "stable",
+    "variantLabel": "현재 버전",
+    "jsFile": "jongga/output/202612/jongga_data_20261207.js",
+    "jsonFile": "jongga/output/202612/latest_20261207.json",
+    "inputArchiveFile": "jongga/output/archive/202612/inputs_20261207.json",
+    "inputArchiveVersion": "jongga_inputs.v1",
+    "payloadSourceMode": "live",
+    "rebuildable": true,
+    "generatedAt": "2026-12-07T06:05:09+00:00",
+    "pointInTime": true,
+    "pointInTimeStatus": "confirmed",
+    "status": "partial",
+    "buyCount": 10,
+    "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "삼성에스디에스",
+        "code": "018260",
+        "score": 11.4,
+        "signalScore": 11.4,
+        "strictScore": 11.4,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 9.1,
+        "statusLabel": "매수추천",
+        "entryEligible": true,
+        "currentPrice": 261000
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "SK",
+        "code": "034730",
+        "score": 11.4,
+        "signalScore": 11.4,
+        "strictScore": 11.4,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 9.1,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G13)",
+        "entryEligible": false,
+        "currentPrice": 581000
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 10.7,
+        "signalScore": 10.7,
+        "strictScore": 10.7,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 8.6,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G3, G10, G13)",
+        "entryEligible": false,
+        "currentPrice": 84700
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "SK",
+        "code": "034730",
+        "score": 8.7,
+        "signalScore": 8.7,
+        "strictScore": 8.7,
+        "scoreMax": 14.0,
+        "grade": "A",
+        "gradeScore": 7.2,
+        "statusLabel": "관심후보",
+        "entryEligible": false,
+        "currentPrice": 581000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "삼성에스디에스",
+        "code": "018260",
+        "score": 7.9,
+        "signalScore": 7.9,
+        "strictScore": 7.9,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.6,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G4, Q1)",
+        "entryEligible": false,
+        "currentPrice": 261000
+      },
+      {
+        "strategy": "breakout",
+        "scoreScope": "breakout",
+        "name": "한국정보인증",
+        "code": "053300",
+        "score": 5.4,
+        "signalScore": 5.4,
+        "strictScore": 5.4,
+        "scoreMax": 12.5,
+        "grade": "B",
+        "gradeScore": 6.4,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G6)",
+        "entryEligible": false,
+        "currentPrice": 10940
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "에스피소프트",
+        "code": "443670",
+        "score": 5.2,
+        "signalScore": 5.2,
+        "strictScore": 5.2,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 7.4,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 7500
+      }
+    ],
+    "blacklist": [
+      {
+        "code": "356680",
+        "name": "엑스게이트",
+        "reasons": [
+          "투자 주의",
+          "공매도 과열"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "158430",
+        "name": "아톤",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "054920",
+        "name": "한컴위드",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "variant": "stable",
     "variantLabel": "현재 버전",

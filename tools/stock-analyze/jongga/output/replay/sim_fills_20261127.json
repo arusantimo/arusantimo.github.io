@@ -733,5 +733,26 @@
     "barLow": 162000.0,
     "barClose": 167500.0,
     "fillRule": "swing_touch"
+  },
+  {
+    "orderId": "20261127|stable|accumulation|196170-stop_touch",
+    "sourceEntryKey": "20261127|stable|accumulation|196170",
+    "strategy": "accumulation",
+    "code": "196170",
+    "name": "알테오젠",
+    "side": "SELL",
+    "stageKey": "stop",
+    "reason": "스윙 손절가 이탈",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-04T15:00:00+09:00",
+    "fillPrice": 181293.0,
+    "filledQuantityPct": 80.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-04T15:00:00+09:00",
+    "barOpen": 193700.0,
+    "barHigh": 196600.0,
+    "barLow": 181000.0,
+    "barClose": 183100.0,
+    "fillRule": "stop_touch"
   }
 ]

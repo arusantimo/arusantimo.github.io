@@ -1,17 +1,5 @@
 [
   {
-    "runId": "replay-20261130-060450-768fd1e6",
-    "entryDate": "2026-11-27",
-    "code": "196170",
-    "name": "알테오젠",
-    "strategy": "accumulation",
-    "entryPrice": 187086.9,
-    "swingTargetPrice": 207459.0,
-    "stopPrice": 181293.0,
-    "qtyPct": 80.0,
-    "sourceEntryKey": "20261127|stable|accumulation|196170"
-  },
-  {
     "runId": "replay-20261201-060528-78607930",
     "entryDate": "2026-11-30",
     "code": "035420",
@@ -36,15 +24,15 @@
     "sourceEntryKey": "20261130|stable|accumulation|005930"
   },
   {
-    "runId": "replay-20261203-060523-40afbd8a",
-    "entryDate": "2026-12-02",
-    "code": "009150",
-    "name": "삼성전기",
+    "runId": "replay-20261207-060523-df018a77",
+    "entryDate": "2026-12-04",
+    "code": "064400",
+    "name": "LG씨엔에스",
     "strategy": "accumulation",
-    "entryPrice": 995995.0,
-    "swingTargetPrice": 1104450.0,
-    "stopPrice": 965150.0,
-    "qtyPct": 15.0,
-    "sourceEntryKey": "20261202|stable|accumulation|009150"
+    "entryPrice": 84584.5,
+    "swingTargetPrice": 98700.0,
+    "stopPrice": 81542.0,
+    "qtyPct": 100.0,
+    "sourceEntryKey": "20261204|stable|accumulation|064400"
   }
 ]

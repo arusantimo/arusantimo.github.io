@@ -1238,5 +1238,25 @@
     "finalStatus": "filled",
     "activeFrom": "2026-12-01T15:00:00+09:00",
     "activeUntil": "2026-12-01T15:00:00+09:00"
+  },
+  {
+    "orderId": "20261127|stable|accumulation|196170-stop_touch",
+    "runId": "replay-20261130-060450-768fd1e6",
+    "date": "2026-11-27",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "196170",
+    "name": "알테오젠",
+    "side": "SELL",
+    "orderType": "STOP",
+    "requestedAt": "2026-12-04T15:00:00+09:00",
+    "requestedPrice": 181293.0,
+    "quantityPct": 80.0,
+    "reason": "스윙 손절가 이탈",
+    "sourceEntryKey": "20261127|stable|accumulation|196170",
+    "stageKey": "stop",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-04T15:00:00+09:00",
+    "activeUntil": "2026-12-04T15:00:00+09:00"
   }
 ]

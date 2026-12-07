@@ -8,24 +8,24 @@
   "includedCount": 0,
   "tradeCount": 12,
   "winRate": 0.9167,
-  "avgNetReturnPct": 3.1965,
-  "cumNetReturnPct": 3.1965,
+  "avgNetReturnPct": 3.0664,
+  "cumNetReturnPct": 3.0664,
   "maxDrawdownPct": 0.0,
   "degradedCount": 12,
   "ambiguousCount": 0,
-  "unfilledRate": 0.1618,
+  "unfilledRate": 0.1594,
   "overall": {
     "candidateCount": 12,
     "eligibleCount": 1,
     "includedCount": 0,
     "tradeCount": 12,
     "winRate": 0.9167,
-    "avgNetReturnPct": 3.1965,
-    "cumNetReturnPct": 3.1965,
+    "avgNetReturnPct": 3.0664,
+    "cumNetReturnPct": 3.0664,
     "maxDrawdownPct": 0.0,
     "degradedCount": 12,
     "ambiguousCount": 0,
-    "unfilledRate": 0.1618
+    "unfilledRate": 0.1594
   },
   "comparisonByCase": {
     "all": {
@@ -36,12 +36,12 @@
       "includedCount": 0,
       "tradeCount": 12,
       "winRate": 0.9167,
-      "avgNetReturnPct": 3.1965,
-      "cumNetReturnPct": 3.1965,
+      "avgNetReturnPct": 3.0664,
+      "cumNetReturnPct": 3.0664,
       "maxDrawdownPct": 0.0,
       "degradedCount": 12,
       "ambiguousCount": 0,
-      "unfilledRate": 0.1618
+      "unfilledRate": 0.1594
     },
     "a7plus": {
       "caseKey": "a7plus",
@@ -141,12 +141,12 @@
       "includedCount": 0,
       "tradeCount": 3,
       "winRate": 1.0,
-      "avgNetReturnPct": 4.1898,
-      "cumNetReturnPct": 4.1898,
+      "avgNetReturnPct": 3.6695,
+      "cumNetReturnPct": 3.6695,
       "maxDrawdownPct": 0.0,
       "degradedCount": 3,
       "ambiguousCount": 0,
-      "unfilledRate": 0.1905,
+      "unfilledRate": 0.1818,
       "comparisonByCase": {
         "all": {
           "caseKey": "all",
@@ -156,12 +156,12 @@
           "includedCount": 0,
           "tradeCount": 3,
           "winRate": 1.0,
-          "avgNetReturnPct": 4.1898,
-          "cumNetReturnPct": 4.1898,
+          "avgNetReturnPct": 3.6695,
+          "cumNetReturnPct": 3.6695,
           "maxDrawdownPct": 0.0,
           "degradedCount": 3,
           "ambiguousCount": 0,
-          "unfilledRate": 0.1905
+          "unfilledRate": 0.1818
         },
         "a7plus": {
           "caseKey": "a7plus",
@@ -402,15 +402,15 @@
       "gradeScore": 5.9,
       "tradeCount": 1,
       "winRate": 1.0,
-      "avgNetReturnPct": 6.7258,
-      "cumNetReturnPct": 6.7258,
+      "avgNetReturnPct": 5.165,
+      "cumNetReturnPct": 5.165,
       "lastReplayDate": "2026-12-02",
       "lastEntryFilledAt": "2026-12-02T15:30:00+09:00",
       "lastEntryFillPrice": 995995.0,
-      "lastExitFilledAt": "2026-12-03T10:00:00+09:00",
-      "lastExitAvgFillPrice": 1064552.9412,
-      "lastExitFillPrice": 1074600.0,
-      "lastTradeStatus": "open"
+      "lastExitFilledAt": "2026-12-04T15:00:00+09:00",
+      "lastExitAvgFillPrice": 1049642.5,
+      "lastExitFillPrice": 965150.0,
+      "lastTradeStatus": "closed"
     },
     {
       "strategy": "accumulation",
@@ -613,12 +613,12 @@
       "includedCount": 0,
       "tradeCount": 3,
       "winRate": 1.0,
-      "avgNetReturnPct": 4.1898,
-      "cumNetReturnPct": 4.1898,
+      "avgNetReturnPct": 3.6695,
+      "cumNetReturnPct": 3.6695,
       "maxDrawdownPct": 0.0,
       "degradedCount": 3,
       "ambiguousCount": 0,
-      "unfilledRate": 0.1905,
+      "unfilledRate": 0.1818,
       "comparisonByCase": {
         "all": {
           "caseKey": "all",
@@ -628,12 +628,12 @@
           "includedCount": 0,
           "tradeCount": 3,
           "winRate": 1.0,
-          "avgNetReturnPct": 4.1898,
-          "cumNetReturnPct": 4.1898,
+          "avgNetReturnPct": 3.6695,
+          "cumNetReturnPct": 3.6695,
           "maxDrawdownPct": 0.0,
           "degradedCount": 3,
           "ambiguousCount": 0,
-          "unfilledRate": 0.1905
+          "unfilledRate": 0.1818
         },
         "a7plus": {
           "caseKey": "a7plus",
@@ -890,8 +890,8 @@
       "tradeCount": 3,
       "sampleCount": 3,
       "winRate": 1.0,
-      "avgNetReturnPct": 4.1898,
-      "cumNetReturnPct": 4.1898
+      "avgNetReturnPct": 3.6695,
+      "cumNetReturnPct": 3.6695
     },
     "breakout|conservative": {
       "tradeCount": 1,
@@ -920,8 +920,8 @@
       "tradeCount": 3,
       "sampleCount": 3,
       "winRate": 1.0,
-      "avgNetReturnPct": 4.1898,
-      "cumNetReturnPct": 4.1898
+      "avgNetReturnPct": 3.6695,
+      "cumNetReturnPct": 3.6695
     },
     "breakout|box|weak|G-A|conservative": {
       "tradeCount": 1,
@@ -938,8 +938,8 @@
       "cumNetReturnPct": 2.6917
     }
   },
-  "orderCount": 80,
-  "fillCount": 50,
+  "orderCount": 81,
+  "fillCount": 51,
   "candidates": [
     {
       "strategy": "pullback",
@@ -1927,12 +1927,12 @@
       "gradeScore": 5.9,
       "entryFilledAt": "2026-12-02T15:30:00+09:00",
       "entryFillPrice": 995995.0,
-      "exitFilledAt": "2026-12-03T10:00:00+09:00",
-      "exitAvgFillPrice": 1064552.9412,
-      "exitLastFillPrice": 1074600.0,
-      "tradeStatus": "open",
-      "closedReason": "swing_hold",
-      "netReturnPct": 6.7258,
+      "exitFilledAt": "2026-12-04T15:00:00+09:00",
+      "exitAvgFillPrice": 1049642.5,
+      "exitLastFillPrice": 965150.0,
+      "tradeStatus": "closed",
+      "closedReason": "stop_touch",
+      "netReturnPct": 5.165,
       "mixedExitPolicy": {
         "version": "mixed-exit-v1-balanced",
         "policyKey": "observe-accumulation",
@@ -1956,7 +1956,7 @@
         },
         "reason": "매매금지 또는 시장 차단 상태라 혼합 전략도 관찰 전용으로 둡니다."
       },
-      "remainingQuantityPct": 15.0
+      "remainingQuantityPct": 0.0
     },
     {
       "strategy": "accumulation",
@@ -2756,16 +2756,16 @@
       "entryMode": "close",
       "entryFilledAt": "2026-12-02T15:30:00+09:00",
       "entryFillPrice": 995995.0,
-      "exitFilledAt": "2026-12-03T10:00:00+09:00",
-      "exitAvgFillPrice": 1064552.9412,
-      "exitLastFillPrice": 1074600.0,
-      "netReturnPct": 6.7258,
-      "tradeStatus": "open",
+      "exitFilledAt": "2026-12-04T15:00:00+09:00",
+      "exitAvgFillPrice": 1049642.5,
+      "exitLastFillPrice": 965150.0,
+      "netReturnPct": 5.165,
+      "tradeStatus": "closed",
       "ambiguousCount": 0,
-      "remainingQuantityPct": 15.0,
-      "closedReason": "swing_hold",
-      "exitFillCount": 4,
-      "filledExitQuantityPct": 85.0,
+      "remainingQuantityPct": 0.0,
+      "closedReason": "stop_touch",
+      "exitFillCount": 5,
+      "filledExitQuantityPct": 100.0,
       "regimeBucket": "box",
       "vkospiTier": "weak",
       "gapGrade": "G-A",
@@ -2820,7 +2820,17 @@
       "inputArchiveVersion": "jongga_inputs.v1",
       "rebuildable": true,
       "pointInTime": true,
-      "pointInTimeStatus": "confirmed"
+      "pointInTimeStatus": "confirmed",
+      "positionEvents": [
+        {
+          "eventType": "exit",
+          "timestamp": "2026-12-04T15:00:00+09:00",
+          "quantityPct": 15.0,
+          "price": 965150.0,
+          "remainingQuantityPct": 0.0,
+          "fillRule": "stop_touch"
+        }
+      ]
     },
     {
       "runId": "replay-20261203-060523-40afbd8a",
@@ -4258,6 +4268,27 @@
       "barLow": 42950.0,
       "barClose": 43200.0,
       "fillRule": "breakeven_fail_market"
+    },
+    {
+      "orderId": "20261202|stable|accumulation|009150-stop_touch",
+      "sourceEntryKey": "20261202|stable|accumulation|009150",
+      "strategy": "accumulation",
+      "code": "009150",
+      "name": "삼성전기",
+      "side": "SELL",
+      "stageKey": "stop",
+      "reason": "스윙 손절가 이탈",
+      "fillStatus": "filled",
+      "filledAt": "2026-12-04T15:00:00+09:00",
+      "fillPrice": 965150.0,
+      "filledQuantityPct": 15.0,
+      "slippagePct": 0.0,
+      "barTimestamp": "2026-12-04T15:00:00+09:00",
+      "barOpen": 1097000.0,
+      "barHigh": 1104000.0,
+      "barLow": 959000.0,
+      "barClose": 981000.0,
+      "fillRule": "stop_touch"
     }
   ]
 }

@@ -1598,5 +1598,25 @@
     "activeFrom": "2026-12-03T15:00:00+09:00",
     "activeUntil": "2026-12-03T15:00:00+09:00",
     "finalStatus": "filled"
+  },
+  {
+    "orderId": "20261202|stable|accumulation|009150-stop_touch",
+    "runId": "replay-20261203-060523-40afbd8a",
+    "date": "2026-12-02",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "009150",
+    "name": "삼성전기",
+    "side": "SELL",
+    "orderType": "STOP",
+    "requestedAt": "2026-12-04T15:00:00+09:00",
+    "requestedPrice": 965150.0,
+    "quantityPct": 15.0,
+    "reason": "스윙 손절가 이탈",
+    "sourceEntryKey": "20261202|stable|accumulation|009150",
+    "stageKey": "stop",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-04T15:00:00+09:00",
+    "activeUntil": "2026-12-04T15:00:00+09:00"
   }
 ]
