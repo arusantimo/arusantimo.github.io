@@ -1,29 +1,5 @@
 [
   {
-    "runId": "replay-20261201-060528-78607930",
-    "entryDate": "2026-11-30",
-    "code": "035420",
-    "name": "NAVER",
-    "strategy": "accumulation",
-    "entryPrice": 164264.1,
-    "swingTargetPrice": 182151.0,
-    "stopPrice": 160400.0,
-    "qtyPct": 80.0,
-    "sourceEntryKey": "20261130|stable|accumulation|035420"
-  },
-  {
-    "runId": "replay-20261201-060528-78607930",
-    "entryDate": "2026-11-30",
-    "code": "005930",
-    "name": "삼성전자",
-    "strategy": "accumulation",
-    "entryPrice": 191090.9,
-    "swingTargetPrice": 211899.0,
-    "stopPrice": 185173.0,
-    "qtyPct": 60.0,
-    "sourceEntryKey": "20261130|stable|accumulation|005930"
-  },
-  {
     "runId": "replay-20261207-060523-df018a77",
     "entryDate": "2026-12-04",
     "code": "064400",
@@ -34,5 +10,65 @@
     "stopPrice": 81542.0,
     "qtyPct": 100.0,
     "sourceEntryKey": "20261204|stable|accumulation|064400"
+  },
+  {
+    "runId": "replay-20261208-060509-37e3e67b",
+    "entryDate": "2026-12-07",
+    "code": "018260",
+    "name": "삼성에스디에스",
+    "strategy": "accumulation",
+    "entryPrice": 263263.0,
+    "swingTargetPrice": 291930.0,
+    "stopPrice": 252480.0,
+    "qtyPct": 35.0,
+    "sourceEntryKey": "20261207|stable|accumulation|018260"
+  },
+  {
+    "runId": "replay-20261208-060509-37e3e67b",
+    "entryDate": "2026-12-07",
+    "code": "034730",
+    "name": "SK",
+    "strategy": "accumulation",
+    "entryPrice": 592592.0,
+    "swingTargetPrice": 657120.0,
+    "stopPrice": 569000.0,
+    "qtyPct": 60.0,
+    "sourceEntryKey": "20261207|stable|accumulation|034730"
+  },
+  {
+    "runId": "replay-20261208-060509-37e3e67b",
+    "entryDate": "2026-12-07",
+    "code": "006400",
+    "name": "삼성SDI",
+    "strategy": "accumulation",
+    "entryPrice": 444444.0,
+    "swingTargetPrice": 492840.0,
+    "stopPrice": 426240.0,
+    "qtyPct": 35.0,
+    "sourceEntryKey": "20261207|stable|accumulation|006400"
+  },
+  {
+    "runId": "replay-20261208-060509-37e3e67b",
+    "entryDate": "2026-12-07",
+    "code": "356680",
+    "name": "엑스게이트",
+    "strategy": "accumulation",
+    "entryPrice": 33133.1,
+    "swingTargetPrice": 36741.0,
+    "stopPrice": 31776.0,
+    "qtyPct": 100.0,
+    "sourceEntryKey": "20261207|stable|accumulation|356680"
+  },
+  {
+    "runId": "replay-20261208-060509-37e3e67b",
+    "entryDate": "2026-12-07",
+    "code": "053300",
+    "name": "한국정보인증",
+    "strategy": "breakout",
+    "entryPrice": 10950.94,
+    "swingTargetPrice": 12362.0,
+    "stopPrice": 10940.0,
+    "qtyPct": 35.0,
+    "sourceEntryKey": "20261207|stable|breakout|053300"
   }
 ]
