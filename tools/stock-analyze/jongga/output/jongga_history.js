@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-08T06:04:57+00:00",
+    "generatedAt": "2026-12-08T08:35:09+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 11,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -28,7 +28,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 9.1,
         "statusLabel": "매매금지(핵심 Gate 미충족: G8)",
         "entryEligible": false,
-        "currentPrice": 279000
+        "currentPrice": 276500
       },
       {
         "strategy": "pullback",
@@ -43,7 +43,22 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 9.1,
         "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G13)",
         "entryEligible": false,
-        "currentPrice": 596000
+        "currentPrice": 599000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "삼성전자",
+        "code": "005930",
+        "score": 6.9,
+        "signalScore": 6.9,
+        "strictScore": 6.9,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 5.8,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
+        "entryEligible": false,
+        "currentPrice": 186700
       },
       {
         "strategy": "accumulation",
@@ -73,7 +88,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 5.5,
         "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 765000
+        "currentPrice": 767000
       },
       {
         "strategy": "reversal",
@@ -95,15 +110,15 @@ window.JONGGA_HISTORY_INDEX = [
         "scoreScope": "reversal",
         "name": "에스피소프트",
         "code": "443670",
-        "score": 5.2,
-        "signalScore": 5.2,
-        "strictScore": 5.2,
+        "score": 4.4,
+        "signalScore": 4.4,
+        "strictScore": 4.4,
         "scoreMax": 10.0,
-        "grade": "A",
-        "gradeScore": 7.4,
+        "grade": "B",
+        "gradeScore": 6.3,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 9960
+        "currentPrice": 9980
       }
     ],
     "blacklist": [
@@ -114,8 +129,7 @@ window.JONGGA_HISTORY_INDEX = [
           "투자 주의"
         ],
         "sources": [
-          "kind",
-          "toss"
+          "kind"
         ],
         "status": "confirmed"
       },
@@ -126,8 +140,7 @@ window.JONGGA_HISTORY_INDEX = [
           "투자 주의"
         ],
         "sources": [
-          "kind",
-          "toss"
+          "kind"
         ],
         "status": "confirmed"
       },
