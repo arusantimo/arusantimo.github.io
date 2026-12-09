@@ -1,5 +1,424 @@
 window.JONGGA_OUTCOMES_INDEX = [
   {
+    "date": "2026-12-08",
+    "variant": "stable",
+    "strategy": "reversal",
+    "code": "443670",
+    "name": "에스피소프트",
+    "takeProfitProfileKey": "conservative",
+    "takeProfitProfileLabel": "보수형",
+    "regimeBucket": "box",
+    "vkospiTier": "weak",
+    "gapGrade": "G-D",
+    "entryPrice": 9980.0,
+    "nextTradingDate": "20261209",
+    "nextDayOHLC": {
+      "open": 9900.0,
+      "high": 10100.0,
+      "low": 8880.0,
+      "close": 9400.0
+    },
+    "stages": [
+      {
+        "stageKey": "premarket",
+        "targetPrice": 10279.0,
+        "targetRate": 3.0,
+        "qty": 55,
+        "hit": false,
+        "stageRealizedReturn": -0.028
+      },
+      {
+        "stageKey": "openPhase",
+        "targetPrice": 10479.0,
+        "targetRate": 5.0,
+        "qty": 45,
+        "hit": false,
+        "stageRealizedReturn": -0.028
+      }
+    ],
+    "stopPrice": 9701.0,
+    "stopRate": -2.8,
+    "stopHit": true,
+    "stopExecutionMode": "close_only",
+    "bestStageHit": null,
+    "realizedReturnProxy": -0.028,
+    "outcomeStatus": "resolved"
+  },
+  {
+    "date": "2026-12-08",
+    "variant": "stable",
+    "strategy": "reversal",
+    "code": "005490",
+    "name": "POSCO홀딩스",
+    "takeProfitProfileKey": "conservative",
+    "takeProfitProfileLabel": "보수형",
+    "regimeBucket": "box",
+    "vkospiTier": "weak",
+    "gapGrade": "G-D",
+    "entryPrice": 289000.0,
+    "nextTradingDate": "20261209",
+    "nextDayOHLC": {
+      "open": 287000.0,
+      "high": 290000.0,
+      "low": 284500.0,
+      "close": 287500.0
+    },
+    "stages": [
+      {
+        "stageKey": "premarket",
+        "targetPrice": 291500.0,
+        "targetRate": 0.9,
+        "qty": 55,
+        "hit": false,
+        "stageRealizedReturn": -0.00519
+      },
+      {
+        "stageKey": "openPhase",
+        "targetPrice": 303450.0,
+        "targetRate": 5.0,
+        "qty": 45,
+        "hit": false,
+        "stageRealizedReturn": -0.00519
+      }
+    ],
+    "stopPrice": 280908.0,
+    "stopRate": -2.8,
+    "stopHit": false,
+    "stopExecutionMode": "close_only",
+    "bestStageHit": null,
+    "realizedReturnProxy": -0.00519,
+    "outcomeStatus": "resolved"
+  },
+  {
+    "date": "2026-12-08",
+    "variant": "stable",
+    "strategy": "pullback",
+    "code": "034730",
+    "name": "SK",
+    "takeProfitProfileKey": "balanced",
+    "takeProfitProfileLabel": "1차 저항 반영형",
+    "regimeBucket": "box",
+    "vkospiTier": "weak",
+    "gapGrade": "G-D",
+    "entryPrice": 599000.0,
+    "nextTradingDate": "20261209",
+    "nextDayOHLC": {
+      "open": 593000.0,
+      "high": 604000.0,
+      "low": 582000.0,
+      "close": 587000.0
+    },
+    "stages": [
+      {
+        "stageKey": "premarket",
+        "targetPrice": 604990.0,
+        "targetRate": 1.0,
+        "qty": 35,
+        "hit": false,
+        "stageRealizedReturn": -0.02003
+      },
+      {
+        "stageKey": "openPhase",
+        "targetPrice": 610980.0,
+        "targetRate": 2.0,
+        "qty": 30,
+        "hit": false,
+        "stageRealizedReturn": -0.02003
+      },
+      {
+        "stageKey": "intraday1",
+        "targetPrice": 625955.0,
+        "targetRate": 4.5,
+        "qty": 25,
+        "hit": false,
+        "stageRealizedReturn": -0.02003
+      },
+      {
+        "stageKey": "intraday2",
+        "targetPrice": 634940.0,
+        "targetRate": 6.0,
+        "qty": 10,
+        "hit": false,
+        "stageRealizedReturn": -0.02003
+      }
+    ],
+    "stopPrice": 578035.0,
+    "stopRate": -3.5,
+    "stopHit": false,
+    "stopExecutionMode": "daily_ohlc_proxy",
+    "bestStageHit": null,
+    "realizedReturnProxy": -0.02003,
+    "outcomeStatus": "resolved"
+  },
+  {
+    "date": "2026-12-08",
+    "variant": "stable",
+    "strategy": "pullback",
+    "code": "018260",
+    "name": "삼성에스디에스",
+    "takeProfitProfileKey": "balanced",
+    "takeProfitProfileLabel": "1차 저항 반영형",
+    "regimeBucket": "box",
+    "vkospiTier": "weak",
+    "gapGrade": "G-D",
+    "entryPrice": 276500.0,
+    "nextTradingDate": "20261209",
+    "nextDayOHLC": {
+      "open": 283000.0,
+      "high": 284500.0,
+      "low": 273000.0,
+      "close": 277500.0
+    },
+    "stages": [
+      {
+        "stageKey": "premarket",
+        "targetPrice": 279265.0,
+        "targetRate": 1.0,
+        "qty": 35,
+        "hit": true,
+        "stageRealizedReturn": 0.00585
+      },
+      {
+        "stageKey": "openPhase",
+        "targetPrice": 282030.0,
+        "targetRate": 2.0,
+        "qty": 30,
+        "hit": true,
+        "stageRealizedReturn": 0.01077
+      },
+      {
+        "stageKey": "intraday1",
+        "targetPrice": 288942.0,
+        "targetRate": 4.5,
+        "qty": 25,
+        "hit": false,
+        "stageRealizedReturn": 0.01077
+      },
+      {
+        "stageKey": "intraday2",
+        "targetPrice": 293090.0,
+        "targetRate": 6.0,
+        "qty": 10,
+        "hit": false,
+        "stageRealizedReturn": 0.01077
+      }
+    ],
+    "stopPrice": 266822.0,
+    "stopRate": -3.5,
+    "stopHit": false,
+    "stopExecutionMode": "daily_ohlc_proxy",
+    "bestStageHit": "openPhase",
+    "realizedReturnProxy": 0.01077,
+    "outcomeStatus": "resolved"
+  },
+  {
+    "date": "2026-12-08",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "402340",
+    "name": "SK스퀘어",
+    "takeProfitProfileKey": "conservative",
+    "takeProfitProfileLabel": "저항 우선형",
+    "regimeBucket": "box",
+    "vkospiTier": "weak",
+    "gapGrade": "G-D",
+    "entryPrice": 767000.0,
+    "nextTradingDate": "20261209",
+    "nextDayOHLC": {
+      "open": 743000.0,
+      "high": 754000.0,
+      "low": 732000.0,
+      "close": 737000.0
+    },
+    "stages": [
+      {
+        "stageKey": "premarket",
+        "targetPrice": 770000.0,
+        "targetRate": 0.4,
+        "qty": 20,
+        "hit": false,
+        "stageRealizedReturn": -0.04
+      },
+      {
+        "stageKey": "openPhase",
+        "targetPrice": 787000.0,
+        "targetRate": 2.6,
+        "qty": 20,
+        "hit": false,
+        "stageRealizedReturn": -0.04
+      },
+      {
+        "stageKey": "intraday1",
+        "targetPrice": 809185.0,
+        "targetRate": 5.5,
+        "qty": 25,
+        "hit": false,
+        "stageRealizedReturn": -0.04
+      },
+      {
+        "stageKey": "intraday2",
+        "targetPrice": 828360.0,
+        "targetRate": 8.0,
+        "qty": 20,
+        "hit": false,
+        "stageRealizedReturn": -0.04
+      },
+      {
+        "stageKey": "swing",
+        "targetPrice": 851370.0,
+        "targetRate": 11.0,
+        "qty": 15,
+        "hit": false,
+        "stageRealizedReturn": -0.04
+      }
+    ],
+    "stopPrice": 736320.0,
+    "stopRate": -4.0,
+    "stopHit": true,
+    "stopExecutionMode": "daily_ohlc_proxy",
+    "bestStageHit": null,
+    "realizedReturnProxy": -0.04,
+    "outcomeStatus": "resolved"
+  },
+  {
+    "date": "2026-12-08",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "036930",
+    "name": "주성엔지니어링",
+    "takeProfitProfileKey": "conservative",
+    "takeProfitProfileLabel": "저항 우선형",
+    "regimeBucket": "box",
+    "vkospiTier": "weak",
+    "gapGrade": "G-D",
+    "entryPrice": 153100.0,
+    "nextTradingDate": "20261209",
+    "nextDayOHLC": {
+      "open": 150400.0,
+      "high": 154900.0,
+      "low": 148000.0,
+      "close": 150100.0
+    },
+    "stages": [
+      {
+        "stageKey": "premarket",
+        "targetPrice": 154600.0,
+        "targetRate": 1.0,
+        "qty": 20,
+        "hit": true,
+        "stageRealizedReturn": -0.01368
+      },
+      {
+        "stageKey": "openPhase",
+        "targetPrice": 160000.0,
+        "targetRate": 4.5,
+        "qty": 20,
+        "hit": false,
+        "stageRealizedReturn": -0.01368
+      },
+      {
+        "stageKey": "intraday1",
+        "targetPrice": 161520.0,
+        "targetRate": 5.5,
+        "qty": 25,
+        "hit": false,
+        "stageRealizedReturn": -0.01368
+      },
+      {
+        "stageKey": "intraday2",
+        "targetPrice": 165348.0,
+        "targetRate": 8.0,
+        "qty": 20,
+        "hit": false,
+        "stageRealizedReturn": -0.01368
+      },
+      {
+        "stageKey": "swing",
+        "targetPrice": 169941.0,
+        "targetRate": 11.0,
+        "qty": 15,
+        "hit": false,
+        "stageRealizedReturn": -0.01368
+      }
+    ],
+    "stopPrice": 146976.0,
+    "stopRate": -4.0,
+    "stopHit": false,
+    "stopExecutionMode": "daily_ohlc_proxy",
+    "bestStageHit": "premarket",
+    "realizedReturnProxy": -0.01368,
+    "outcomeStatus": "resolved"
+  },
+  {
+    "date": "2026-12-08",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "005930",
+    "name": "삼성전자",
+    "takeProfitProfileKey": "conservative",
+    "takeProfitProfileLabel": "저항 우선형",
+    "regimeBucket": "box",
+    "vkospiTier": "weak",
+    "gapGrade": "G-D",
+    "entryPrice": 186700.0,
+    "nextTradingDate": "20261209",
+    "nextDayOHLC": {
+      "open": 182800.0,
+      "high": 184200.0,
+      "low": 181200.0,
+      "close": 181500.0
+    },
+    "stages": [
+      {
+        "stageKey": "premarket",
+        "targetPrice": 187600.0,
+        "targetRate": 0.5,
+        "qty": 20,
+        "hit": false,
+        "stageRealizedReturn": -0.02785
+      },
+      {
+        "stageKey": "openPhase",
+        "targetPrice": 191700.0,
+        "targetRate": 2.7,
+        "qty": 20,
+        "hit": false,
+        "stageRealizedReturn": -0.02785
+      },
+      {
+        "stageKey": "intraday1",
+        "targetPrice": 196968.0,
+        "targetRate": 5.5,
+        "qty": 25,
+        "hit": false,
+        "stageRealizedReturn": -0.02785
+      },
+      {
+        "stageKey": "intraday2",
+        "targetPrice": 201636.0,
+        "targetRate": 8.0,
+        "qty": 20,
+        "hit": false,
+        "stageRealizedReturn": -0.02785
+      },
+      {
+        "stageKey": "swing",
+        "targetPrice": 207237.0,
+        "targetRate": 11.0,
+        "qty": 15,
+        "hit": false,
+        "stageRealizedReturn": -0.02785
+      }
+    ],
+    "stopPrice": 179232.0,
+    "stopRate": -4.0,
+    "stopHit": false,
+    "stopExecutionMode": "daily_ohlc_proxy",
+    "bestStageHit": null,
+    "realizedReturnProxy": -0.02785,
+    "outcomeStatus": "resolved"
+  },
+  {
     "date": "2026-12-07",
     "variant": "stable",
     "strategy": "reversal",
@@ -81524,40 +81943,70 @@ window.JONGGA_OUTCOMES_INDEX = [
 window.JONGGA_OUTCOMES_ROLLUP = {
   "byCell": {
     "reversal|box|weak|G-D|premarket": {
-      "hitRate": 0.7143,
-      "sampleCount": 7,
-      "avgRealizedReturn": 0.00702,
-      "avgStageReturn": 0.03049
+      "hitRate": 0.5556,
+      "sampleCount": 9,
+      "avgRealizedReturn": 0.00112,
+      "avgStageReturn": 0.02003
     },
     "reversal|box|weak|G-D|openPhase": {
-      "hitRate": 0.4286,
-      "sampleCount": 7,
-      "avgRealizedReturn": 0.00702,
-      "avgStageReturn": 0.00668
+      "hitRate": 0.3333,
+      "sampleCount": 9,
+      "avgRealizedReturn": 0.00112,
+      "avgStageReturn": 0.00151
     },
     "pullback|box|weak|G-D|premarket": {
-      "hitRate": 1.0,
-      "sampleCount": 4,
-      "avgRealizedReturn": null,
-      "avgStageReturn": 0.02044
+      "hitRate": 0.8333,
+      "sampleCount": 6,
+      "avgRealizedReturn": -0.00463,
+      "avgStageReturn": 0.01126
     },
     "pullback|box|weak|G-D|openPhase": {
-      "hitRate": 1.0,
-      "sampleCount": 4,
-      "avgRealizedReturn": null,
-      "avgStageReturn": 0.01862
+      "hitRate": 0.8333,
+      "sampleCount": 6,
+      "avgRealizedReturn": -0.00463,
+      "avgStageReturn": 0.01087
     },
     "pullback|box|weak|G-D|intraday1": {
-      "hitRate": 0.5,
-      "sampleCount": 4,
-      "avgRealizedReturn": null,
-      "avgStageReturn": 0.01787
+      "hitRate": 0.3333,
+      "sampleCount": 6,
+      "avgRealizedReturn": -0.00463,
+      "avgStageReturn": 0.01037
     },
     "pullback|box|weak|G-D|intraday2": {
-      "hitRate": 0.25,
-      "sampleCount": 4,
-      "avgRealizedReturn": null,
-      "avgStageReturn": 0.0178
+      "hitRate": 0.1667,
+      "sampleCount": 6,
+      "avgRealizedReturn": -0.00463,
+      "avgStageReturn": 0.01032
+    },
+    "accumulation|box|weak|G-D|premarket": {
+      "hitRate": 0.7,
+      "sampleCount": 10,
+      "avgRealizedReturn": -0.01016,
+      "avgStageReturn": -0.00108
+    },
+    "accumulation|box|weak|G-D|openPhase": {
+      "hitRate": 0.4,
+      "sampleCount": 10,
+      "avgRealizedReturn": -0.01016,
+      "avgStageReturn": -0.00132
+    },
+    "accumulation|box|weak|G-D|intraday1": {
+      "hitRate": 0.2,
+      "sampleCount": 10,
+      "avgRealizedReturn": -0.01016,
+      "avgStageReturn": -0.00182
+    },
+    "accumulation|box|weak|G-D|intraday2": {
+      "hitRate": 0.0,
+      "sampleCount": 10,
+      "avgRealizedReturn": -0.01016,
+      "avgStageReturn": -0.00182
+    },
+    "accumulation|box|weak|G-D|swing": {
+      "hitRate": 0.0,
+      "sampleCount": 10,
+      "avgRealizedReturn": -0.01016,
+      "avgStageReturn": -0.00182
     },
     "breakout|box|weak|G-D|premarket": {
       "hitRate": 1.0,
@@ -81588,36 +82037,6 @@ window.JONGGA_OUTCOMES_ROLLUP = {
       "sampleCount": 2,
       "avgRealizedReturn": null,
       "avgStageReturn": 0.01696
-    },
-    "accumulation|box|weak|G-D|premarket": {
-      "hitRate": 0.8571,
-      "sampleCount": 7,
-      "avgRealizedReturn": 0.0026,
-      "avgStageReturn": 0.0101
-    },
-    "accumulation|box|weak|G-D|openPhase": {
-      "hitRate": 0.5714,
-      "sampleCount": 7,
-      "avgRealizedReturn": 0.0026,
-      "avgStageReturn": 0.00977
-    },
-    "accumulation|box|weak|G-D|intraday1": {
-      "hitRate": 0.2857,
-      "sampleCount": 7,
-      "avgRealizedReturn": 0.0026,
-      "avgStageReturn": 0.00904
-    },
-    "accumulation|box|weak|G-D|intraday2": {
-      "hitRate": 0.0,
-      "sampleCount": 7,
-      "avgRealizedReturn": 0.0026,
-      "avgStageReturn": 0.00904
-    },
-    "accumulation|box|weak|G-D|swing": {
-      "hitRate": 0.0,
-      "sampleCount": 7,
-      "avgRealizedReturn": 0.0026,
-      "avgStageReturn": 0.00904
     },
     "reversal|box|weak|G-C|premarket": {
       "hitRate": 0.4375,
@@ -83566,40 +83985,70 @@ window.JONGGA_OUTCOMES_ROLLUP = {
   },
   "byStrategyStage": {
     "reversal|premarket": {
-      "hitRate": 0.5925,
-      "sampleCount": 530,
-      "avgRealizedReturn": 0.00795,
-      "avgStageReturn": 0.01015
+      "hitRate": 0.5902,
+      "sampleCount": 532,
+      "avgRealizedReturn": 0.00784,
+      "avgStageReturn": 0.01004
     },
     "reversal|openPhase": {
-      "hitRate": 0.4566,
-      "sampleCount": 530,
-      "avgRealizedReturn": 0.00795,
-      "avgStageReturn": 0.00831
+      "hitRate": 0.4549,
+      "sampleCount": 532,
+      "avgRealizedReturn": 0.00784,
+      "avgStageReturn": 0.0082
     },
     "pullback|premarket": {
-      "hitRate": 0.6085,
-      "sampleCount": 281,
-      "avgRealizedReturn": 0.00048,
-      "avgStageReturn": 0.01171
+      "hitRate": 0.6078,
+      "sampleCount": 283,
+      "avgRealizedReturn": 0.00043,
+      "avgStageReturn": 0.01156
     },
     "pullback|openPhase": {
-      "hitRate": 0.4875,
-      "sampleCount": 281,
-      "avgRealizedReturn": 0.00048,
-      "avgStageReturn": 0.00766
+      "hitRate": 0.4876,
+      "sampleCount": 283,
+      "avgRealizedReturn": 0.00043,
+      "avgStageReturn": 0.00756
     },
     "pullback|intraday1": {
-      "hitRate": 0.3345,
-      "sampleCount": 281,
-      "avgRealizedReturn": 0.00048,
-      "avgStageReturn": 0.00445
+      "hitRate": 0.3322,
+      "sampleCount": 283,
+      "avgRealizedReturn": 0.00043,
+      "avgStageReturn": 0.00437
     },
     "pullback|intraday2": {
-      "hitRate": 0.251,
-      "sampleCount": 263,
-      "avgRealizedReturn": 0.00075,
-      "avgStageReturn": 0.00395
+      "hitRate": 0.2491,
+      "sampleCount": 265,
+      "avgRealizedReturn": 0.00069,
+      "avgStageReturn": 0.00387
+    },
+    "accumulation|premarket": {
+      "hitRate": 0.7034,
+      "sampleCount": 354,
+      "avgRealizedReturn": 0.00597,
+      "avgStageReturn": 0.0045
+    },
+    "accumulation|openPhase": {
+      "hitRate": 0.387,
+      "sampleCount": 354,
+      "avgRealizedReturn": 0.00597,
+      "avgStageReturn": 0.00394
+    },
+    "accumulation|intraday1": {
+      "hitRate": 0.2458,
+      "sampleCount": 354,
+      "avgRealizedReturn": 0.00597,
+      "avgStageReturn": 0.00363
+    },
+    "accumulation|intraday2": {
+      "hitRate": 0.1441,
+      "sampleCount": 354,
+      "avgRealizedReturn": 0.00597,
+      "avgStageReturn": 0.00368
+    },
+    "accumulation|swing": {
+      "hitRate": 0.0769,
+      "sampleCount": 325,
+      "avgRealizedReturn": 0.00578,
+      "avgStageReturn": 0.00297
     },
     "breakout|premarket": {
       "hitRate": 0.6442,
@@ -83631,36 +84080,6 @@ window.JONGGA_OUTCOMES_ROLLUP = {
       "avgRealizedReturn": 0.01251,
       "avgStageReturn": 0.01133
     },
-    "accumulation|premarket": {
-      "hitRate": 0.7066,
-      "sampleCount": 351,
-      "avgRealizedReturn": 0.00639,
-      "avgStageReturn": 0.00477
-    },
-    "accumulation|openPhase": {
-      "hitRate": 0.3903,
-      "sampleCount": 351,
-      "avgRealizedReturn": 0.00639,
-      "avgStageReturn": 0.00421
-    },
-    "accumulation|intraday1": {
-      "hitRate": 0.2479,
-      "sampleCount": 351,
-      "avgRealizedReturn": 0.00639,
-      "avgStageReturn": 0.0039
-    },
-    "accumulation|intraday2": {
-      "hitRate": 0.1453,
-      "sampleCount": 351,
-      "avgRealizedReturn": 0.00639,
-      "avgStageReturn": 0.00395
-    },
-    "accumulation|swing": {
-      "hitRate": 0.0776,
-      "sampleCount": 322,
-      "avgRealizedReturn": 0.00623,
-      "avgStageReturn": 0.00326
-    },
     "pullback|swing": {
       "hitRate": 0.1316,
       "sampleCount": 76,
@@ -83677,26 +84096,26 @@ window.JONGGA_OUTCOMES_ROLLUP = {
   "byTakeProfitProfileCell": {
     "reversal|box|weak|G-D|conservative": {
       "hitRate": 0.0,
-      "sampleCount": 7,
-      "avgRealizedReturn": 0.00702,
+      "sampleCount": 9,
+      "avgRealizedReturn": 0.00112,
       "avgStageReturn": null
     },
     "pullback|box|weak|G-D|balanced": {
       "hitRate": 0.0,
-      "sampleCount": 4,
-      "avgRealizedReturn": null,
+      "sampleCount": 6,
+      "avgRealizedReturn": -0.00463,
+      "avgStageReturn": null
+    },
+    "accumulation|box|weak|G-D|conservative": {
+      "hitRate": 0.0,
+      "sampleCount": 10,
+      "avgRealizedReturn": -0.01016,
       "avgStageReturn": null
     },
     "breakout|box|weak|G-D|conservative": {
       "hitRate": 0.0,
       "sampleCount": 2,
       "avgRealizedReturn": null,
-      "avgStageReturn": null
-    },
-    "accumulation|box|weak|G-D|conservative": {
-      "hitRate": 0.0,
-      "sampleCount": 7,
-      "avgRealizedReturn": 0.0026,
       "avgStageReturn": null
     },
     "reversal|box|weak|G-C|conservative": {
@@ -84213,26 +84632,26 @@ window.JONGGA_OUTCOMES_ROLLUP = {
   "byTakeProfitProfile": {
     "reversal|conservative": {
       "hitRate": 0.0,
-      "sampleCount": 467,
-      "avgRealizedReturn": 0.00777,
+      "sampleCount": 469,
+      "avgRealizedReturn": 0.00765,
       "avgStageReturn": null
     },
     "pullback|balanced": {
       "hitRate": 0.0,
-      "sampleCount": 168,
-      "avgRealizedReturn": -0.00155,
+      "sampleCount": 170,
+      "avgRealizedReturn": -0.0016,
+      "avgStageReturn": null
+    },
+    "accumulation|conservative": {
+      "hitRate": 0.0,
+      "sampleCount": 332,
+      "avgRealizedReturn": 0.00751,
       "avgStageReturn": null
     },
     "breakout|conservative": {
       "hitRate": 0.0,
       "sampleCount": 106,
       "avgRealizedReturn": 0.00886,
-      "avgStageReturn": null
-    },
-    "accumulation|conservative": {
-      "hitRate": 0.0,
-      "sampleCount": 329,
-      "avgRealizedReturn": 0.00798,
       "avgStageReturn": null
     },
     "pullback|conservative": {

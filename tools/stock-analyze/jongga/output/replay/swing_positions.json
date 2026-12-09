@@ -1,29 +1,5 @@
 [
   {
-    "runId": "replay-20261207-060523-df018a77",
-    "entryDate": "2026-12-04",
-    "code": "064400",
-    "name": "LG씨엔에스",
-    "strategy": "accumulation",
-    "entryPrice": 84584.5,
-    "swingTargetPrice": 98700.0,
-    "stopPrice": 81542.0,
-    "qtyPct": 100.0,
-    "sourceEntryKey": "20261204|stable|accumulation|064400"
-  },
-  {
-    "runId": "replay-20261208-060509-37e3e67b",
-    "entryDate": "2026-12-07",
-    "code": "018260",
-    "name": "삼성에스디에스",
-    "strategy": "accumulation",
-    "entryPrice": 263263.0,
-    "swingTargetPrice": 291930.0,
-    "stopPrice": 252480.0,
-    "qtyPct": 35.0,
-    "sourceEntryKey": "20261207|stable|accumulation|018260"
-  },
-  {
     "runId": "replay-20261208-060509-37e3e67b",
     "entryDate": "2026-12-07",
     "code": "034730",
@@ -48,27 +24,39 @@
     "sourceEntryKey": "20261207|stable|accumulation|006400"
   },
   {
-    "runId": "replay-20261208-060509-37e3e67b",
-    "entryDate": "2026-12-07",
-    "code": "356680",
-    "name": "엑스게이트",
+    "runId": "replay-20261209-060537-07e09f86",
+    "entryDate": "2026-12-08",
+    "code": "402340",
+    "name": "SK스퀘어",
     "strategy": "accumulation",
-    "entryPrice": 33133.1,
-    "swingTargetPrice": 36741.0,
-    "stopPrice": 31776.0,
+    "entryPrice": 767767.0,
+    "swingTargetPrice": 851370.0,
+    "stopPrice": 736320.0,
     "qtyPct": 100.0,
-    "sourceEntryKey": "20261207|stable|accumulation|356680"
+    "sourceEntryKey": "20261208|stable|accumulation|402340"
   },
   {
-    "runId": "replay-20261208-060509-37e3e67b",
-    "entryDate": "2026-12-07",
-    "code": "053300",
-    "name": "한국정보인증",
-    "strategy": "breakout",
-    "entryPrice": 10950.94,
-    "swingTargetPrice": 12362.0,
-    "stopPrice": 10940.0,
-    "qtyPct": 35.0,
-    "sourceEntryKey": "20261207|stable|breakout|053300"
+    "runId": "replay-20261209-060537-07e09f86",
+    "entryDate": "2026-12-08",
+    "code": "005930",
+    "name": "삼성전자",
+    "strategy": "accumulation",
+    "entryPrice": 186886.7,
+    "swingTargetPrice": 207237.0,
+    "stopPrice": 179232.0,
+    "qtyPct": 100.0,
+    "sourceEntryKey": "20261208|stable|accumulation|005930"
+  },
+  {
+    "runId": "replay-20261209-060537-07e09f86",
+    "entryDate": "2026-12-08",
+    "code": "036930",
+    "name": "주성엔지니어링",
+    "strategy": "accumulation",
+    "entryPrice": 153253.1,
+    "swingTargetPrice": 169941.0,
+    "stopPrice": 146976.0,
+    "qtyPct": 80.0,
+    "sourceEntryKey": "20261208|stable|accumulation|036930"
   }
 ]

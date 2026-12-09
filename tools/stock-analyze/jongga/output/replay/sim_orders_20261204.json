@@ -1198,5 +1198,25 @@
     "activeFrom": "2026-12-07T15:00:00+09:00",
     "activeUntil": "2026-12-07T15:00:00+09:00",
     "finalStatus": "cancelled"
+  },
+  {
+    "orderId": "20261204|stable|accumulation|064400-stop_touch",
+    "runId": "replay-20261207-060523-df018a77",
+    "date": "2026-12-04",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "064400",
+    "name": "LG씨엔에스",
+    "side": "SELL",
+    "orderType": "STOP",
+    "requestedAt": "2026-12-08T15:00:00+09:00",
+    "requestedPrice": 81542.0,
+    "quantityPct": 100.0,
+    "reason": "스윙 손절가 이탈",
+    "sourceEntryKey": "20261204|stable|accumulation|064400",
+    "stageKey": "stop",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-08T15:00:00+09:00",
+    "activeUntil": "2026-12-08T15:00:00+09:00"
   }
 ]

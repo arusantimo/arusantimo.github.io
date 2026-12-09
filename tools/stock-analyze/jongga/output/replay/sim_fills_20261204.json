@@ -733,5 +733,26 @@
     "barLow": 178800.0,
     "barClose": 178800.0,
     "fillRule": "openPhase_touch"
+  },
+  {
+    "orderId": "20261204|stable|accumulation|064400-stop_touch",
+    "sourceEntryKey": "20261204|stable|accumulation|064400",
+    "strategy": "accumulation",
+    "code": "064400",
+    "name": "LG씨엔에스",
+    "side": "SELL",
+    "stageKey": "stop",
+    "reason": "스윙 손절가 이탈",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-08T15:00:00+09:00",
+    "fillPrice": 81542.0,
+    "filledQuantityPct": 100.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-08T15:00:00+09:00",
+    "barOpen": 82400.0,
+    "barHigh": 90400.0,
+    "barLow": 80300.0,
+    "barClose": 89800.0,
+    "fillRule": "stop_touch"
   }
 ]
