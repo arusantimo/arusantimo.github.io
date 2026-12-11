@@ -1,6 +1,6 @@
 window.JONGGA_DATA = {
   "schemaVersion": "jongga_result.v1",
-  "generatedAt": "2026-12-10T08:34:54+00:00",
+  "generatedAt": "2026-12-11T06:05:08+00:00",
   "variant": "stable",
   "payloadSourceMode": "live",
   "rebuildable": true,
@@ -9,17 +9,6 @@ window.JONGGA_DATA = {
     {
       "code": "125490",
       "name": "한라캐스트",
-      "reasons": [
-        "투자 주의"
-      ],
-      "sources": [
-        "kind"
-      ],
-      "status": "confirmed"
-    },
-    {
-      "code": "263860",
-      "name": "지니언스",
       "reasons": [
         "투자 주의"
       ],
@@ -39,64 +28,84 @@ window.JONGGA_DATA = {
         "kind"
       ],
       "status": "confirmed"
+    },
+    {
+      "code": "053800",
+      "name": "안랩",
+      "reasons": [
+        "투자 주의",
+        "공매도 과열"
+      ],
+      "sources": [
+        "kind"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "code": "448900",
+      "name": "한국피아이엠",
+      "reasons": [
+        "투자 주의"
+      ],
+      "sources": [
+        "kind"
+      ],
+      "status": "confirmed"
     }
   ],
   "dataQuality": {
     "status": "partial",
     "counts": {
-      "total": 22,
+      "total": 21,
       "failed": 0,
       "stale": 0,
       "manual": 11,
-      "fallback": 1,
+      "fallback": 0,
       "slots": 1
     },
     "failedKeys": [
-      "toss 005930: HTTP Error 400: Bad Request",
-      "toss 006400: HTTP Error 400: Bad Request",
-      "toss 402340: HTTP Error 400: Bad Request",
-      "toss 437730: HTTP Error 400: Bad Request",
-      "toss 000660: HTTP Error 400: Bad Request",
-      "toss 009150: HTTP Error 400: Bad Request",
-      "toss 263860: HTTP Error 400: Bad Request",
-      "toss 010170: HTTP Error 400: Bad Request",
-      "toss 353200: HTTP Error 400: Bad Request",
-      "toss 158430: HTTP Error 400: Bad Request",
-      "toss 066570: HTTP Error 400: Bad Request",
-      "toss 064400: HTTP Error 400: Bad Request",
-      "toss 012330: HTTP Error 400: Bad Request",
       "toss 018260: HTTP Error 400: Bad Request",
-      "toss 053800: HTTP Error 400: Bad Request",
-      "toss 277810: HTTP Error 400: Bad Request",
+      "toss 012330: HTTP Error 400: Bad Request",
+      "toss 000660: HTTP Error 400: Bad Request",
       "toss 125490: HTTP Error 400: Bad Request",
-      "toss 030530: HTTP Error 400: Bad Request",
-      "toss 036930: HTTP Error 400: Bad Request",
-      "toss 032830: HTTP Error 400: Bad Request",
+      "toss 402340: HTTP Error 400: Bad Request",
+      "toss 009150: HTTP Error 400: Bad Request",
       "toss 042700: HTTP Error 400: Bad Request",
+      "toss 005930: HTTP Error 400: Bad Request",
+      "toss 437730: HTTP Error 400: Bad Request",
+      "toss 010170: HTTP Error 400: Bad Request",
+      "toss 064400: HTTP Error 400: Bad Request",
+      "toss 267260: HTTP Error 400: Bad Request",
+      "toss 036930: HTTP Error 400: Bad Request",
+      "toss 006400: HTTP Error 400: Bad Request",
+      "toss 448900: HTTP Error 400: Bad Request",
+      "toss 108490: HTTP Error 400: Bad Request",
+      "toss 005380: HTTP Error 400: Bad Request",
       "toss 055550: HTTP Error 400: Bad Request",
-      "news 010170: HTTP Error 410: 410",
-      "news 012330: HTTP Error 410: 410",
-      "news 064400: HTTP Error 410: 410",
-      "news 018260: HTTP Error 410: 410",
-      "news 036930: HTTP Error 410: 410",
+      "toss 053800: HTTP Error 400: Bad Request",
+      "toss 105560: HTTP Error 400: Bad Request",
+      "toss 277810: HTTP Error 400: Bad Request",
       "news 125490: HTTP Error 410: 410",
-      "news 030530: HTTP Error 410: 410",
-      "news 277810: HTTP Error 410: 410",
-      "news 055550: HTTP Error 410: 410"
+      "news 267260: HTTP Error 410: 410",
+      "news 012330: HTTP Error 410: 410",
+      "news 018260: HTTP Error 410: 410",
+      "news 437730: HTTP Error 410: 410",
+      "news 006400: HTTP Error 410: 410",
+      "news 108490: HTTP Error 410: 410",
+      "news 064400: HTTP Error 410: 410",
+      "news 277810: HTTP Error 410: 410"
     ],
     "staleKeys": [],
     "manualKeys": [
       "toss_metrics"
     ],
-    "fallbackKeys": [
-      "overtime_price"
-    ],
+    "fallbackKeys": [],
     "providerHealth": {
       "naver_mobile": {
-        "ok": 22
+        "ok": 21
       },
       "naver_chart": {
-        "ok": 22
+        "ok": 21
       },
       "naver_integration_schedule": {
         "ok": 11
@@ -106,7 +115,7 @@ window.JONGGA_DATA = {
         "stale": 0
       },
       "yahoo_intraday_30m": {
-        "ok": 22
+        "ok": 21
       },
       "toss_http_strength": {
         "ok": 0
@@ -126,29 +135,17 @@ window.JONGGA_DATA = {
       "cnbc_quote": {
         "ok": 1
       },
-      "naver_overtime_board": {
-        "fallback": 1
-      },
       "krx_pykrx_short_balance": {
-        "ok": 14
+        "ok": 16
       }
     },
-    "fallbackUsage": [
-      {
-        "key": "overtime_price",
-        "provider": "naver_overtime_board",
-        "layer": "session_close",
-        "fallbackLevel": 1,
-        "confidence": 0.4,
-        "stale": false
-      }
-    ],
+    "fallbackUsage": [],
     "collectionLog": [
       {
         "step": "vkospi_quote",
         "label": "VKOSPI 수집",
         "status": "ok",
-        "durationMs": 816.9,
+        "durationMs": 509.1,
         "detail": "VKOSPI",
         "count": 1
       },
@@ -156,7 +153,7 @@ window.JONGGA_DATA = {
         "step": "macro_quotes",
         "label": "글로벌 매크로 지표 수집",
         "status": "ok",
-        "durationMs": 283.4,
+        "durationMs": 345.4,
         "detail": "Yahoo chart 5종",
         "count": 5
       },
@@ -165,66 +162,58 @@ window.JONGGA_DATA = {
         "label": "갭 스코어 계산",
         "status": "ok",
         "durationMs": 0.1,
-        "detail": "G-C 🟡"
+        "detail": "G-D 🟠"
       },
       {
         "step": "kospi_history",
         "label": "KOSPI 히스토리 수집",
         "status": "ok",
-        "durationMs": 1383.5,
+        "durationMs": 1820.3,
         "count": 90
       },
       {
         "step": "market_context",
         "label": "시장 레짐 계산",
         "status": "ok",
-        "durationMs": 885.3,
+        "durationMs": 716.0,
         "detail": "박스권 ⚠️ (거시 완충)"
       },
       {
         "step": "top_trading",
         "label": "거래대금 상위 종목 수집",
         "status": "ok",
-        "durationMs": 39575.0,
-        "count": 22
-      },
-      {
-        "step": "overtime_price",
-        "label": "시간외 단일가 종가 보강",
-        "status": "fallback",
-        "durationMs": 796.3,
-        "detail": "정규장 종가로 대체",
-        "count": 0
+        "durationMs": 52834.3,
+        "count": 21
       },
       {
         "step": "short_balance_trend",
         "label": "대차잔고(공매도) 추이 보강 (대형주)",
         "status": "ok",
-        "durationMs": 14690.9,
-        "detail": "후보 14종목 중 14건 수집",
-        "count": 14
+        "durationMs": 20269.3,
+        "detail": "후보 16종목 중 16건 수집",
+        "count": 16
       },
       {
         "step": "stock_snapshots",
         "label": "종목 상세 스냅샷 수집",
         "status": "ok",
-        "durationMs": 5982.0,
-        "detail": "성공 22 / 실패 0",
-        "count": 22
+        "durationMs": 8203.9,
+        "detail": "성공 21 / 실패 0",
+        "count": 21
       },
       {
         "step": "http_enrichment",
         "label": "토스 API 보강 수집",
         "status": "partial",
-        "durationMs": 5904.2,
+        "durationMs": 7877.6,
         "detail": "direct-http · 체결강도 0 / 호가 0 / 틱프록시 0",
-        "count": 22
+        "count": 21
       },
       {
         "step": "entry_scoring",
         "label": "전략별 후보 계산",
         "status": "ok",
-        "durationMs": 39862.9,
+        "durationMs": 45637.0,
         "detail": "pullback 3, breakout 1, accumulation 3, reversal 3",
         "count": 10
       },
@@ -232,7 +221,7 @@ window.JONGGA_DATA = {
         "step": "browser_enrichment",
         "label": "KIND 브라우저 보강",
         "status": "ok",
-        "durationMs": 9432.0,
+        "durationMs": 10890.1,
         "detail": "playwright-chromium · KIND 2",
         "count": 2
       },
@@ -248,8 +237,8 @@ window.JONGGA_DATA = {
         "step": "blacklist_check",
         "label": "공매도 과열·투자 주의 검증",
         "status": "ok",
-        "durationMs": 61955.1,
-        "detail": "확정 3 · 미확인 0",
+        "durationMs": 50932.6,
+        "detail": "확정 4 · 미확인 0",
         "count": 10
       }
     ],
@@ -275,11 +264,11 @@ window.JONGGA_DATA = {
           },
           {
             "item": "KOSPI",
-            "value": "5351.09 (+1.71%)"
+            "value": "5085.90 (-4.96%)"
           },
           {
             "item": "VKOSPI",
-            "value": "VKOSPI 47.09"
+            "value": "VKOSPI 49.49"
           },
           {
             "item": "진입 전략",
@@ -303,27 +292,27 @@ window.JONGGA_DATA = {
           },
           {
             "item": "갭 스코어",
-            "value": "G-C 🟡 (+1.0점)"
+            "value": "G-D 🟠 (-7.5점)"
           },
           {
             "item": "갭 조정",
-            "value": "✅ 70% 진입 / ⚠️ 50% 진입"
+            "value": "⚠️ S등급만 50% 허용 / ❌ 신규 진입 보류"
           }
         ],
         "evidence": [
           {
             "item": "KOSPI 60MA",
-            "value": "5785.57",
+            "value": "5758.93",
             "verdict": "❌"
           },
           {
             "item": "KOSPI 20MA",
-            "value": "5112.63",
-            "verdict": "✅"
+            "value": "5102.39",
+            "verdict": "❌"
           },
           {
             "item": "VKOSPI",
-            "value": "VKOSPI 47.09",
+            "value": "VKOSPI 49.49",
             "verdict": "❌"
           },
           {
@@ -338,7 +327,7 @@ window.JONGGA_DATA = {
           },
           {
             "item": "거시 맥락",
-            "value": "표준 레짐 / RI 44.62419702285108",
+            "value": "표준 레짐 / RI 33.644197022851074",
             "verdict": "✅"
           }
         ],
@@ -346,7 +335,7 @@ window.JONGGA_DATA = {
         "macroOverlay": {
           "loaded": true,
           "dateAligned": true,
-          "marketAnalyzeDate": "20261210",
+          "marketAnalyzeDate": "20261211",
           "technicalRegimeLabel": "약세장 ⛔",
           "effectiveRegimeLabel": "박스권 ⚠️ (거시 완충)",
           "regimeAdjustmentReason": "펀더 앵커 92 · 버블 critical off · 펀더·버블 정당 → 박스권 완화",
@@ -359,11 +348,11 @@ window.JONGGA_DATA = {
           "bubbleIndex": 46.27,
           "bubbleCriticalTrigger": false,
           "bubbleRegimeLabel": "표준 버블 경계",
-          "riskIndex": 44.62419702285108,
-          "stageOverrideReason": "지지력 보정: raw P 58 -> adjusted P 45 · F_support 46점",
-          "kospiClose": 5351.09,
-          "kospiMa5": 5281.174,
-          "vkospiValue": 47.09,
+          "riskIndex": 33.644197022851074,
+          "stageOverrideReason": "지지력 보정: raw P 43 -> adjusted P 34 · F_support 32점",
+          "kospiClose": 5085.9,
+          "kospiMa5": 5250.044,
+          "vkospiValue": 49.49,
           "vkospiLabel": "VKOSPI",
           "riseJustifiedByMacro": true
         },
@@ -375,23 +364,23 @@ window.JONGGA_DATA = {
         "rows": [
           {
             "indicator": "NQ 선물 변화율",
-            "actualValue": "+0.36%",
-            "baseScore": "+0점",
+            "actualValue": "-2.60%",
+            "baseScore": "-2점",
             "weight": "×2.5",
-            "formula": "+0 × 2.5 = +0.0점",
-            "weightedScore": "+0.0점"
+            "formula": "-2 × 2.5 = -5.0점",
+            "weightedScore": "-5.0점"
           },
           {
             "indicator": "VIX 수준",
-            "actualValue": "+21.72",
-            "baseScore": "+0점",
+            "actualValue": "+26.23",
+            "baseScore": "-1점",
             "weight": "×2.0",
-            "formula": "+0 × 2.0 = +0.0점",
-            "weightedScore": "+0.0점"
+            "formula": "-1 × 2.0 = -2.0점",
+            "weightedScore": "-2.0점"
           },
           {
             "indicator": "미국 10년 금리 전일비",
-            "actualValue": "-13.9bp",
+            "actualValue": "-9.3bp",
             "baseScore": "+2점",
             "weight": "×1.5",
             "formula": "+2 × 1.5 = +3.0점",
@@ -399,36 +388,36 @@ window.JONGGA_DATA = {
           },
           {
             "indicator": "원달러 환율 변화",
-            "actualValue": "+4.92원",
-            "baseScore": "+0점",
+            "actualValue": "+13.17원",
+            "baseScore": "-1점",
             "weight": "×1.5",
-            "formula": "+0 × 1.5 = +0.0점",
-            "weightedScore": "+0.0점"
+            "formula": "-1 × 1.5 = -1.5점",
+            "weightedScore": "-1.5점"
           },
           {
             "indicator": "SOX 전일 변화율",
-            "actualValue": "-4.14%",
+            "actualValue": "-12.07%",
             "baseScore": "-2점",
             "weight": "×1.0",
             "formula": "-2 × 1.0 = -2.0점",
             "weightedScore": "-2.0점"
           }
         ],
-        "totalScore": "+1.0점",
-        "grade": "G-C 🟡",
-        "code": "G-C",
-        "entryAdjustment": "✅ 70% 진입 / ⚠️ 50% 진입",
-        "sellAdjustment": "프리마켓 갭업 기준 -0.5%p 하향 | 손절폭 -0.5%p 축소",
-        "swingAdjustment": "조건부 허용",
+        "totalScore": "-7.5점",
+        "grade": "G-D 🟠",
+        "code": "G-D",
+        "entryAdjustment": "⚠️ S등급만 50% 허용 / ❌ 신규 진입 보류",
+        "sellAdjustment": "프리마켓 첫 가격 즉시 50% 정리 | 손절폭 -1%p 축소",
+        "swingAdjustment": "금지",
         "note": "실시간 공개 시세(Yahoo chart API) 기준입니다.",
         "isFresh": true,
         "freshnessStatus": "fresh",
         "macroAsOf": {
-          "nq": "2026-12-11T04:59:00+00:00",
-          "vix": "2026-12-10T21:15:00+00:00",
-          "tnx": "2026-12-10T20:00:00+00:00",
-          "krw": "2026-12-10T23:59:00+00:00",
-          "sox": "2026-12-11T01:00:00+00:00"
+          "nq": "2026-12-12T04:59:00+00:00",
+          "vix": "2026-12-11T21:15:00+00:00",
+          "tnx": "2026-12-11T20:00:00+00:00",
+          "krw": "2026-12-11T23:59:00+00:00",
+          "sox": "2026-12-12T01:00:00+00:00"
         },
         "staleKeys": []
       },
@@ -436,15 +425,15 @@ window.JONGGA_DATA = {
         "pullback": [
           {
             "rank": 1,
-            "name": "삼성에스디에스",
-            "code": "018260",
-            "strictScore": 11.4,
-            "signalScore": 11.4,
-            "score": 11.4,
+            "name": "한라캐스트",
+            "code": "125490",
+            "strictScore": 9.0,
+            "signalScore": 9.0,
+            "score": 9.0,
             "scoreMax": 13.0,
-            "effectiveScoreMax": 12.5,
-            "gradeScore": 9.1,
-            "grade": "S",
+            "effectiveScoreMax": 11.0,
+            "gradeScore": 8.2,
+            "grade": "A",
             "overnightGapPenalty": 0.0,
             "scoreBreakdown": [
               {
@@ -453,7 +442,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.0,
                 "maxPoints": 2.0,
                 "evalStatus": "met",
-                "note": "외인 -18,051주 / 기관 102,361주 · 당일 순매수"
+                "note": "외인 471,859주 / 기관 54,429주 · 당일 순매수"
               },
               {
                 "code": "P2",
@@ -461,7 +450,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.5,
                 "maxPoints": 1.5,
                 "evalStatus": "met",
-                "note": "종가 295,500 · 5MA·10MA·20MA 중 5MA, 10MA, 20MA 위"
+                "note": "종가 14,690 · 5MA·10MA·20MA 중 5MA, 10MA, 20MA 위"
               },
               {
                 "code": "C1",
@@ -469,7 +458,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.0,
                 "maxPoints": 1.0,
                 "evalStatus": "met",
-                "note": "양봉 (시가 276,500 ≤ 종가 295,500)"
+                "note": "아래꼬리:몸통 14.67 (필요 ≥ 1.0)"
               },
               {
                 "code": "C5",
@@ -485,7 +474,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.5,
                 "maxPoints": 2.5,
                 "evalStatus": "met",
-                "note": "52주 고가 대비 -24.0% (≥12% 만점·8~12% 부분) · 충족"
+                "note": "52주 고가 대비 -42.1% (≥12% 만점·8~12% 부분) · 충족"
               },
               {
                 "code": "D2",
@@ -493,7 +482,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.0,
                 "maxPoints": 2.0,
                 "evalStatus": "met",
-                "note": "수급추세 +2 (≥+2 만점·+1 부분) · 충족"
+                "note": "수급추세 +4 (≥+2 만점·+1 부분) · 충족"
               },
               {
                 "code": "D3",
@@ -501,15 +490,15 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.0,
                 "maxPoints": 2.0,
                 "evalStatus": "met",
-                "note": "거래량 209% (≥100% 만점·80~100% 부분) · 충족"
+                "note": "거래량 473% (≥100% 만점·80~100% 부분) · 충족"
               },
               {
                 "code": "D4",
-                "strictPoints": 1.5,
-                "signalPoints": 1.5,
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
                 "maxPoints": 1.5,
-                "evalStatus": "met",
-                "note": "대차잔고 -36.0% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 숏커버링 징후) · 충족"
+                "evalStatus": "data_missing",
+                "note": "대차잔고 추이 데이터 부족 (대형주만 수집)"
               },
               {
                 "code": "V1",
@@ -521,31 +510,31 @@ window.JONGGA_DATA = {
               }
             ],
             "scoreScope": "pullback",
-            "statusLabel": "매매금지(핵심 Gate 미충족: G8)",
+            "statusLabel": "매수추천",
             "strategy": "pullback",
             "gates": [
               {
                 "code": "G0",
                 "status": "✅",
-                "note": "최근 20일 최대 거래량 급증 301% (필요 ≥ 200%)",
+                "note": "최근 20일 최대 거래량 급증 639% (필요 ≥ 200%)",
                 "evalStatus": "met"
               },
               {
                 "code": "G1",
                 "status": "✅",
-                "note": "5MA 271,700 > 20MA 225,325 > 60MA 216,633 · 상승선 5MA, 20MA, 60MA",
+                "note": "5MA 13,166 > 20MA 11,816 > 60MA 11,087 · 상승선 5MA, 20MA, 60MA",
                 "evalStatus": "met"
               },
               {
                 "code": "G2",
                 "status": "✅",
-                "note": "종가 295,500 / 60MA 216,633",
+                "note": "종가 14,690 / 60MA 11,087",
                 "evalStatus": "met"
               },
               {
                 "code": "G3",
                 "status": "✅",
-                "note": "주봉 RSI 65.0 (필요 ≥ 50)",
+                "note": "주봉 RSI 58.3 (필요 ≥ 50)",
                 "evalStatus": "met"
               },
               {
@@ -557,49 +546,49 @@ window.JONGGA_DATA = {
               {
                 "code": "G5",
                 "status": "⚠️",
-                "note": "KOSPI 5,351 / 5MA 5,281 (+1.3%) · VKOSPI 47.1 · 변동성 경계",
+                "note": "KOSPI 5,086 / 5MA 5,250 (-3.1%) · VKOSPI 49.5 · KOSPI 단기 추세 이탈",
                 "evalStatus": "not_met"
               },
               {
                 "code": "G6",
                 "status": "✅",
-                "note": "당일 등락 +6.87% (필요 ≤ +12%)",
+                "note": "당일 등락 -2.46% (필요 ≤ +12%)",
                 "evalStatus": "met"
               },
               {
                 "code": "G7",
                 "status": "✅",
-                "note": "주봉 RSI 65.0 (필요 ≤ 80)",
+                "note": "주봉 RSI 58.3 (필요 ≤ 80)",
                 "evalStatus": "met"
               },
               {
                 "code": "G8",
-                "status": "⛔",
-                "note": "이격 20MA +31.1% (필요 ≤ +25%) · 60MA +36.4% (필요 ≤ +60%) · 과이격(지지선 눌림 아님)",
-                "evalStatus": "not_met"
+                "status": "✅",
+                "note": "이격 20MA +24.3% (필요 ≤ +25%) · 60MA +32.5% (필요 ≤ +60%)",
+                "evalStatus": "met"
               },
               {
                 "code": "Q1",
                 "status": "✅",
-                "note": "52주 고가 대비 -24.0% (≥12%) · 거래량 209% (≥80%) · 수급추세 +2 (≥0) · 진짜 눌림+반등 거래량+수급 유지",
+                "note": "52주 고가 대비 -42.1% (≥12%) · 거래량 473% (≥80%) · 수급추세 +4 (≥0) · 진짜 눌림+반등 거래량+수급 유지",
                 "evalStatus": "met"
               },
               {
                 "code": "G9",
-                "status": "✅",
-                "note": "복합 지지 강도 90점 · 현재가 아래 유효 family 4개",
-                "evalStatus": "met"
+                "status": "⚠️",
+                "note": "복합 지지선은 있으나 합의 강도가 중간 수준입니다.",
+                "evalStatus": "not_met"
               },
               {
                 "code": "G10",
                 "status": "✅",
-                "note": "당일 거래량 / 앵커 거래량 70% · 시가 276,500 / 종가 295,500 / 전일 종가 276,500 · 거래량 함정 아님",
+                "note": "당일 거래량 / 앵커 거래량 74% · 시가 14,720 / 종가 14,690 / 전일 종가 15,060 · 거래량 함정 아님",
                 "evalStatus": "met"
               },
               {
                 "code": "G11",
                 "status": "✅",
-                "note": "종가 295,500 / 앵커 중심값 257,250 / 복합 지지 213,439 · 앵커·지지 방어",
+                "note": "종가 14,690 / 앵커 중심값 13,825 / 복합 지지 11,916 · 앵커·지지 방어",
                 "evalStatus": "met"
               },
               {
@@ -618,37 +607,32 @@ window.JONGGA_DATA = {
             "matchedRules": [
               {
                 "code": "S2",
-                "note": "외인 -18,051주 / 기관 102,361주 · 당일 순매수",
+                "note": "외인 471,859주 / 기관 54,429주 · 당일 순매수",
                 "evalStatus": "met"
               },
               {
                 "code": "P2",
-                "note": "종가 295,500 · 5MA·10MA·20MA 중 5MA, 10MA, 20MA 위",
+                "note": "종가 14,690 · 5MA·10MA·20MA 중 5MA, 10MA, 20MA 위",
                 "evalStatus": "met"
               },
               {
                 "code": "C1",
-                "note": "양봉 (시가 276,500 ≤ 종가 295,500)",
+                "note": "아래꼬리:몸통 14.67 (필요 ≥ 1.0)",
                 "evalStatus": "met"
               },
               {
                 "code": "D1",
-                "note": "52주 고가 대비 -24.0% (≥12% 만점·8~12% 부분) · 충족",
+                "note": "52주 고가 대비 -42.1% (≥12% 만점·8~12% 부분) · 충족",
                 "evalStatus": "met"
               },
               {
                 "code": "D2",
-                "note": "수급추세 +2 (≥+2 만점·+1 부분) · 충족",
+                "note": "수급추세 +4 (≥+2 만점·+1 부분) · 충족",
                 "evalStatus": "met"
               },
               {
                 "code": "D3",
-                "note": "거래량 209% (≥100% 만점·80~100% 부분) · 충족",
-                "evalStatus": "met"
-              },
-              {
-                "code": "D4",
-                "note": "대차잔고 -36.0% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 숏커버링 징후) · 충족",
+                "note": "거래량 473% (≥100% 만점·80~100% 부분) · 충족",
                 "evalStatus": "met"
               }
             ],
@@ -657,102 +641,66 @@ window.JONGGA_DATA = {
                 "code": "C5",
                 "note": "뉴스 수집 실패: HTTP Error 410: 410",
                 "evalStatus": "data_missing"
+              },
+              {
+                "code": "D4",
+                "note": "대차잔고 추이 데이터 부족 (대형주만 수집)",
+                "evalStatus": "data_missing"
               }
             ],
-            "currentPrice": 295500,
-            "previousClose": 276500,
-            "dailyChange": 19000,
-            "dailyChangePct": 6.87,
-            "dailyDirection": "up",
-            "entryPriceText": "295,500원 (당일 종가 기준)",
-            "entryPrice": 295500,
+            "currentPrice": 14690,
+            "previousClose": 15060,
+            "dailyChange": -370,
+            "dailyChangePct": -2.46,
+            "dailyDirection": "down",
+            "entryPriceText": "14,690원 (당일 종가 기준)",
+            "entryPrice": 14690,
             "entryMeta": "당일 종가 기준",
-            "marketCapTrillion": 22.865099999999998,
-            "marketCapRank": 27,
+            "marketCapTrillion": 0.5369,
+            "marketCapRank": 426,
             "marketCapUniverseCount": 2553,
-            "keyPoint": "5/20/60MA 정렬과 거래대금 상위 여부를 공개 데이터로 점검했습니다. 외인 -18,051주 / 기관 102,361주. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
+            "keyPoint": "5/20/60MA 정렬과 거래대금 상위 여부를 공개 데이터로 점검했습니다. 외인 471,859주 / 기관 54,429주. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
             "notes": [
               "마지막 1시간 평균 체결강도 데이터 부족",
-              "뉴스 수집 실패: HTTP Error 410: 410"
+              "뉴스 수집 실패: HTTP Error 410: 410",
+              "대차잔고 추이 데이터 부족 (대형주만 수집)"
             ],
             "toss": {},
             "eventFilter": {
               "blocked": false,
               "earningsDays": null,
               "corporateActionDays": null,
-              "note": "KIND 최근공시 2026-12-07까지 위험 공시 없음",
+              "note": "KIND 최근공시 2026-11-25까지 위험 공시 없음",
               "source": "kind_playwright_recent_disclosure"
             },
             "pullbackContext": {
               "support": {
-                "summary": "주지지 213,439원 (27.77% 아래) · 강도 90점 · family 4개 · 수평 지지·스윙로우 군집·매물대 지지",
+                "summary": "주지지 11,916원 (18.88% 아래) · 강도 65점 · family 4개 · 수평 지지·매물대 지지",
                 "lines": [
                   {
                     "label": "복합 지지",
-                    "price": 213439,
-                    "distancePct": 27.77,
+                    "price": 11916,
+                    "distancePct": 18.88,
                     "families": [
                       "horizontal",
-                      "swingCluster",
                       "volumeShelf"
                     ],
                     "familyLabels": [
                       "수평 지지",
-                      "스윙로우 군집",
                       "매물대 지지"
                     ],
-                    "familyCount": 3,
-                    "count": 30,
-                    "lastSeenDaysAgo": 5,
-                    "strengthPoints": 90,
+                    "familyCount": 2,
+                    "count": 12,
+                    "lastSeenDaysAgo": 2,
+                    "strengthPoints": 65,
                     "consensusBonus": 10,
                     "valid": true,
                     "role": "primary"
                   },
                   {
                     "label": "복합 지지",
-                    "price": 218229,
-                    "distancePct": 26.15,
-                    "families": [
-                      "horizontal",
-                      "volumeShelf"
-                    ],
-                    "familyLabels": [
-                      "수평 지지",
-                      "매물대 지지"
-                    ],
-                    "familyCount": 2,
-                    "count": 24,
-                    "lastSeenDaysAgo": 15,
-                    "strengthPoints": 65,
-                    "consensusBonus": 10,
-                    "valid": true,
-                    "role": "secondary"
-                  },
-                  {
-                    "label": "복합 지지",
-                    "price": 206053,
-                    "distancePct": 30.27,
-                    "families": [
-                      "horizontal",
-                      "volumeShelf"
-                    ],
-                    "familyLabels": [
-                      "수평 지지",
-                      "매물대 지지"
-                    ],
-                    "familyCount": 2,
-                    "count": 18,
-                    "lastSeenDaysAgo": 7,
-                    "strengthPoints": 65,
-                    "consensusBonus": 10,
-                    "valid": true,
-                    "role": "secondary"
-                  },
-                  {
-                    "label": "복합 지지",
-                    "price": 189568,
-                    "distancePct": 35.85,
+                    "price": 11490,
+                    "distancePct": 21.78,
                     "families": [
                       "horizontal",
                       "swingCluster"
@@ -762,8 +710,8 @@ window.JONGGA_DATA = {
                       "스윙로우 군집"
                     ],
                     "familyCount": 2,
-                    "count": 8,
-                    "lastSeenDaysAgo": 9,
+                    "count": 12,
+                    "lastSeenDaysAgo": 3,
                     "strengthPoints": 65,
                     "consensusBonus": 10,
                     "valid": true,
@@ -771,8 +719,28 @@ window.JONGGA_DATA = {
                   },
                   {
                     "label": "복합 지지",
-                    "price": 275916,
-                    "distancePct": 6.63,
+                    "price": 9249,
+                    "distancePct": 37.04,
+                    "families": [
+                      "horizontal",
+                      "swingCluster"
+                    ],
+                    "familyLabels": [
+                      "수평 지지",
+                      "스윙로우 군집"
+                    ],
+                    "familyCount": 2,
+                    "count": 11,
+                    "lastSeenDaysAgo": 14,
+                    "strengthPoints": 65,
+                    "consensusBonus": 10,
+                    "valid": true,
+                    "role": "secondary"
+                  },
+                  {
+                    "label": "복합 지지",
+                    "price": 12554,
+                    "distancePct": 14.54,
                     "families": [
                       "eventAnchors",
                       "horizontal"
@@ -782,8 +750,28 @@ window.JONGGA_DATA = {
                       "수평 지지"
                     ],
                     "familyCount": 2,
-                    "count": 3,
-                    "lastSeenDaysAgo": 0,
+                    "count": 5,
+                    "lastSeenDaysAgo": 1,
+                    "strengthPoints": 60,
+                    "consensusBonus": 10,
+                    "valid": true,
+                    "role": "secondary"
+                  },
+                  {
+                    "label": "복합 지지",
+                    "price": 11088,
+                    "distancePct": 24.52,
+                    "families": [
+                      "eventAnchors",
+                      "horizontal"
+                    ],
+                    "familyLabels": [
+                      "급증봉 저점",
+                      "수평 지지"
+                    ],
+                    "familyCount": 2,
+                    "count": 6,
+                    "lastSeenDaysAgo": 11,
                     "strengthPoints": 60,
                     "consensusBonus": 10,
                     "valid": true,
@@ -792,30 +780,28 @@ window.JONGGA_DATA = {
                 ],
                 "primaryLine": {
                   "label": "복합 지지",
-                  "price": 213439,
-                  "distancePct": 27.77,
+                  "price": 11916,
+                  "distancePct": 18.88,
                   "families": [
                     "horizontal",
-                    "swingCluster",
                     "volumeShelf"
                   ],
                   "familyLabels": [
                     "수평 지지",
-                    "스윙로우 군집",
                     "매물대 지지"
                   ],
-                  "familyCount": 3,
-                  "count": 30,
-                  "lastSeenDaysAgo": 5,
-                  "strengthPoints": 90,
+                  "familyCount": 2,
+                  "count": 12,
+                  "lastSeenDaysAgo": 2,
+                  "strengthPoints": 65,
                   "consensusBonus": 10,
                   "valid": true,
                   "role": "primary"
                 },
-                "strengthScore": 90,
-                "strengthLabel": "strong",
-                "warningLevel": "clear",
-                "warningReason": "수평 지지·스윙로우 군집·매물대 지지 합의가 겹친 주지지선이 확인됩니다.",
+                "strengthScore": 65,
+                "strengthLabel": "watch",
+                "warningLevel": "warning",
+                "warningReason": "복합 지지선은 있으나 합의 강도가 중간 수준입니다.",
                 "activeFamilyCount": 4,
                 "barCount": 60
               },
@@ -825,111 +811,77 @@ window.JONGGA_DATA = {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 178650,
-                    "distancePct": 39.54,
+                    "price": 7790,
+                    "distancePct": 46.97,
+                    "count": 2,
+                    "lastSeenDaysAgo": 24,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 7720,
+                    "bandHigh": 7850
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 8678,
+                    "distancePct": 40.93,
                     "count": 3,
-                    "lastSeenDaysAgo": 11,
+                    "lastSeenDaysAgo": 22,
                     "valid": true,
                     "weight": 30,
                     "sources": [
                       "close",
                       "low"
                     ],
-                    "bandLow": 178400,
-                    "bandHigh": 178900
+                    "bandLow": 8570,
+                    "bandHigh": 8770
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 189886,
-                    "distancePct": 35.74,
-                    "count": 6,
-                    "lastSeenDaysAgo": 9,
+                    "price": 8922,
+                    "distancePct": 39.26,
+                    "count": 3,
+                    "lastSeenDaysAgo": 18,
                     "valid": true,
                     "weight": 30,
                     "sources": [
                       "close",
                       "low"
                     ],
-                    "bandLow": 187000,
-                    "bandHigh": 191600
+                    "bandLow": 8890,
+                    "bandHigh": 8950
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 195662,
-                    "distancePct": 33.79,
-                    "count": 13,
-                    "lastSeenDaysAgo": 10,
+                    "price": 9268,
+                    "distancePct": 36.91,
+                    "count": 8,
+                    "lastSeenDaysAgo": 14,
                     "valid": true,
                     "weight": 30,
                     "sources": [
                       "close",
                       "low"
                     ],
-                    "bandLow": 192800,
-                    "bandHigh": 198100
+                    "bandLow": 9070,
+                    "bandHigh": 9380
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 200278,
-                    "distancePct": 32.22,
+                    "price": 9589,
+                    "distancePct": 34.72,
                     "count": 9,
-                    "lastSeenDaysAgo": 8,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 198700,
-                    "bandHigh": 202500
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 205346,
-                    "distancePct": 30.51,
-                    "count": 11,
-                    "lastSeenDaysAgo": 7,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 203500,
-                    "bandHigh": 207000
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 214037,
-                    "distancePct": 27.57,
-                    "count": 22,
-                    "lastSeenDaysAgo": 5,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 208500,
-                    "bandHigh": 217000
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 219156,
-                    "distancePct": 25.84,
-                    "count": 13,
                     "lastSeenDaysAgo": 16,
                     "valid": true,
                     "weight": 30,
@@ -937,50 +889,118 @@ window.JONGGA_DATA = {
                       "close",
                       "low"
                     ],
-                    "bandLow": 217500,
-                    "bandHigh": 222000
+                    "bandLow": 9410,
+                    "bandHigh": 9700
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 224545,
-                    "distancePct": 24.01,
+                    "price": 9917,
+                    "distancePct": 32.49,
                     "count": 9,
-                    "lastSeenDaysAgo": 17,
+                    "lastSeenDaysAgo": 14,
                     "valid": true,
                     "weight": 30,
                     "sources": [
                       "close",
                       "low"
                     ],
-                    "bandLow": 222500,
-                    "bandHigh": 227500
+                    "bandLow": 9800,
+                    "bandHigh": 10040
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 233083,
-                    "distancePct": 21.12,
+                    "price": 10142,
+                    "distancePct": 30.96,
                     "count": 6,
-                    "lastSeenDaysAgo": 4,
+                    "lastSeenDaysAgo": 13,
                     "valid": true,
                     "weight": 30,
                     "sources": [
                       "close",
                       "low"
                     ],
-                    "bandLow": 231500,
-                    "bandHigh": 235500
+                    "bandLow": 10070,
+                    "bandHigh": 10240
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 241250,
-                    "distancePct": 18.36,
-                    "count": 2,
+                    "price": 10515,
+                    "distancePct": 28.42,
+                    "count": 4,
+                    "lastSeenDaysAgo": 29,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 10450,
+                    "bandHigh": 10620
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 10857,
+                    "distancePct": 26.09,
+                    "count": 5,
+                    "lastSeenDaysAgo": 13,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 10770,
+                    "bandHigh": 10970
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 11126,
+                    "distancePct": 24.26,
+                    "count": 5,
+                    "lastSeenDaysAgo": 11,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 11040,
+                    "bandHigh": 11240
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 11546,
+                    "distancePct": 21.4,
+                    "count": 10,
+                    "lastSeenDaysAgo": 3,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 11420,
+                    "bandHigh": 11690
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 11908,
+                    "distancePct": 18.94,
+                    "count": 8,
                     "lastSeenDaysAgo": 2,
                     "valid": true,
                     "weight": 30,
@@ -988,25 +1008,109 @@ window.JONGGA_DATA = {
                       "close",
                       "low"
                     ],
-                    "bandLow": 239500,
-                    "bandHigh": 243000
+                    "bandLow": 11750,
+                    "bandHigh": 12020
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 275333,
-                    "distancePct": 6.82,
-                    "count": 2,
-                    "lastSeenDaysAgo": 0,
+                    "price": 12259,
+                    "distancePct": 16.55,
+                    "count": 7,
+                    "lastSeenDaysAgo": 2,
                     "valid": true,
                     "weight": 30,
                     "sources": [
                       "close",
                       "low"
                     ],
-                    "bandLow": 273000,
-                    "bandHigh": 276500
+                    "bandLow": 12150,
+                    "bandHigh": 12410
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 12558,
+                    "distancePct": 14.51,
+                    "count": 4,
+                    "lastSeenDaysAgo": 1,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 12450,
+                    "bandHigh": 12670
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 12903,
+                    "distancePct": 12.16,
+                    "count": 2,
+                    "lastSeenDaysAgo": 9,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 12850,
+                    "bandHigh": 12980
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 13257,
+                    "distancePct": 9.76,
+                    "count": 3,
+                    "lastSeenDaysAgo": 7,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 13190,
+                    "bandHigh": 13360
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 13495,
+                    "distancePct": 8.13,
+                    "count": 2,
+                    "lastSeenDaysAgo": 6,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 13460,
+                    "bandHigh": 13530
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 13827,
+                    "distancePct": 5.88,
+                    "count": 3,
+                    "lastSeenDaysAgo": 6,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close"
+                    ],
+                    "bandLow": 13790,
+                    "bandHigh": 13860
                   }
                 ],
                 "swingCluster": [
@@ -1014,29 +1118,29 @@ window.JONGGA_DATA = {
                     "family": "swingCluster",
                     "familyLabel": "스윙로우 군집",
                     "label": "스윙로우 군집",
-                    "price": 189250,
-                    "distancePct": 35.96,
-                    "count": 2,
-                    "lastSeenDaysAgo": 24,
+                    "price": 9230,
+                    "distancePct": 37.17,
+                    "count": 3,
+                    "lastSeenDaysAgo": 14,
                     "valid": true,
                     "weight": 25,
-                    "pivotCount": 2,
-                    "bandLow": 188000,
-                    "bandHigh": 190500
+                    "pivotCount": 3,
+                    "bandLow": 9170,
+                    "bandHigh": 9310
                   },
                   {
                     "family": "swingCluster",
                     "familyLabel": "스윙로우 군집",
                     "label": "스윙로우 군집",
-                    "price": 214250,
-                    "distancePct": 27.5,
+                    "price": 11435,
+                    "distancePct": 22.16,
                     "count": 2,
-                    "lastSeenDaysAgo": 50,
+                    "lastSeenDaysAgo": 3,
                     "valid": true,
                     "weight": 25,
                     "pivotCount": 2,
-                    "bandLow": 214000,
-                    "bandHigh": 214500
+                    "bandLow": 11420,
+                    "bandHigh": 11450
                   }
                 ],
                 "volumeShelf": [
@@ -1044,46 +1148,46 @@ window.JONGGA_DATA = {
                     "family": "volumeShelf",
                     "familyLabel": "매물대 지지",
                     "label": "매물대 지지",
-                    "price": 217302,
-                    "distancePct": 26.46,
-                    "count": 11,
-                    "lastSeenDaysAgo": 15,
+                    "price": 14277,
+                    "distancePct": 2.81,
+                    "count": 1,
+                    "lastSeenDaysAgo": 1,
                     "valid": true,
                     "weight": 25,
-                    "volume": 1976401,
-                    "binIndex": 8,
-                    "binLow": 214667,
-                    "binHigh": 219938
+                    "volume": 15059537,
+                    "binIndex": 19,
+                    "binLow": 14109,
+                    "binHigh": 14445
                   },
                   {
                     "family": "volumeShelf",
                     "familyLabel": "매물대 지지",
                     "label": "매물대 지지",
-                    "price": 212031,
-                    "distancePct": 28.25,
-                    "count": 6,
-                    "lastSeenDaysAgo": 6,
-                    "valid": true,
+                    "price": 14949,
+                    "distancePct": -1.77,
+                    "count": 1,
+                    "lastSeenDaysAgo": 0,
+                    "valid": false,
                     "weight": 25,
-                    "volume": 1888548,
-                    "binIndex": 7,
-                    "binLow": 209396,
-                    "binHigh": 214667
+                    "volume": 11139127,
+                    "binIndex": 21,
+                    "binLow": 14781,
+                    "binHigh": 15118
                   },
                   {
                     "family": "volumeShelf",
                     "familyLabel": "매물대 지지",
                     "label": "매물대 지지",
-                    "price": 206760,
-                    "distancePct": 30.03,
-                    "count": 7,
-                    "lastSeenDaysAgo": 8,
+                    "price": 11923,
+                    "distancePct": 18.84,
+                    "count": 4,
+                    "lastSeenDaysAgo": 3,
                     "valid": true,
                     "weight": 25,
-                    "volume": 1784395,
-                    "binIndex": 6,
-                    "binLow": 204125,
-                    "binHigh": 209396
+                    "volume": 11115481,
+                    "binIndex": 12,
+                    "binLow": 11755,
+                    "binHigh": 12091
                   }
                 ],
                 "eventAnchors": [
@@ -1091,81 +1195,81 @@ window.JONGGA_DATA = {
                     "family": "eventAnchors",
                     "familyLabel": "급증봉 저점",
                     "label": "급증봉 저점",
-                    "price": 172500,
-                    "distancePct": 41.62,
+                    "price": 10070,
+                    "distancePct": 31.45,
                     "count": 1,
                     "lastSeenDaysAgo": 13,
                     "valid": true,
                     "weight": 20,
-                    "burstRatioPct": 325.6,
+                    "burstRatioPct": 399.9,
                     "anchorCount": 1
                   },
                   {
                     "family": "eventAnchors",
                     "familyLabel": "급증봉 저점",
                     "label": "급증봉 저점",
-                    "price": 235000,
-                    "distancePct": 20.47,
+                    "price": 11050,
+                    "distancePct": 24.78,
                     "count": 1,
-                    "lastSeenDaysAgo": 4,
+                    "lastSeenDaysAgo": 12,
                     "valid": true,
                     "weight": 20,
-                    "burstRatioPct": 308.9,
+                    "burstRatioPct": 274.9,
                     "anchorCount": 1
                   },
                   {
                     "family": "eventAnchors",
                     "familyLabel": "급증봉 저점",
                     "label": "급증봉 저점",
-                    "price": 244500,
-                    "distancePct": 17.26,
-                    "count": 2,
-                    "lastSeenDaysAgo": 2,
+                    "price": 12550,
+                    "distancePct": 14.57,
+                    "count": 1,
+                    "lastSeenDaysAgo": 1,
                     "valid": true,
                     "weight": 20,
-                    "burstRatioPct": 386.4,
-                    "anchorCount": 2
+                    "burstRatioPct": 886.9,
+                    "anchorCount": 1
                   },
                   {
                     "family": "eventAnchors",
                     "familyLabel": "급증봉 저점",
                     "label": "급증봉 저점",
-                    "price": 276500,
-                    "distancePct": 6.43,
+                    "price": 14250,
+                    "distancePct": 3.0,
                     "count": 1,
                     "lastSeenDaysAgo": 0,
                     "valid": true,
                     "weight": 20,
-                    "burstRatioPct": 209.4,
+                    "burstRatioPct": 472.9,
                     "anchorCount": 1
                   }
                 ]
               },
               "volumeBurst": {
-                "summary": "최근 20일 최대 거래량 301% (3일 전) · 200%+ 급증 3회",
-                "burstCount": 3,
-                "maxRatioPct": 301.2,
-                "latestBurstDaysAgo": 2
+                "summary": "최근 20일 최대 거래량 639% (전일) · 200%+ 급증 1회",
+                "burstCount": 1,
+                "maxRatioPct": 639.3,
+                "latestBurstDaysAgo": 1
               },
               "anchor": {
-                "date": "20261207",
-                "open": 248000,
-                "close": 266500,
-                "high": 277000,
-                "low": 246000,
-                "bodyMid": 257250,
-                "volume": 1379598.0,
-                "volumeRatio": 3.86,
-                "daysAgo": 3
+                "date": "20261210",
+                "open": 12590,
+                "close": 15060,
+                "high": 15120,
+                "low": 12550,
+                "bodyMid": 13825,
+                "volume": 15059537.0,
+                "volumeRatio": 8.87,
+                "daysAgo": 1
               },
               "trapDiagnostics": {
                 "volumeTrap": {
                   "status": "✅",
-                  "summary": "당일 거래량 / 앵커 거래량 70% · 시가 276,500 / 종가 295,500 / 전일 종가 276,500 · 거래량 함정 아님"
+                  "summary": "당일 거래량 / 앵커 거래량 74% · 시가 14,720 / 종가 14,690 / 전일 종가 15,060 · 거래량 함정 아님"
                 },
                 "supportDefense": {
                   "status": "✅",
-                  "summary": "종가 295,500 / 앵커 중심값 257,250 / 복합 지지 213,439 · 앵커·지지 방어"
+                  "summary": "종가 14,690 / 앵커 중심값 13,825 / 복합 지지 11,916 · 앵커·지지 방어"
                 },
                 "intradayClose": {
                   "status": "⚠️",
@@ -1193,12 +1297,1258 @@ window.JONGGA_DATA = {
               "strategyFit": "favorable",
               "scoreDelta": 0.75,
               "summary": "유리 (고변동성 장세라 눌림목 반등 포착에 유리합니다)",
-              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세라 눌림목 반등 포착에 유리합니다. VKOSPI 47.09, ATR10 8.22%, 일간 표준편차 5.49%, 당일 레인지 8.14%.",
+              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세라 눌림목 반등 포착에 유리합니다. VKOSPI 49.49, ATR10 10.04%, 일간 표준편차 7.78%, 당일 레인지 10.23%.",
               "metrics": {
-                "atrPct10": 8.22,
-                "returnStd20": 5.49,
-                "todayRangePct": 8.14,
-                "vkospi": 47.09
+                "atrPct10": 10.04,
+                "returnStd20": 7.78,
+                "todayRangePct": 10.23,
+                "vkospi": 49.49
+              },
+              "strategyLabel": "눌림목"
+            },
+            "manualInput": {
+              "required": true,
+              "fields": [
+                {
+                  "fieldKey": "toss.avgStrength",
+                  "label": "당일 평균 체결강도 (%)",
+                  "sourceName": "토스증권 주문 화면",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A125490/order",
+                  "copyHint": "체결강도 평균 값을 그대로 복사해 붙여넣습니다.",
+                  "instructions": [
+                    "토스증권에서 한라캐스트 (125490) 주문 화면을 엽니다.",
+                    "체결강도 영역의 당일 평균 값을 확인합니다.",
+                    "예: 98.4 처럼 숫자만 붙여넣습니다."
+                  ]
+                },
+                {
+                  "fieldKey": "toss.lastHourAvgStrength",
+                  "label": "마지막 1시간 평균 체결강도 (%)",
+                  "sourceName": "토스증권 체결강도 분봉 화면",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A125490/chart",
+                  "copyHint": "마감 전 최근 1시간 평균 체결강도만 붙여넣습니다.",
+                  "instructions": [
+                    "토스증권에서 한라캐스트 (125490) 차트 화면을 엽니다.",
+                    "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
+                    "예: 101.5 처럼 숫자만 붙여넣습니다."
+                  ]
+                }
+              ],
+              "missingFieldCodes": [
+                "toss.avgStrength",
+                "toss.lastHourAvgStrength"
+              ],
+              "summary": "수동 입력이 필요한 필드만 남겨둔 항목입니다.",
+              "source": "browser_manual_override"
+            },
+            "pullbackStopPolicy": {
+              "version": "pullback-stop-v1",
+              "anchorSource": "volume_surge_bullish_candle",
+              "anchorLookbackDays": 20,
+              "anchorDate": "20261210",
+              "anchorOpen": 12590,
+              "anchorClose": 15060,
+              "anchorHigh": 15120,
+              "anchorLow": 12550,
+              "anchorBodyMid": 13825,
+              "anchorVolumeRatio": 8.87,
+              "anchorStopMode": "body_mid",
+              "anchorStopPrice": 13825,
+              "ma10Price": 13210,
+              "ma10PrevPrice": 12986,
+              "ma20Price": 11816,
+              "ma20PrevPrice": 11578,
+              "ma10WarningPrice": null,
+              "hardStopPrice": 13825,
+              "fallbackStopPrice": 14176,
+              "effectiveStopPrice": 14176,
+              "warningRuleSummary": "10일선 경고 없음",
+              "hardStopRuleSummary": "1차 hard stop = MAX(앵커 몸통 중심 13,825원, 20일선 11,816원) = 13,825원 / 최종 stop = MAX(1차 hard stop, 기존 % 손절 14,176원) = 14,176원",
+              "reasonSummary": "앵커 봉 - 기준 현재가 아래 유효 손절 후보(앵커 몸통 중심 13,825원, 20일선 11,816원) 중 더 보수적인 가격을 쓰고, 기존 % 손절 14,176원를 하한으로 유지합니다."
+            },
+            "tradePlanRows": [
+              {
+                "stage": "🌅 프리마켓",
+                "stageKey": "premarket",
+                "condition": "+1.0% 도달",
+                "quantity": "35% 익절",
+                "targetYield": "+1.0%",
+                "targetPrice": "14,837원",
+                "historicalHitRate": 0.875,
+                "recommended": true
+              },
+              {
+                "stage": "🔔 장초반",
+                "stageKey": "openPhase",
+                "condition": "+2.0% 도달",
+                "quantity": "30% 익절",
+                "targetYield": "+2.0%",
+                "targetPrice": "14,984원",
+                "historicalHitRate": 0.875,
+                "recommended": false
+              },
+              {
+                "stage": "📈 장중 1차",
+                "stageKey": "intraday1",
+                "condition": "+4.5% 도달",
+                "quantity": "25% 익절",
+                "targetYield": "+4.5%",
+                "targetPrice": "15,351원",
+                "historicalHitRate": 0.5,
+                "recommended": false
+              },
+              {
+                "stage": "📈 장중 2차",
+                "stageKey": "intraday2",
+                "condition": "추세 유지 시",
+                "quantity": "10% 익절",
+                "targetYield": "+6.0%",
+                "targetPrice": "15,571원",
+                "historicalHitRate": 0.25,
+                "recommended": false
+              },
+              {
+                "stage": "🛑 손절",
+                "stageKey": "stop",
+                "condition": "유효 손절가 14,176원 하향 이탈",
+                "quantity": "전량",
+                "targetYield": "-3.5%",
+                "targetPrice": "14,176원"
+              }
+            ],
+            "rr": "1 : 0.8",
+            "source": "jongga-live",
+            "recommendedEntryBand": {
+              "low": 14470,
+              "high": 14617,
+              "anchor": 14690,
+              "label": "14,470~14,617원 (종가 ±, 분할매수)"
+            },
+            "pullbackTakeProfitProfiles": [
+              {
+                "profileKey": "aggressive",
+                "label": "기본 목표형",
+                "recommended": false,
+                "selectionBasis": "market_stock_heuristic",
+                "reasonSummary": "기존 퍼센트 목표가를 그대로 따르는 기본형입니다.",
+                "nearestResistanceType": "none",
+                "nearestResistancePrice": null,
+                "secondaryResistanceType": "none",
+                "secondaryResistancePrice": null,
+                "tradePlanRows": [
+                  {
+                    "stage": "🌅 프리마켓",
+                    "stageKey": "premarket",
+                    "condition": "+1.0% 도달",
+                    "quantity": "35% 익절",
+                    "targetYield": "+1.0%",
+                    "targetPrice": "14,837원",
+                    "historicalHitRate": 0.875,
+                    "recommended": true
+                  },
+                  {
+                    "stage": "🔔 장초반",
+                    "stageKey": "openPhase",
+                    "condition": "+2.0% 도달",
+                    "quantity": "30% 익절",
+                    "targetYield": "+2.0%",
+                    "targetPrice": "14,984원",
+                    "historicalHitRate": 0.875,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "📈 장중 1차",
+                    "stageKey": "intraday1",
+                    "condition": "+4.5% 도달",
+                    "quantity": "25% 익절",
+                    "targetYield": "+4.5%",
+                    "targetPrice": "15,351원",
+                    "historicalHitRate": 0.5,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "📈 장중 2차",
+                    "stageKey": "intraday2",
+                    "condition": "추세 유지 시",
+                    "quantity": "10% 익절",
+                    "targetYield": "+6.0%",
+                    "targetPrice": "15,571원",
+                    "historicalHitRate": 0.25,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "🛑 손절",
+                    "stageKey": "stop",
+                    "condition": "유효 손절가 14,176원 하향 이탈",
+                    "quantity": "전량",
+                    "targetYield": "-3.5%",
+                    "targetPrice": "14,176원"
+                  }
+                ],
+                "recommendedStage": {
+                  "stageKey": "premarket",
+                  "evBasis": "historical:netStageReturn",
+                  "reason": "EV=순수익 argmax (과거 8건)",
+                  "hitRate": 0.875,
+                  "ev": 1.903,
+                  "sampleCount": 8
+                }
+              },
+              {
+                "profileKey": "balanced",
+                "label": "1차 저항 반영형",
+                "recommended": true,
+                "selectionBasis": "fallback_same_as_aggressive",
+                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 162건)",
+                "nearestResistanceType": "none",
+                "nearestResistancePrice": null,
+                "secondaryResistanceType": "none",
+                "secondaryResistancePrice": null,
+                "tradePlanRows": [
+                  {
+                    "stage": "🌅 프리마켓",
+                    "stageKey": "premarket",
+                    "condition": "+1.0% 도달",
+                    "quantity": "35% 익절",
+                    "targetYield": "+1.0%",
+                    "targetPrice": "14,837원",
+                    "historicalHitRate": 0.875,
+                    "recommended": true
+                  },
+                  {
+                    "stage": "🔔 장초반",
+                    "stageKey": "openPhase",
+                    "condition": "+2.0% 도달",
+                    "quantity": "30% 익절",
+                    "targetYield": "+2.0%",
+                    "targetPrice": "14,984원",
+                    "historicalHitRate": 0.875,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "📈 장중 1차",
+                    "stageKey": "intraday1",
+                    "condition": "+4.5% 도달",
+                    "quantity": "25% 익절",
+                    "targetYield": "+4.5%",
+                    "targetPrice": "15,351원",
+                    "historicalHitRate": 0.5,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "📈 장중 2차",
+                    "stageKey": "intraday2",
+                    "condition": "추세 유지 시",
+                    "quantity": "10% 익절",
+                    "targetYield": "+6.0%",
+                    "targetPrice": "15,571원",
+                    "historicalHitRate": 0.25,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "🛑 손절",
+                    "stageKey": "stop",
+                    "condition": "유효 손절가 14,176원 하향 이탈",
+                    "quantity": "전량",
+                    "targetYield": "-3.5%",
+                    "targetPrice": "14,176원"
+                  }
+                ],
+                "recommendedStage": {
+                  "stageKey": "premarket",
+                  "evBasis": "historical:netStageReturn",
+                  "reason": "EV=순수익 argmax (과거 8건)",
+                  "hitRate": 0.875,
+                  "ev": 1.903,
+                  "sampleCount": 8
+                }
+              },
+              {
+                "profileKey": "conservative",
+                "label": "저항 우선형",
+                "recommended": false,
+                "selectionBasis": "fallback_same_as_aggressive",
+                "reasonSummary": "가까운 5일선/10일선 저항이 없어 기본 목표형과 동일합니다.",
+                "nearestResistanceType": "none",
+                "nearestResistancePrice": null,
+                "secondaryResistanceType": "none",
+                "secondaryResistancePrice": null,
+                "tradePlanRows": [
+                  {
+                    "stage": "🌅 프리마켓",
+                    "stageKey": "premarket",
+                    "condition": "+1.0% 도달",
+                    "quantity": "35% 익절",
+                    "targetYield": "+1.0%",
+                    "targetPrice": "14,837원",
+                    "historicalHitRate": 0.875,
+                    "recommended": true
+                  },
+                  {
+                    "stage": "🔔 장초반",
+                    "stageKey": "openPhase",
+                    "condition": "+2.0% 도달",
+                    "quantity": "30% 익절",
+                    "targetYield": "+2.0%",
+                    "targetPrice": "14,984원",
+                    "historicalHitRate": 0.875,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "📈 장중 1차",
+                    "stageKey": "intraday1",
+                    "condition": "+4.5% 도달",
+                    "quantity": "25% 익절",
+                    "targetYield": "+4.5%",
+                    "targetPrice": "15,351원",
+                    "historicalHitRate": 0.5,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "📈 장중 2차",
+                    "stageKey": "intraday2",
+                    "condition": "추세 유지 시",
+                    "quantity": "10% 익절",
+                    "targetYield": "+6.0%",
+                    "targetPrice": "15,571원",
+                    "historicalHitRate": 0.25,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "🛑 손절",
+                    "stageKey": "stop",
+                    "condition": "유효 손절가 14,176원 하향 이탈",
+                    "quantity": "전량",
+                    "targetYield": "-3.5%",
+                    "targetPrice": "14,176원"
+                  }
+                ],
+                "recommendedStage": {
+                  "stageKey": "premarket",
+                  "evBasis": "historical:netStageReturn",
+                  "reason": "EV=순수익 argmax (과거 8건)",
+                  "hitRate": 0.875,
+                  "ev": 1.903,
+                  "sampleCount": 8
+                }
+              }
+            ],
+            "recommendedTakeProfitProfile": {
+              "profileKey": "balanced",
+              "label": "1차 저항 반영형",
+              "selectionBasis": "fallback_same_as_aggressive",
+              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 162건)",
+              "sampleCount": 162,
+              "ev": -1.3242
+            },
+            "recommendedStage": {
+              "stageKey": "premarket",
+              "evBasis": "historical:netStageReturn",
+              "reason": "EV=순수익 argmax (과거 8건)",
+              "hitRate": 0.875,
+              "ev": 1.903,
+              "sampleCount": 8
+            },
+            "mixedExitPolicy": {
+              "version": "mixed-exit-v1-balanced",
+              "policyKey": "pullback-a7plus-balanced",
+              "active": true,
+              "stopExecution": "close",
+              "stopCondition": "종가 -2% 이탈 시 전량 정리, 장중 -5% 이상 훼손 후 회복 실패 시 50% 축소",
+              "stopTiming": "장중 조건은 10:00/14:00 확인 후 부분 축소, 최종 손절은 종가 확인 후",
+              "positionWeightMultiplier": 0.5,
+              "intradayRiskRule": {
+                "active": true,
+                "triggerPct": -5.0,
+                "action": "50% 축소",
+                "timing": "10:00 또는 14:00 확인",
+                "recoveryRule": "진입가 대비 -3% 안쪽으로 회복하지 못하면 부분 축소",
+                "finalStopRule": "종가 기준 -2% 이탈 시 남은 물량 전량 정리"
+              },
+              "volatilityOverlay": {
+                "active": true,
+                "mode": "high-volatility",
+                "label": "고변동성 방어",
+                "reason": "시장 또는 종목 변동성이 커서 비중을 줄이고 1차 익절을 앞당깁니다.",
+                "triggerMetrics": {
+                  "blendedState": "volatile",
+                  "marketState": "volatile",
+                  "stockState": "volatile",
+                  "atrPct10": 10.04,
+                  "todayRangePct": 10.23,
+                  "returnStd20": 7.78,
+                  "vkospi": 49.49
+                },
+                "originalTakeProfitStages": [
+                  {
+                    "targetPct": 5.0,
+                    "quantityPct": 80.0
+                  },
+                  {
+                    "targetPct": 12.0,
+                    "quantityPct": 20.0
+                  }
+                ],
+                "adjustedTakeProfitStages": [
+                  {
+                    "targetPct": 3.0,
+                    "quantityPct": 50.0
+                  },
+                  {
+                    "targetPct": 8.0,
+                    "quantityPct": 50.0
+                  }
+                ],
+                "positionWeightMultiplier": 0.5
+              },
+              "label": "눌림목 × 7&A",
+              "priority": 2,
+              "strategyCase": "pullback",
+              "recommendationCase": "a7plus",
+              "stopPct": -2.0,
+              "takeProfitStages": [
+                {
+                  "targetPct": 3.0,
+                  "quantityPct": 50.0
+                },
+                {
+                  "targetPct": 8.0,
+                  "quantityPct": 50.0
+                }
+              ],
+              "positionWeightHint": "half",
+              "reason": "눌림목 주력 후보는 5% 익절을 기본으로 하고 일부만 12% 목표를 둡니다. 고변동성 방어로 비중을 50%로 낮추고 1차 익절을 앞당깁니다."
+            },
+            "entryEligible": true,
+            "entryWatch": false,
+            "entryBlockers": [],
+            "setupQuality": "eligible",
+            "statusReasonShort": "",
+            "statusReason": "",
+            "stockIndicators": {
+              "snapshot": {
+                "currentPrice": 14690.0,
+                "vs52wHighPct": 57.948717948717956,
+                "vs52wLowPct": 142.40924092409242,
+                "dropFrom52wHighPct": 42.05128205128205,
+                "ma20GapPct": 24.317691363770997,
+                "rsi14": 65.6457069847517,
+                "volumeRatio20d": 472.8886324731626,
+                "rs20Pct": 47.93554884189326,
+                "supportDistancePct": 18.88,
+                "tradingValueRank": 24.0,
+                "marketCapRank": 426.0,
+                "marketCapTrillion": 0.5369,
+                "per": 229.84,
+                "pbr": 5.05,
+                "cnsPer": 98.72,
+                "foreignRate": 3.76,
+                "supplyTrendScore": 4.0
+              },
+              "evaluatedAt": "2026-12-11T15:04:07+09:00",
+              "source": "jongga_analysis"
+            },
+            "stockExchangeName": "KOSDAQ",
+            "analysisSession": "1500",
+            "analysisSessionLabel": "3시 분석"
+          },
+          {
+            "rank": 2,
+            "name": "삼성에스디에스",
+            "code": "018260",
+            "strictScore": 9.9,
+            "signalScore": 9.9,
+            "score": 9.9,
+            "scoreMax": 13.0,
+            "effectiveScoreMax": 12.5,
+            "gradeScore": 7.9,
+            "grade": "A",
+            "overnightGapPenalty": 0.0,
+            "scoreBreakdown": [
+              {
+                "code": "S2",
+                "strictPoints": 2.0,
+                "signalPoints": 2.0,
+                "maxPoints": 2.0,
+                "evalStatus": "met",
+                "note": "외인 -47,657주 / 기관 137,649주 · 당일 순매수"
+              },
+              {
+                "code": "P2",
+                "strictPoints": 1.5,
+                "signalPoints": 1.5,
+                "maxPoints": 1.5,
+                "evalStatus": "met",
+                "note": "종가 279,000 · 5MA·10MA·20MA 중 10MA, 20MA 위"
+              },
+              {
+                "code": "C1",
+                "strictPoints": 1.0,
+                "signalPoints": 1.0,
+                "maxPoints": 1.0,
+                "evalStatus": "met",
+                "note": "양봉 (시가 276,000 ≤ 종가 279,000)"
+              },
+              {
+                "code": "C5",
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
+                "maxPoints": 0.5,
+                "evalStatus": "data_missing",
+                "note": "뉴스 수집 실패: HTTP Error 410: 410"
+              },
+              {
+                "code": "D1",
+                "strictPoints": 2.5,
+                "signalPoints": 2.5,
+                "maxPoints": 2.5,
+                "evalStatus": "met",
+                "note": "52주 고가 대비 -28.3% (≥12% 만점·8~12% 부분) · 충족"
+              },
+              {
+                "code": "D2",
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
+                "maxPoints": 2.0,
+                "evalStatus": "not_met",
+                "note": "수급추세 +0 (≥+2 만점·+1 부분) · 미충족"
+              },
+              {
+                "code": "D3",
+                "strictPoints": 2.0,
+                "signalPoints": 2.0,
+                "maxPoints": 2.0,
+                "evalStatus": "met",
+                "note": "거래량 106% (≥100% 만점·80~100% 부분) · 충족"
+              },
+              {
+                "code": "D4",
+                "strictPoints": 1.5,
+                "signalPoints": 1.5,
+                "maxPoints": 1.5,
+                "evalStatus": "met",
+                "note": "대차잔고 -39.0% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 숏커버링 징후) · 충족"
+              },
+              {
+                "code": "V1",
+                "strictPoints": 0.75,
+                "signalPoints": 0.75,
+                "maxPoints": 1.0,
+                "evalStatus": "met",
+                "note": "유리 (고변동성 장세라 눌림목 반등 포착에 유리합니다)"
+              }
+            ],
+            "scoreScope": "pullback",
+            "statusLabel": "진입 가능(B·조건부)",
+            "strategy": "pullback",
+            "gates": [
+              {
+                "code": "G0",
+                "status": "✅",
+                "note": "최근 20일 최대 거래량 급증 280% (필요 ≥ 200%)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G1",
+                "status": "✅",
+                "note": "5MA 279,900 > 20MA 227,575 > 60MA 217,717 · 상승선 5MA, 20MA, 60MA",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G2",
+                "status": "✅",
+                "note": "종가 279,000 / 60MA 217,717",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G3",
+                "status": "✅",
+                "note": "주봉 RSI 61.8 (필요 ≥ 50)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G4",
+                "status": "✅",
+                "note": "MACD 히스토그램 0선 위 또는 음전환 후 3일 이내",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G5",
+                "status": "⚠️",
+                "note": "KOSPI 5,086 / 5MA 5,250 (-3.1%) · VKOSPI 49.5 · KOSPI 단기 추세 이탈",
+                "evalStatus": "not_met"
+              },
+              {
+                "code": "G6",
+                "status": "✅",
+                "note": "당일 등락 -6.06% (필요 ≤ +12%)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G7",
+                "status": "✅",
+                "note": "주봉 RSI 61.8 (필요 ≤ 80)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G8",
+                "status": "✅",
+                "note": "이격 20MA +22.6% (필요 ≤ +25%) · 60MA +28.1% (필요 ≤ +60%)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "Q1",
+                "status": "✅",
+                "note": "52주 고가 대비 -28.3% (≥12%) · 거래량 106% (≥80%) · 수급추세 +0 (≥0) · 진짜 눌림+반등 거래량+수급 유지",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G9",
+                "status": "✅",
+                "note": "복합 지지 강도 90점 · 현재가 아래 유효 family 4개",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G10",
+                "status": "✅",
+                "note": "당일 거래량 / 앵커 거래량 38% · 시가 276,000 / 종가 279,000 / 전일 종가 297,000 · 거래량 함정 아님",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G11",
+                "status": "✅",
+                "note": "종가 279,000 / 앵커 중심값 257,250 / 복합 지지 213,146 · 앵커·지지 방어",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G12",
+                "status": "⚠️",
+                "note": "장 막판 체결강도 데이터 부족",
+                "evalStatus": "data_missing"
+              },
+              {
+                "code": "G13",
+                "status": "⚠️",
+                "note": "뉴스 수집 실패: HTTP Error 410: 410",
+                "evalStatus": "data_missing"
+              }
+            ],
+            "matchedRules": [
+              {
+                "code": "S2",
+                "note": "외인 -47,657주 / 기관 137,649주 · 당일 순매수",
+                "evalStatus": "met"
+              },
+              {
+                "code": "P2",
+                "note": "종가 279,000 · 5MA·10MA·20MA 중 10MA, 20MA 위",
+                "evalStatus": "met"
+              },
+              {
+                "code": "C1",
+                "note": "양봉 (시가 276,000 ≤ 종가 279,000)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "D1",
+                "note": "52주 고가 대비 -28.3% (≥12% 만점·8~12% 부분) · 충족",
+                "evalStatus": "met"
+              },
+              {
+                "code": "D3",
+                "note": "거래량 106% (≥100% 만점·80~100% 부분) · 충족",
+                "evalStatus": "met"
+              },
+              {
+                "code": "D4",
+                "note": "대차잔고 -39.0% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 숏커버링 징후) · 충족",
+                "evalStatus": "met"
+              }
+            ],
+            "unmatchedRules": [
+              {
+                "code": "C5",
+                "note": "뉴스 수집 실패: HTTP Error 410: 410",
+                "evalStatus": "data_missing"
+              },
+              {
+                "code": "D2",
+                "note": "수급추세 +0 (≥+2 만점·+1 부분) · 미충족",
+                "evalStatus": "not_met"
+              }
+            ],
+            "currentPrice": 279000,
+            "previousClose": 297000,
+            "dailyChange": -18000,
+            "dailyChangePct": -6.06,
+            "dailyDirection": "down",
+            "entryPriceText": "279,000원 (당일 종가 기준)",
+            "entryPrice": 279000,
+            "entryMeta": "당일 종가 기준",
+            "marketCapTrillion": 21.5497,
+            "marketCapRank": 27,
+            "marketCapUniverseCount": 2553,
+            "keyPoint": "5/20/60MA 정렬과 거래대금 상위 여부를 공개 데이터로 점검했습니다. 외인 -47,657주 / 기관 137,649주. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
+            "notes": [
+              "마지막 1시간 평균 체결강도 데이터 부족",
+              "뉴스 수집 실패: HTTP Error 410: 410"
+            ],
+            "toss": {},
+            "eventFilter": {
+              "blocked": false,
+              "earningsDays": null,
+              "corporateActionDays": null,
+              "note": "KIND 최근공시 2026-12-07까지 위험 공시 없음",
+              "source": "kind_playwright_recent_disclosure"
+            },
+            "pullbackContext": {
+              "support": {
+                "summary": "주지지 213,146원 (23.60% 아래) · 강도 90점 · family 4개 · 수평 지지·스윙로우 군집·매물대 지지",
+                "lines": [
+                  {
+                    "label": "복합 지지",
+                    "price": 213146,
+                    "distancePct": 23.6,
+                    "families": [
+                      "horizontal",
+                      "swingCluster",
+                      "volumeShelf"
+                    ],
+                    "familyLabels": [
+                      "수평 지지",
+                      "스윙로우 군집",
+                      "매물대 지지"
+                    ],
+                    "familyCount": 3,
+                    "count": 24,
+                    "lastSeenDaysAgo": 6,
+                    "strengthPoints": 90,
+                    "consensusBonus": 10,
+                    "valid": true,
+                    "role": "primary"
+                  },
+                  {
+                    "label": "복합 지지",
+                    "price": 217624,
+                    "distancePct": 22.0,
+                    "families": [
+                      "horizontal",
+                      "volumeShelf"
+                    ],
+                    "familyLabels": [
+                      "수평 지지",
+                      "매물대 지지"
+                    ],
+                    "familyCount": 2,
+                    "count": 24,
+                    "lastSeenDaysAgo": 16,
+                    "strengthPoints": 65,
+                    "consensusBonus": 10,
+                    "valid": true,
+                    "role": "secondary"
+                  },
+                  {
+                    "label": "복합 지지",
+                    "price": 206053,
+                    "distancePct": 26.15,
+                    "families": [
+                      "horizontal",
+                      "volumeShelf"
+                    ],
+                    "familyLabels": [
+                      "수평 지지",
+                      "매물대 지지"
+                    ],
+                    "familyCount": 2,
+                    "count": 18,
+                    "lastSeenDaysAgo": 8,
+                    "strengthPoints": 65,
+                    "consensusBonus": 10,
+                    "valid": true,
+                    "role": "secondary"
+                  },
+                  {
+                    "label": "복합 지지",
+                    "price": 189568,
+                    "distancePct": 32.05,
+                    "families": [
+                      "horizontal",
+                      "swingCluster"
+                    ],
+                    "familyLabels": [
+                      "수평 지지",
+                      "스윙로우 군집"
+                    ],
+                    "familyCount": 2,
+                    "count": 8,
+                    "lastSeenDaysAgo": 10,
+                    "strengthPoints": 65,
+                    "consensusBonus": 10,
+                    "valid": true,
+                    "role": "secondary"
+                  },
+                  {
+                    "label": "복합 지지",
+                    "price": 277312,
+                    "distancePct": 0.61,
+                    "families": [
+                      "eventAnchors",
+                      "horizontal"
+                    ],
+                    "familyLabels": [
+                      "급증봉 저점",
+                      "수평 지지"
+                    ],
+                    "familyCount": 2,
+                    "count": 5,
+                    "lastSeenDaysAgo": 0,
+                    "strengthPoints": 60,
+                    "consensusBonus": 10,
+                    "valid": true,
+                    "role": "secondary"
+                  }
+                ],
+                "primaryLine": {
+                  "label": "복합 지지",
+                  "price": 213146,
+                  "distancePct": 23.6,
+                  "families": [
+                    "horizontal",
+                    "swingCluster",
+                    "volumeShelf"
+                  ],
+                  "familyLabels": [
+                    "수평 지지",
+                    "스윙로우 군집",
+                    "매물대 지지"
+                  ],
+                  "familyCount": 3,
+                  "count": 24,
+                  "lastSeenDaysAgo": 6,
+                  "strengthPoints": 90,
+                  "consensusBonus": 10,
+                  "valid": true,
+                  "role": "primary"
+                },
+                "strengthScore": 90,
+                "strengthLabel": "strong",
+                "warningLevel": "clear",
+                "warningReason": "수평 지지·스윙로우 군집·매물대 지지 합의가 겹친 주지지선이 확인됩니다.",
+                "activeFamilyCount": 4,
+                "barCount": 60
+              },
+              "families": {
+                "horizontal": [
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 178650,
+                    "distancePct": 35.97,
+                    "count": 3,
+                    "lastSeenDaysAgo": 12,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 178400,
+                    "bandHigh": 178900
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 189886,
+                    "distancePct": 31.94,
+                    "count": 6,
+                    "lastSeenDaysAgo": 10,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 187000,
+                    "bandHigh": 191600
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 195662,
+                    "distancePct": 29.87,
+                    "count": 13,
+                    "lastSeenDaysAgo": 11,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 192800,
+                    "bandHigh": 198100
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 200278,
+                    "distancePct": 28.22,
+                    "count": 9,
+                    "lastSeenDaysAgo": 9,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 198700,
+                    "bandHigh": 202500
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 205346,
+                    "distancePct": 26.4,
+                    "count": 11,
+                    "lastSeenDaysAgo": 8,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 203500,
+                    "bandHigh": 207000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 213158,
+                    "distancePct": 23.6,
+                    "count": 16,
+                    "lastSeenDaysAgo": 6,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 208500,
+                    "bandHigh": 216000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 217947,
+                    "distancePct": 21.88,
+                    "count": 14,
+                    "lastSeenDaysAgo": 18,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 216500,
+                    "bandHigh": 221000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 223692,
+                    "distancePct": 19.82,
+                    "count": 12,
+                    "lastSeenDaysAgo": 17,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 221500,
+                    "bandHigh": 226500
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 227750,
+                    "distancePct": 18.37,
+                    "count": 2,
+                    "lastSeenDaysAgo": 19,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close"
+                    ],
+                    "bandLow": 227500,
+                    "bandHigh": 228000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 233083,
+                    "distancePct": 16.46,
+                    "count": 6,
+                    "lastSeenDaysAgo": 5,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 231500,
+                    "bandHigh": 235500
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 241250,
+                    "distancePct": 13.53,
+                    "count": 2,
+                    "lastSeenDaysAgo": 3,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 239500,
+                    "bandHigh": 243000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 272000,
+                    "distancePct": 2.51,
+                    "count": 2,
+                    "lastSeenDaysAgo": 0,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "low"
+                    ],
+                    "bandLow": 271000,
+                    "bandHigh": 273000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 278125,
+                    "distancePct": 0.31,
+                    "count": 4,
+                    "lastSeenDaysAgo": 0,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 276500,
+                    "bandHigh": 280500
+                  }
+                ],
+                "swingCluster": [
+                  {
+                    "family": "swingCluster",
+                    "familyLabel": "스윙로우 군집",
+                    "label": "스윙로우 군집",
+                    "price": 189250,
+                    "distancePct": 32.17,
+                    "count": 2,
+                    "lastSeenDaysAgo": 25,
+                    "valid": true,
+                    "weight": 25,
+                    "pivotCount": 2,
+                    "bandLow": 188000,
+                    "bandHigh": 190500
+                  },
+                  {
+                    "family": "swingCluster",
+                    "familyLabel": "스윙로우 군집",
+                    "label": "스윙로우 군집",
+                    "price": 214250,
+                    "distancePct": 23.21,
+                    "count": 2,
+                    "lastSeenDaysAgo": 51,
+                    "valid": true,
+                    "weight": 25,
+                    "pivotCount": 2,
+                    "bandLow": 214000,
+                    "bandHigh": 214500
+                  }
+                ],
+                "volumeShelf": [
+                  {
+                    "family": "volumeShelf",
+                    "familyLabel": "매물대 지지",
+                    "label": "매물대 지지",
+                    "price": 212031,
+                    "distancePct": 24.0,
+                    "count": 6,
+                    "lastSeenDaysAgo": 7,
+                    "valid": true,
+                    "weight": 25,
+                    "volume": 1888548,
+                    "binIndex": 7,
+                    "binLow": 209396,
+                    "binHigh": 214667
+                  },
+                  {
+                    "family": "volumeShelf",
+                    "familyLabel": "매물대 지지",
+                    "label": "매물대 지지",
+                    "price": 217302,
+                    "distancePct": 22.11,
+                    "count": 10,
+                    "lastSeenDaysAgo": 16,
+                    "valid": true,
+                    "weight": 25,
+                    "volume": 1833127,
+                    "binIndex": 8,
+                    "binLow": 214667,
+                    "binHigh": 219938
+                  },
+                  {
+                    "family": "volumeShelf",
+                    "familyLabel": "매물대 지지",
+                    "label": "매물대 지지",
+                    "price": 206760,
+                    "distancePct": 25.89,
+                    "count": 7,
+                    "lastSeenDaysAgo": 9,
+                    "valid": true,
+                    "weight": 25,
+                    "volume": 1784395,
+                    "binIndex": 6,
+                    "binLow": 204125,
+                    "binHigh": 209396
+                  }
+                ],
+                "eventAnchors": [
+                  {
+                    "family": "eventAnchors",
+                    "familyLabel": "급증봉 저점",
+                    "label": "급증봉 저점",
+                    "price": 172500,
+                    "distancePct": 38.17,
+                    "count": 1,
+                    "lastSeenDaysAgo": 14,
+                    "valid": true,
+                    "weight": 20,
+                    "burstRatioPct": 325.6,
+                    "anchorCount": 1
+                  },
+                  {
+                    "family": "eventAnchors",
+                    "familyLabel": "급증봉 저점",
+                    "label": "급증봉 저점",
+                    "price": 235000,
+                    "distancePct": 15.77,
+                    "count": 1,
+                    "lastSeenDaysAgo": 5,
+                    "valid": true,
+                    "weight": 20,
+                    "burstRatioPct": 308.9,
+                    "anchorCount": 1
+                  },
+                  {
+                    "family": "eventAnchors",
+                    "familyLabel": "급증봉 저점",
+                    "label": "급증봉 저점",
+                    "price": 244500,
+                    "distancePct": 12.37,
+                    "count": 2,
+                    "lastSeenDaysAgo": 3,
+                    "valid": true,
+                    "weight": 20,
+                    "burstRatioPct": 386.4,
+                    "anchorCount": 2
+                  },
+                  {
+                    "family": "eventAnchors",
+                    "familyLabel": "급증봉 저점",
+                    "label": "급증봉 저점",
+                    "price": 276500,
+                    "distancePct": 0.9,
+                    "count": 1,
+                    "lastSeenDaysAgo": 1,
+                    "valid": true,
+                    "weight": 20,
+                    "burstRatioPct": 213.4,
+                    "anchorCount": 1
+                  }
+                ]
+              },
+              "volumeBurst": {
+                "summary": "최근 20일 최대 거래량 280% (4일 전) · 200%+ 급증 2회",
+                "burstCount": 2,
+                "maxRatioPct": 279.6,
+                "latestBurstDaysAgo": 4
+              },
+              "anchor": {
+                "date": "20261207",
+                "open": 248000,
+                "close": 266500,
+                "high": 277000,
+                "low": 246000,
+                "bodyMid": 257250,
+                "volume": 1379598.0,
+                "volumeRatio": 3.86,
+                "daysAgo": 4
+              },
+              "trapDiagnostics": {
+                "volumeTrap": {
+                  "status": "✅",
+                  "summary": "당일 거래량 / 앵커 거래량 38% · 시가 276,000 / 종가 279,000 / 전일 종가 297,000 · 거래량 함정 아님"
+                },
+                "supportDefense": {
+                  "status": "✅",
+                  "summary": "종가 279,000 / 앵커 중심값 257,250 / 복합 지지 213,146 · 앵커·지지 방어"
+                },
+                "intradayClose": {
+                  "status": "⚠️",
+                  "summary": "장 막판 체결강도 데이터 부족"
+                }
+              },
+              "newsFlow": {
+                "lookbackDays": 5,
+                "headlineCount": 0,
+                "positiveCount": 0,
+                "negativeCount": 0,
+                "latestPositiveDate": "",
+                "latestNegativeDate": "",
+                "status": "data_missing",
+                "summary": "뉴스 수집 실패: HTTP Error 410: 410",
+                "headlines": [],
+                "freshPositiveCount": 0,
+                "freshNegativeCount": 0
+              }
+            },
+            "volatilityContext": {
+              "marketState": "volatile",
+              "stockState": "volatile",
+              "blendedState": "volatile",
+              "strategyFit": "favorable",
+              "scoreDelta": 0.75,
+              "summary": "유리 (고변동성 장세라 눌림목 반등 포착에 유리합니다)",
+              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세라 눌림목 반등 포착에 유리합니다. VKOSPI 49.49, ATR10 8.53%, 일간 표준편차 5.73%, 당일 레인지 5.89%.",
+              "metrics": {
+                "atrPct10": 8.53,
+                "returnStd20": 5.73,
+                "todayRangePct": 5.89,
+                "vkospi": 49.49
               },
               "strategyLabel": "눌림목"
             },
@@ -1250,37 +2600,37 @@ window.JONGGA_DATA = {
               "anchorVolumeRatio": 3.86,
               "anchorStopMode": "body_mid",
               "anchorStopPrice": 257250,
-              "ma10Price": 242750,
-              "ma10PrevPrice": 232530,
-              "ma20Price": 225325,
-              "ma20PrevPrice": 221950,
+              "ma10Price": 250700,
+              "ma10PrevPrice": 242900,
+              "ma20Price": 227575,
+              "ma20PrevPrice": 225400,
               "ma10WarningPrice": null,
               "hardStopPrice": 257250,
-              "fallbackStopPrice": 286635,
-              "effectiveStopPrice": 286635,
+              "fallbackStopPrice": 269235,
+              "effectiveStopPrice": 269235,
               "warningRuleSummary": "10일선 경고 없음",
-              "hardStopRuleSummary": "1차 hard stop = MAX(앵커 몸통 중심 257,250원, 20일선 225,325원) = 257,250원 / 최종 stop = MAX(1차 hard stop, 기존 % 손절 286,635원) = 286,635원",
-              "reasonSummary": "앵커 봉 - 기준 현재가 아래 유효 손절 후보(앵커 몸통 중심 257,250원, 20일선 225,325원) 중 더 보수적인 가격을 쓰고, 기존 % 손절 286,635원를 하한으로 유지합니다."
+              "hardStopRuleSummary": "1차 hard stop = MAX(앵커 몸통 중심 257,250원, 20일선 227,575원) = 257,250원 / 최종 stop = MAX(1차 hard stop, 기존 % 손절 269,235원) = 269,235원",
+              "reasonSummary": "앵커 봉 - 기준 현재가 아래 유효 손절 후보(앵커 몸통 중심 257,250원, 20일선 227,575원) 중 더 보수적인 가격을 쓰고, 기존 % 손절 269,235원를 하한으로 유지합니다."
             },
             "tradePlanRows": [
               {
                 "stage": "🌅 프리마켓",
                 "stageKey": "premarket",
-                "condition": "+1.5% 도달",
+                "condition": "+1.0% 도달",
                 "quantity": "35% 익절",
-                "targetYield": "+1.5%",
-                "targetPrice": "299,932원",
-                "historicalHitRate": 0.5111,
-                "recommended": false
+                "targetYield": "+1.0%",
+                "targetPrice": "281,790원",
+                "historicalHitRate": 0.875,
+                "recommended": true
               },
               {
                 "stage": "🔔 장초반",
                 "stageKey": "openPhase",
-                "condition": "+2.5% 도달",
+                "condition": "+2.0% 도달",
                 "quantity": "30% 익절",
-                "targetYield": "+2.5%",
-                "targetPrice": "302,888원",
-                "historicalHitRate": 0.4,
+                "targetYield": "+2.0%",
+                "targetPrice": "284,580원",
+                "historicalHitRate": 0.875,
                 "recommended": false
               },
               {
@@ -1289,8 +2639,8 @@ window.JONGGA_DATA = {
                 "condition": "+4.5% 도달",
                 "quantity": "25% 익절",
                 "targetYield": "+4.5%",
-                "targetPrice": "308,798원",
-                "historicalHitRate": 0.2444,
+                "targetPrice": "291,555원",
+                "historicalHitRate": 0.5,
                 "recommended": false
               },
               {
@@ -1299,26 +2649,26 @@ window.JONGGA_DATA = {
                 "condition": "추세 유지 시",
                 "quantity": "10% 익절",
                 "targetYield": "+6.0%",
-                "targetPrice": "313,230원",
-                "historicalHitRate": 0.1556,
-                "recommended": true
+                "targetPrice": "295,740원",
+                "historicalHitRate": 0.25,
+                "recommended": false
               },
               {
                 "stage": "🛑 손절",
                 "stageKey": "stop",
-                "condition": "유효 손절가 286,635원 하향 이탈",
+                "condition": "유효 손절가 269,235원 하향 이탈",
                 "quantity": "전량",
-                "targetYield": "-3.0%",
-                "targetPrice": "286,635원"
+                "targetYield": "-3.5%",
+                "targetPrice": "269,235원"
               }
             ],
-            "rr": "1 : 1.0",
+            "rr": "1 : 0.8",
             "source": "jongga-live",
             "recommendedEntryBand": {
-              "low": 291806,
-              "high": 294761,
-              "anchor": 295500,
-              "label": "291,806~294,761원 (종가 ±, 분할매수)"
+              "low": 274815,
+              "high": 277605,
+              "anchor": 279000,
+              "label": "274,815~277,605원 (종가 ±, 분할매수)"
             },
             "pullbackTakeProfitProfiles": [
               {
@@ -1335,21 +2685,21 @@ window.JONGGA_DATA = {
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "35% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "299,932원",
-                    "historicalHitRate": 0.5111,
-                    "recommended": false
+                    "targetYield": "+1.0%",
+                    "targetPrice": "281,790원",
+                    "historicalHitRate": 0.875,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
+                    "condition": "+2.0% 도달",
                     "quantity": "30% 익절",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "302,888원",
-                    "historicalHitRate": 0.4,
+                    "targetYield": "+2.0%",
+                    "targetPrice": "284,580원",
+                    "historicalHitRate": 0.875,
                     "recommended": false
                   },
                   {
@@ -1358,8 +2708,8 @@ window.JONGGA_DATA = {
                     "condition": "+4.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+4.5%",
-                    "targetPrice": "308,798원",
-                    "historicalHitRate": 0.2444,
+                    "targetPrice": "291,555원",
+                    "historicalHitRate": 0.5,
                     "recommended": false
                   },
                   {
@@ -1368,26 +2718,26 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "10% 익절",
                     "targetYield": "+6.0%",
-                    "targetPrice": "313,230원",
-                    "historicalHitRate": 0.1556,
-                    "recommended": true
+                    "targetPrice": "295,740원",
+                    "historicalHitRate": 0.25,
+                    "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 손절가 286,635원 하향 이탈",
+                    "condition": "유효 손절가 269,235원 하향 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.0%",
-                    "targetPrice": "286,635원"
+                    "targetYield": "-3.5%",
+                    "targetPrice": "269,235원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "intraday2",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 45건)",
-                  "hitRate": 0.1556,
-                  "ev": -0.145,
-                  "sampleCount": 45
+                  "reason": "EV=순수익 argmax (과거 8건)",
+                  "hitRate": 0.875,
+                  "ev": 1.903,
+                  "sampleCount": 8
                 }
               },
               {
@@ -1395,7 +2745,7 @@ window.JONGGA_DATA = {
                 "label": "1차 저항 반영형",
                 "recommended": true,
                 "selectionBasis": "fallback_same_as_aggressive",
-                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 45건)",
+                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 162건)",
                 "nearestResistanceType": "none",
                 "nearestResistancePrice": null,
                 "secondaryResistanceType": "none",
@@ -1404,21 +2754,21 @@ window.JONGGA_DATA = {
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "35% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "299,932원",
-                    "historicalHitRate": 0.5111,
-                    "recommended": false
+                    "targetYield": "+1.0%",
+                    "targetPrice": "281,790원",
+                    "historicalHitRate": 0.875,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
+                    "condition": "+2.0% 도달",
                     "quantity": "30% 익절",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "302,888원",
-                    "historicalHitRate": 0.4,
+                    "targetYield": "+2.0%",
+                    "targetPrice": "284,580원",
+                    "historicalHitRate": 0.875,
                     "recommended": false
                   },
                   {
@@ -1427,8 +2777,8 @@ window.JONGGA_DATA = {
                     "condition": "+4.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+4.5%",
-                    "targetPrice": "308,798원",
-                    "historicalHitRate": 0.2444,
+                    "targetPrice": "291,555원",
+                    "historicalHitRate": 0.5,
                     "recommended": false
                   },
                   {
@@ -1437,26 +2787,26 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "10% 익절",
                     "targetYield": "+6.0%",
-                    "targetPrice": "313,230원",
-                    "historicalHitRate": 0.1556,
-                    "recommended": true
+                    "targetPrice": "295,740원",
+                    "historicalHitRate": 0.25,
+                    "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 손절가 286,635원 하향 이탈",
+                    "condition": "유효 손절가 269,235원 하향 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.0%",
-                    "targetPrice": "286,635원"
+                    "targetYield": "-3.5%",
+                    "targetPrice": "269,235원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "intraday2",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 45건)",
-                  "hitRate": 0.1556,
-                  "ev": -0.145,
-                  "sampleCount": 45
+                  "reason": "EV=순수익 argmax (과거 8건)",
+                  "hitRate": 0.875,
+                  "ev": 1.903,
+                  "sampleCount": 8
                 }
               },
               {
@@ -1473,21 +2823,21 @@ window.JONGGA_DATA = {
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "35% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "299,932원",
-                    "historicalHitRate": 0.5111,
-                    "recommended": false
+                    "targetYield": "+1.0%",
+                    "targetPrice": "281,790원",
+                    "historicalHitRate": 0.875,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
+                    "condition": "+2.0% 도달",
                     "quantity": "30% 익절",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "302,888원",
-                    "historicalHitRate": 0.4,
+                    "targetYield": "+2.0%",
+                    "targetPrice": "284,580원",
+                    "historicalHitRate": 0.875,
                     "recommended": false
                   },
                   {
@@ -1496,8 +2846,8 @@ window.JONGGA_DATA = {
                     "condition": "+4.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+4.5%",
-                    "targetPrice": "308,798원",
-                    "historicalHitRate": 0.2444,
+                    "targetPrice": "291,555원",
+                    "historicalHitRate": 0.5,
                     "recommended": false
                   },
                   {
@@ -1506,26 +2856,26 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "10% 익절",
                     "targetYield": "+6.0%",
-                    "targetPrice": "313,230원",
-                    "historicalHitRate": 0.1556,
-                    "recommended": true
+                    "targetPrice": "295,740원",
+                    "historicalHitRate": 0.25,
+                    "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 손절가 286,635원 하향 이탈",
+                    "condition": "유효 손절가 269,235원 하향 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.0%",
-                    "targetPrice": "286,635원"
+                    "targetYield": "-3.5%",
+                    "targetPrice": "269,235원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "intraday2",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 45건)",
-                  "hitRate": 0.1556,
-                  "ev": -0.145,
-                  "sampleCount": 45
+                  "reason": "EV=순수익 argmax (과거 8건)",
+                  "hitRate": 0.875,
+                  "ev": 1.903,
+                  "sampleCount": 8
                 }
               }
             ],
@@ -1533,1279 +2883,138 @@ window.JONGGA_DATA = {
               "profileKey": "balanced",
               "label": "1차 저항 반영형",
               "selectionBasis": "fallback_same_as_aggressive",
-              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 45건)",
-              "sampleCount": 45,
-              "ev": -1.7449
+              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 162건)",
+              "sampleCount": 162,
+              "ev": -1.3242
             },
             "recommendedStage": {
-              "stageKey": "intraday2",
+              "stageKey": "premarket",
               "evBasis": "historical:netStageReturn",
-              "reason": "EV=순수익 argmax (과거 45건)",
-              "hitRate": 0.1556,
-              "ev": -0.145,
-              "sampleCount": 45
+              "reason": "EV=순수익 argmax (과거 8건)",
+              "hitRate": 0.875,
+              "ev": 1.903,
+              "sampleCount": 8
             },
             "mixedExitPolicy": {
               "version": "mixed-exit-v1-balanced",
-              "policyKey": "observe-pullback",
-              "label": "관찰 전용",
-              "active": false,
-              "priority": null,
-              "strategyCase": "",
-              "recommendationCase": "",
-              "stopPct": null,
+              "policyKey": "pullback-recommendation-balanced",
+              "active": true,
               "stopExecution": "close",
-              "stopCondition": "",
-              "stopTiming": "자동 진입 제외",
-              "takeProfitStages": [],
-              "positionWeightHint": "observe",
-              "positionWeightMultiplier": 0.0,
+              "stopCondition": "종가 -2% 이탈 시 전량 정리, 장중 -5% 이상 훼손 후 회복 실패 시 50% 축소",
+              "stopTiming": "장중 조건은 10:00/14:00 확인 후 부분 축소, 최종 손절은 종가 확인 후",
+              "positionWeightMultiplier": 0.5,
               "intradayRiskRule": {
-                "active": false
+                "active": true,
+                "triggerPct": -5.0,
+                "action": "50% 축소",
+                "timing": "10:00 또는 14:00 확인",
+                "recoveryRule": "진입가 대비 -3% 안쪽으로 회복하지 못하면 부분 축소",
+                "finalStopRule": "종가 기준 -2% 이탈 시 남은 물량 전량 정리"
               },
               "volatilityOverlay": {
-                "active": false
+                "active": true,
+                "mode": "high-volatility",
+                "label": "고변동성 방어",
+                "reason": "시장 또는 종목 변동성이 커서 비중을 줄이고 1차 익절을 앞당깁니다.",
+                "triggerMetrics": {
+                  "blendedState": "volatile",
+                  "marketState": "volatile",
+                  "stockState": "volatile",
+                  "atrPct10": 8.53,
+                  "todayRangePct": 5.89,
+                  "returnStd20": 5.73,
+                  "vkospi": 49.49
+                },
+                "originalTakeProfitStages": [
+                  {
+                    "targetPct": 5.0,
+                    "quantityPct": 100.0
+                  }
+                ],
+                "adjustedTakeProfitStages": [
+                  {
+                    "targetPct": 3.0,
+                    "quantityPct": 50.0
+                  },
+                  {
+                    "targetPct": 8.0,
+                    "quantityPct": 50.0
+                  }
+                ],
+                "positionWeightMultiplier": 0.5
               },
-              "reason": "매매금지 또는 시장 차단 상태라 혼합 전략도 관찰 전용으로 둡니다."
+              "label": "눌림목 × 매수추천",
+              "priority": 4,
+              "strategyCase": "pullback",
+              "recommendationCase": "recommendation",
+              "stopPct": -2.0,
+              "takeProfitStages": [
+                {
+                  "targetPct": 3.0,
+                  "quantityPct": 50.0
+                },
+                {
+                  "targetPct": 8.0,
+                  "quantityPct": 50.0
+                }
+              ],
+              "positionWeightHint": "very_small",
+              "reason": "매수추천 라벨은 보조 가산점으로만 보고 5% 익절을 우선합니다. 고변동성 방어로 비중을 50%로 낮추고 1차 익절을 앞당깁니다."
             },
-            "entryEligible": false,
+            "entryEligible": true,
             "entryWatch": false,
-            "entryBlockers": [
-              "핵심 Gate 미충족: G8",
-              "매매금지(핵심 Gate 미충족: G8)"
-            ],
-            "setupQuality": "setup_weak",
-            "statusReasonShort": "G8 미충족: 이격 20MA +31.1% (필요 ≤ +25%) · 60MA +36.4% (필요 ≤ +60%) · 과이격(지지선 눌림 아님)",
-            "statusReason": "G8 미충족: 이격 20MA +31.1% (필요 ≤ +25%) · 60MA +36.4% (필요 ≤ +60%) · 과이격(지지선 눌림 아님)",
+            "entryBlockers": [],
+            "setupQuality": "eligible",
+            "statusReasonShort": "",
+            "statusReason": "",
             "stockIndicators": {
               "snapshot": {
-                "currentPrice": 295500.0,
-                "vs52wHighPct": 75.96401028277636,
-                "vs52wLowPct": 102.3972602739726,
-                "dropFrom52wHighPct": 24.03598971722365,
-                "ma20GapPct": 31.143903250859868,
-                "rsi14": 75.42578020332923,
-                "volumeRatio20d": 209.3700628623752,
-                "rs20Pct": 29.605263157894733,
-                "supportDistancePct": 27.77,
-                "tradingValueRank": 22.0,
+                "currentPrice": 279000.0,
+                "vs52wHighPct": 71.72236503856041,
+                "vs52wLowPct": 91.0958904109589,
+                "dropFrom52wHighPct": 28.277634961439592,
+                "ma20GapPct": 22.59694606173789,
+                "rsi14": 66.47359162912964,
+                "volumeRatio20d": 106.39390812964488,
+                "rs20Pct": 18.471337579617835,
+                "supportDistancePct": 23.6,
+                "tradingValueRank": 26.0,
                 "marketCapRank": 27.0,
-                "marketCapTrillion": 22.865099999999998,
-                "per": 36.28,
-                "pbr": 2.27,
-                "cnsPer": 34.03,
-                "foreignRate": 19.14,
-                "supplyTrendScore": 2.0,
-                "shortBalanceChangePct": -36.01621914188997
+                "marketCapTrillion": 21.5497,
+                "per": 34.19,
+                "pbr": 2.14,
+                "cnsPer": 32.07,
+                "foreignRate": 18.97,
+                "supplyTrendScore": 0.0,
+                "shortBalanceChangePct": -39.02152503251679
               },
-              "evaluatedAt": "2026-12-10T17:33:42+09:00",
+              "evaluatedAt": "2026-12-11T15:04:07+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1730",
-            "analysisSessionLabel": "5시반 분석"
-          },
-          {
-            "rank": 2,
-            "name": "원익홀딩스",
-            "code": "030530",
-            "strictScore": 9.0,
-            "signalScore": 9.0,
-            "score": 9.0,
-            "scoreMax": 13.0,
-            "effectiveScoreMax": 11.0,
-            "gradeScore": 8.2,
-            "grade": "A",
-            "overnightGapPenalty": 0.0,
-            "scoreBreakdown": [
-              {
-                "code": "S2",
-                "strictPoints": 2.0,
-                "signalPoints": 2.0,
-                "maxPoints": 2.0,
-                "evalStatus": "met",
-                "note": "외인 118,182주 / 기관 249,434주 · 당일 순매수"
-              },
-              {
-                "code": "P2",
-                "strictPoints": 1.5,
-                "signalPoints": 1.5,
-                "maxPoints": 1.5,
-                "evalStatus": "met",
-                "note": "종가 31,900 · 5MA·10MA·20MA 중 5MA, 10MA, 20MA 위"
-              },
-              {
-                "code": "C1",
-                "strictPoints": 1.0,
-                "signalPoints": 1.0,
-                "maxPoints": 1.0,
-                "evalStatus": "met",
-                "note": "아래꼬리:몸통 1.14 (필요 ≥ 1.0)"
-              },
-              {
-                "code": "C5",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
-                "maxPoints": 0.5,
-                "evalStatus": "data_missing",
-                "note": "뉴스 수집 실패: HTTP Error 410: 410"
-              },
-              {
-                "code": "D1",
-                "strictPoints": 2.5,
-                "signalPoints": 2.5,
-                "maxPoints": 2.5,
-                "evalStatus": "met",
-                "note": "52주 고가 대비 -37.0% (≥12% 만점·8~12% 부분) · 충족"
-              },
-              {
-                "code": "D2",
-                "strictPoints": 2.0,
-                "signalPoints": 2.0,
-                "maxPoints": 2.0,
-                "evalStatus": "met",
-                "note": "수급추세 +4 (≥+2 만점·+1 부분) · 충족"
-              },
-              {
-                "code": "D3",
-                "strictPoints": 2.0,
-                "signalPoints": 2.0,
-                "maxPoints": 2.0,
-                "evalStatus": "met",
-                "note": "거래량 112% (≥100% 만점·80~100% 부분) · 충족"
-              },
-              {
-                "code": "D4",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
-                "maxPoints": 1.5,
-                "evalStatus": "data_missing",
-                "note": "대차잔고 추이 데이터 부족 (대형주만 수집)"
-              },
-              {
-                "code": "V1",
-                "strictPoints": 0.75,
-                "signalPoints": 0.75,
-                "maxPoints": 1.0,
-                "evalStatus": "met",
-                "note": "유리 (고변동성 장세라 눌림목 반등 포착에 유리합니다)"
-              }
-            ],
-            "scoreScope": "pullback",
-            "statusLabel": "매매금지(핵심 Gate 미충족: G1, G4, G13)",
-            "strategy": "pullback",
-            "gates": [
-              {
-                "code": "G0",
-                "status": "✅",
-                "note": "최근 20일 최대 거래량 급증 246% (필요 ≥ 200%)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "G1",
-                "status": "⛔",
-                "note": "5MA 30,380 > 20MA 31,172 > 60MA 28,220 · 상승선 5MA, 20MA, 60MA · 정배열 미충족",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "G2",
-                "status": "✅",
-                "note": "종가 31,900 / 60MA 28,220",
-                "evalStatus": "met"
-              },
-              {
-                "code": "G3",
-                "status": "✅",
-                "note": "주봉 RSI 56.2 (필요 ≥ 50)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "G4",
-                "status": "⛔",
-                "note": "MACD 히스토그램 조건 미충족",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "G5",
-                "status": "⚠️",
-                "note": "KOSPI 5,351 / 5MA 5,281 (+1.3%) · VKOSPI 47.1 · 변동성 경계",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "G6",
-                "status": "✅",
-                "note": "당일 등락 +0.31% (필요 ≤ +12%)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "G7",
-                "status": "✅",
-                "note": "주봉 RSI 56.2 (필요 ≤ 80)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "G8",
-                "status": "✅",
-                "note": "이격 20MA +2.3% (필요 ≤ +25%) · 60MA +13.0% (필요 ≤ +60%)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "Q1",
-                "status": "✅",
-                "note": "52주 고가 대비 -37.0% (≥12%) · 거래량 112% (≥80%) · 수급추세 +4 (≥0) · 진짜 눌림+반등 거래량+수급 유지",
-                "evalStatus": "met"
-              },
-              {
-                "code": "G9",
-                "status": "⚠️",
-                "note": "복합 지지선은 있으나 합의 강도가 중간 수준입니다.",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "G10",
-                "status": "✅",
-                "note": "당일 거래량 / 앵커 거래량 49% · 시가 32,600 / 종가 31,900 / 전일 종가 31,800 · 거래량 함정 아님",
-                "evalStatus": "met"
-              },
-              {
-                "code": "G11",
-                "status": "⚠️",
-                "note": "종가 31,900 / 앵커 중심값 34,300 / 복합 지지 31,898 · 앵커 또는 지지 한 축 이탈",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "G12",
-                "status": "⚠️",
-                "note": "장 막판 체결강도 데이터 부족",
-                "evalStatus": "data_missing"
-              },
-              {
-                "code": "G13",
-                "status": "⛔",
-                "note": "KIND 최근공시 2026-11-10 [정정]유상증자결정(종속회사의 주요경영사항)",
-                "evalStatus": "not_met"
-              }
-            ],
-            "matchedRules": [
-              {
-                "code": "S2",
-                "note": "외인 118,182주 / 기관 249,434주 · 당일 순매수",
-                "evalStatus": "met"
-              },
-              {
-                "code": "P2",
-                "note": "종가 31,900 · 5MA·10MA·20MA 중 5MA, 10MA, 20MA 위",
-                "evalStatus": "met"
-              },
-              {
-                "code": "C1",
-                "note": "아래꼬리:몸통 1.14 (필요 ≥ 1.0)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "D1",
-                "note": "52주 고가 대비 -37.0% (≥12% 만점·8~12% 부분) · 충족",
-                "evalStatus": "met"
-              },
-              {
-                "code": "D2",
-                "note": "수급추세 +4 (≥+2 만점·+1 부분) · 충족",
-                "evalStatus": "met"
-              },
-              {
-                "code": "D3",
-                "note": "거래량 112% (≥100% 만점·80~100% 부분) · 충족",
-                "evalStatus": "met"
-              }
-            ],
-            "unmatchedRules": [
-              {
-                "code": "C5",
-                "note": "뉴스 수집 실패: HTTP Error 410: 410",
-                "evalStatus": "data_missing"
-              },
-              {
-                "code": "D4",
-                "note": "대차잔고 추이 데이터 부족 (대형주만 수집)",
-                "evalStatus": "data_missing"
-              }
-            ],
-            "currentPrice": 31900,
-            "previousClose": 31800,
-            "dailyChange": 100,
-            "dailyChangePct": 0.31,
-            "dailyDirection": "up",
-            "entryPriceText": "31,900원 (당일 종가 기준)",
-            "entryPrice": 31900,
-            "entryMeta": "당일 종가 기준",
-            "marketCapTrillion": 2.4638999999999998,
-            "marketCapRank": 162,
-            "marketCapUniverseCount": 2553,
-            "keyPoint": "5/20/60MA 정렬과 거래대금 상위 여부를 공개 데이터로 점검했습니다. 외인 118,182주 / 기관 249,434주. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
-            "notes": [
-              "마지막 1시간 평균 체결강도 데이터 부족",
-              "뉴스 수집 실패: HTTP Error 410: 410",
-              "대차잔고 추이 데이터 부족 (대형주만 수집)"
-            ],
-            "toss": {},
-            "eventFilter": {
-              "blocked": true,
-              "earningsDays": null,
-              "corporateActionDays": null,
-              "note": "KIND 최근공시 2026-11-10 [정정]유상증자결정(종속회사의 주요경영사항)",
-              "source": "kind_playwright_recent_disclosure"
-            },
-            "pullbackContext": {
-              "support": {
-                "summary": "주지지 31,898원 (0.01% 아래) · 강도 65점 · family 2개 · 수평 지지·매물대 지지",
-                "lines": [
-                  {
-                    "label": "복합 지지",
-                    "price": 31898,
-                    "distancePct": 0.01,
-                    "families": [
-                      "horizontal",
-                      "volumeShelf"
-                    ],
-                    "familyLabels": [
-                      "수평 지지",
-                      "매물대 지지"
-                    ],
-                    "familyCount": 2,
-                    "count": 15,
-                    "lastSeenDaysAgo": 0,
-                    "strengthPoints": 65,
-                    "consensusBonus": 10,
-                    "valid": true,
-                    "role": "primary"
-                  },
-                  {
-                    "label": "복합 지지",
-                    "price": 28658,
-                    "distancePct": 10.16,
-                    "families": [
-                      "horizontal",
-                      "volumeShelf"
-                    ],
-                    "familyLabels": [
-                      "수평 지지",
-                      "매물대 지지"
-                    ],
-                    "familyCount": 2,
-                    "count": 16,
-                    "lastSeenDaysAgo": 3,
-                    "strengthPoints": 65,
-                    "consensusBonus": 10,
-                    "valid": true,
-                    "role": "secondary"
-                  },
-                  {
-                    "label": "수평 지지",
-                    "price": 30800,
-                    "distancePct": 3.45,
-                    "families": [
-                      "horizontal"
-                    ],
-                    "familyLabels": [
-                      "수평 지지"
-                    ],
-                    "familyCount": 1,
-                    "count": 6,
-                    "lastSeenDaysAgo": 0,
-                    "strengthPoints": 30,
-                    "consensusBonus": 0,
-                    "valid": true,
-                    "role": "secondary"
-                  },
-                  {
-                    "label": "수평 지지",
-                    "price": 30025,
-                    "distancePct": 5.88,
-                    "families": [
-                      "horizontal"
-                    ],
-                    "familyLabels": [
-                      "수평 지지"
-                    ],
-                    "familyCount": 1,
-                    "count": 11,
-                    "lastSeenDaysAgo": 1,
-                    "strengthPoints": 30,
-                    "consensusBonus": 0,
-                    "valid": true,
-                    "role": "secondary"
-                  },
-                  {
-                    "label": "수평 지지",
-                    "price": 29210,
-                    "distancePct": 8.43,
-                    "families": [
-                      "horizontal"
-                    ],
-                    "familyLabels": [
-                      "수평 지지"
-                    ],
-                    "familyCount": 1,
-                    "count": 5,
-                    "lastSeenDaysAgo": 3,
-                    "strengthPoints": 30,
-                    "consensusBonus": 0,
-                    "valid": true,
-                    "role": "secondary"
-                  }
-                ],
-                "primaryLine": {
-                  "label": "복합 지지",
-                  "price": 31898,
-                  "distancePct": 0.01,
-                  "families": [
-                    "horizontal",
-                    "volumeShelf"
-                  ],
-                  "familyLabels": [
-                    "수평 지지",
-                    "매물대 지지"
-                  ],
-                  "familyCount": 2,
-                  "count": 15,
-                  "lastSeenDaysAgo": 0,
-                  "strengthPoints": 65,
-                  "consensusBonus": 10,
-                  "valid": true,
-                  "role": "primary"
-                },
-                "strengthScore": 65,
-                "strengthLabel": "watch",
-                "warningLevel": "warning",
-                "warningReason": "복합 지지선은 있으나 합의 강도가 중간 수준입니다.",
-                "activeFamilyCount": 2,
-                "barCount": 60
-              },
-              "families": {
-                "horizontal": [
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 21350,
-                    "distancePct": 33.07,
-                    "count": 4,
-                    "lastSeenDaysAgo": 34,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 21200,
-                    "bandHigh": 21600
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 22117,
-                    "distancePct": 30.67,
-                    "count": 6,
-                    "lastSeenDaysAgo": 33,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 21950,
-                    "bandHigh": 22350
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 22550,
-                    "distancePct": 29.31,
-                    "count": 2,
-                    "lastSeenDaysAgo": 35,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close"
-                    ],
-                    "bandLow": 22500,
-                    "bandHigh": 22600
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 23033,
-                    "distancePct": 27.8,
-                    "count": 3,
-                    "lastSeenDaysAgo": 32,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 23000,
-                    "bandHigh": 23050
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 23790,
-                    "distancePct": 25.42,
-                    "count": 5,
-                    "lastSeenDaysAgo": 24,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 23450,
-                    "bandHigh": 24050
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 24262,
-                    "distancePct": 23.94,
-                    "count": 4,
-                    "lastSeenDaysAgo": 31,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 24200,
-                    "bandHigh": 24300
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 24881,
-                    "distancePct": 22.0,
-                    "count": 4,
-                    "lastSeenDaysAgo": 38,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 24700,
-                    "bandHigh": 25100
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 26004,
-                    "distancePct": 18.48,
-                    "count": 12,
-                    "lastSeenDaysAgo": 23,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 25600,
-                    "bandHigh": 26350
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 26725,
-                    "distancePct": 16.22,
-                    "count": 8,
-                    "lastSeenDaysAgo": 11,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 26400,
-                    "bandHigh": 27000
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 27738,
-                    "distancePct": 13.05,
-                    "count": 11,
-                    "lastSeenDaysAgo": 2,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 27250,
-                    "bandHigh": 28050
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 28617,
-                    "distancePct": 10.29,
-                    "count": 10,
-                    "lastSeenDaysAgo": 3,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 28200,
-                    "bandHigh": 28950
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 29210,
-                    "distancePct": 8.43,
-                    "count": 5,
-                    "lastSeenDaysAgo": 3,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 29100,
-                    "bandHigh": 29350
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 30025,
-                    "distancePct": 5.88,
-                    "count": 11,
-                    "lastSeenDaysAgo": 1,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 29750,
-                    "bandHigh": 30250
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 30800,
-                    "distancePct": 3.45,
-                    "count": 6,
-                    "lastSeenDaysAgo": 0,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 30600,
-                    "bandHigh": 31100
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 31838,
-                    "distancePct": 0.2,
-                    "count": 8,
-                    "lastSeenDaysAgo": 0,
-                    "valid": true,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 31400,
-                    "bandHigh": 32200
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 32600,
-                    "distancePct": -2.19,
-                    "count": 3,
-                    "lastSeenDaysAgo": 13,
-                    "valid": false,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 32500,
-                    "bandHigh": 32650
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 33367,
-                    "distancePct": -4.6,
-                    "count": 3,
-                    "lastSeenDaysAgo": 7,
-                    "valid": false,
-                    "weight": 30,
-                    "sources": [
-                      "close"
-                    ],
-                    "bandLow": 33100,
-                    "bandHigh": 33500
-                  }
-                ],
-                "swingCluster": [],
-                "volumeShelf": [
-                  {
-                    "family": "volumeShelf",
-                    "familyLabel": "매물대 지지",
-                    "label": "매물대 지지",
-                    "price": 31959,
-                    "distancePct": -0.19,
-                    "count": 7,
-                    "lastSeenDaysAgo": 8,
-                    "valid": true,
-                    "weight": 25,
-                    "volume": 46723763,
-                    "binIndex": 16,
-                    "binLow": 31633,
-                    "binHigh": 32285
-                  },
-                  {
-                    "family": "volumeShelf",
-                    "familyLabel": "매물대 지지",
-                    "label": "매물대 지지",
-                    "price": 31307,
-                    "distancePct": 1.86,
-                    "count": 6,
-                    "lastSeenDaysAgo": 1,
-                    "valid": true,
-                    "weight": 25,
-                    "volume": 22074245,
-                    "binIndex": 15,
-                    "binLow": 30981,
-                    "binHigh": 31633
-                  },
-                  {
-                    "family": "volumeShelf",
-                    "familyLabel": "매물대 지지",
-                    "label": "매물대 지지",
-                    "price": 28699,
-                    "distancePct": 10.03,
-                    "count": 6,
-                    "lastSeenDaysAgo": 9,
-                    "valid": true,
-                    "weight": 25,
-                    "volume": 20892855,
-                    "binIndex": 11,
-                    "binLow": 28373,
-                    "binHigh": 29025
-                  }
-                ],
-                "eventAnchors": []
-              },
-              "volumeBurst": {
-                "summary": "최근 20일 최대 거래량 246% (12일 전) · 200%+ 급증 2회",
-                "burstCount": 2,
-                "maxRatioPct": 245.7,
-                "latestBurstDaysAgo": 12
-              },
-              "anchor": {
-                "date": "20261118",
-                "open": 32800,
-                "close": 35800,
-                "high": 36750,
-                "low": 32200,
-                "bodyMid": 34300,
-                "volume": 10383846.0,
-                "volumeRatio": 3.01,
-                "daysAgo": 16
-              },
-              "trapDiagnostics": {
-                "volumeTrap": {
-                  "status": "✅",
-                  "summary": "당일 거래량 / 앵커 거래량 49% · 시가 32,600 / 종가 31,900 / 전일 종가 31,800 · 거래량 함정 아님"
-                },
-                "supportDefense": {
-                  "status": "⚠️",
-                  "summary": "종가 31,900 / 앵커 중심값 34,300 / 복합 지지 31,898 · 앵커 또는 지지 한 축 이탈"
-                },
-                "intradayClose": {
-                  "status": "⚠️",
-                  "summary": "장 막판 체결강도 데이터 부족"
-                }
-              },
-              "newsFlow": {
-                "lookbackDays": 5,
-                "headlineCount": 0,
-                "positiveCount": 0,
-                "negativeCount": 0,
-                "latestPositiveDate": "",
-                "latestNegativeDate": "",
-                "status": "data_missing",
-                "summary": "뉴스 수집 실패: HTTP Error 410: 410",
-                "headlines": [],
-                "freshPositiveCount": 0,
-                "freshNegativeCount": 0
-              }
-            },
-            "volatilityContext": {
-              "marketState": "volatile",
-              "stockState": "volatile",
-              "blendedState": "volatile",
-              "strategyFit": "favorable",
-              "scoreDelta": 0.75,
-              "summary": "유리 (고변동성 장세라 눌림목 반등 포착에 유리합니다)",
-              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세라 눌림목 반등 포착에 유리합니다. VKOSPI 47.09, ATR10 9.55%, 일간 표준편차 7.42%, 당일 레인지 10.69%.",
-              "metrics": {
-                "atrPct10": 9.55,
-                "returnStd20": 7.42,
-                "todayRangePct": 10.69,
-                "vkospi": 47.09
-              },
-              "strategyLabel": "눌림목"
-            },
-            "manualInput": {
-              "required": true,
-              "fields": [
-                {
-                  "fieldKey": "toss.avgStrength",
-                  "label": "당일 평균 체결강도 (%)",
-                  "sourceName": "토스증권 주문 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A030530/order",
-                  "copyHint": "체결강도 평균 값을 그대로 복사해 붙여넣습니다.",
-                  "instructions": [
-                    "토스증권에서 원익홀딩스 (030530) 주문 화면을 엽니다.",
-                    "체결강도 영역의 당일 평균 값을 확인합니다.",
-                    "예: 98.4 처럼 숫자만 붙여넣습니다."
-                  ]
-                },
-                {
-                  "fieldKey": "toss.lastHourAvgStrength",
-                  "label": "마지막 1시간 평균 체결강도 (%)",
-                  "sourceName": "토스증권 체결강도 분봉 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A030530/chart",
-                  "copyHint": "마감 전 최근 1시간 평균 체결강도만 붙여넣습니다.",
-                  "instructions": [
-                    "토스증권에서 원익홀딩스 (030530) 차트 화면을 엽니다.",
-                    "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
-                    "예: 101.5 처럼 숫자만 붙여넣습니다."
-                  ]
-                }
-              ],
-              "missingFieldCodes": [
-                "toss.avgStrength",
-                "toss.lastHourAvgStrength"
-              ],
-              "summary": "수동 입력이 필요한 필드만 남겨둔 항목입니다.",
-              "source": "browser_manual_override"
-            },
-            "pullbackStopPolicy": {
-              "version": "pullback-stop-v1",
-              "anchorSource": "volume_surge_bullish_candle",
-              "anchorLookbackDays": 20,
-              "anchorDate": "20261118",
-              "anchorOpen": 32800,
-              "anchorClose": 35800,
-              "anchorHigh": 36750,
-              "anchorLow": 32200,
-              "anchorBodyMid": 34300,
-              "anchorVolumeRatio": 3.01,
-              "anchorStopMode": "body_mid",
-              "anchorStopPrice": 34300,
-              "ma10Price": 30945,
-              "ma10PrevPrice": 30555,
-              "ma20Price": 31172,
-              "ma20PrevPrice": 31082,
-              "ma10WarningPrice": null,
-              "hardStopPrice": 31172,
-              "fallbackStopPrice": 30943,
-              "effectiveStopPrice": 31172,
-              "warningRuleSummary": "10일선 경고 없음",
-              "hardStopRuleSummary": "1차 hard stop = MAX(20일선 31,172원) = 31,172원 / 최종 stop = MAX(1차 hard stop, 기존 % 손절 30,943원) = 31,172원 / 제외: 앵커 몸통 중심 34,300원가 현재가 31,900원 이상이라 제외",
-              "reasonSummary": "앵커 봉 - 기준 현재가 아래 유효 손절 후보(20일선 31,172원) 중 더 보수적인 가격을 쓰고, 기존 % 손절 30,943원를 하한으로 유지합니다. 앵커 몸통 중심 34,300원가 현재가 31,900원 이상이라 제외."
-            },
-            "tradePlanRows": [
-              {
-                "stage": "🌅 프리마켓",
-                "stageKey": "premarket",
-                "condition": "+1.5% 도달",
-                "quantity": "35% 익절",
-                "targetYield": "+1.5%",
-                "targetPrice": "32,378원",
-                "historicalHitRate": 0.5111,
-                "recommended": false
-              },
-              {
-                "stage": "🔔 장초반",
-                "stageKey": "openPhase",
-                "condition": "+2.5% 도달",
-                "quantity": "30% 익절",
-                "targetYield": "+2.5%",
-                "targetPrice": "32,697원",
-                "historicalHitRate": 0.4,
-                "recommended": false
-              },
-              {
-                "stage": "📈 장중 1차",
-                "stageKey": "intraday1",
-                "condition": "+4.5% 도달",
-                "quantity": "25% 익절",
-                "targetYield": "+4.5%",
-                "targetPrice": "33,336원",
-                "historicalHitRate": 0.2444,
-                "recommended": false
-              },
-              {
-                "stage": "📈 장중 2차",
-                "stageKey": "intraday2",
-                "condition": "추세 유지 시",
-                "quantity": "10% 익절",
-                "targetYield": "+6.0%",
-                "targetPrice": "33,814원",
-                "historicalHitRate": 0.1556,
-                "recommended": true
-              },
-              {
-                "stage": "🛑 손절",
-                "stageKey": "stop",
-                "condition": "유효 손절가 31,172원 하향 이탈",
-                "quantity": "전량",
-                "targetYield": "-2.3%",
-                "targetPrice": "31,172원"
-              }
-            ],
-            "rr": "1 : 1.3",
-            "source": "jongga-live",
-            "recommendedEntryBand": {
-              "low": 31501,
-              "high": 31820,
-              "anchor": 31900,
-              "label": "31,501~31,820원 (종가 ±, 분할매수)"
-            },
-            "pullbackTakeProfitProfiles": [
-              {
-                "profileKey": "aggressive",
-                "label": "기본 목표형",
-                "recommended": false,
-                "selectionBasis": "market_stock_heuristic",
-                "reasonSummary": "기존 퍼센트 목표가를 그대로 따르는 기본형입니다.",
-                "nearestResistanceType": "none",
-                "nearestResistancePrice": null,
-                "secondaryResistanceType": "none",
-                "secondaryResistancePrice": null,
-                "tradePlanRows": [
-                  {
-                    "stage": "🌅 프리마켓",
-                    "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
-                    "quantity": "35% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "32,378원",
-                    "historicalHitRate": 0.5111,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "🔔 장초반",
-                    "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
-                    "quantity": "30% 익절",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "32,697원",
-                    "historicalHitRate": 0.4,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "📈 장중 1차",
-                    "stageKey": "intraday1",
-                    "condition": "+4.5% 도달",
-                    "quantity": "25% 익절",
-                    "targetYield": "+4.5%",
-                    "targetPrice": "33,336원",
-                    "historicalHitRate": 0.2444,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "📈 장중 2차",
-                    "stageKey": "intraday2",
-                    "condition": "추세 유지 시",
-                    "quantity": "10% 익절",
-                    "targetYield": "+6.0%",
-                    "targetPrice": "33,814원",
-                    "historicalHitRate": 0.1556,
-                    "recommended": true
-                  },
-                  {
-                    "stage": "🛑 손절",
-                    "stageKey": "stop",
-                    "condition": "유효 손절가 31,172원 하향 이탈",
-                    "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "31,172원"
-                  }
-                ],
-                "recommendedStage": {
-                  "stageKey": "intraday2",
-                  "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 45건)",
-                  "hitRate": 0.1556,
-                  "ev": -0.145,
-                  "sampleCount": 45
-                }
-              },
-              {
-                "profileKey": "balanced",
-                "label": "1차 저항 반영형",
-                "recommended": true,
-                "selectionBasis": "fallback_same_as_aggressive",
-                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 45건)",
-                "nearestResistanceType": "none",
-                "nearestResistancePrice": null,
-                "secondaryResistanceType": "none",
-                "secondaryResistancePrice": null,
-                "tradePlanRows": [
-                  {
-                    "stage": "🌅 프리마켓",
-                    "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
-                    "quantity": "35% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "32,378원",
-                    "historicalHitRate": 0.5111,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "🔔 장초반",
-                    "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
-                    "quantity": "30% 익절",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "32,697원",
-                    "historicalHitRate": 0.4,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "📈 장중 1차",
-                    "stageKey": "intraday1",
-                    "condition": "+4.5% 도달",
-                    "quantity": "25% 익절",
-                    "targetYield": "+4.5%",
-                    "targetPrice": "33,336원",
-                    "historicalHitRate": 0.2444,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "📈 장중 2차",
-                    "stageKey": "intraday2",
-                    "condition": "추세 유지 시",
-                    "quantity": "10% 익절",
-                    "targetYield": "+6.0%",
-                    "targetPrice": "33,814원",
-                    "historicalHitRate": 0.1556,
-                    "recommended": true
-                  },
-                  {
-                    "stage": "🛑 손절",
-                    "stageKey": "stop",
-                    "condition": "유효 손절가 31,172원 하향 이탈",
-                    "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "31,172원"
-                  }
-                ],
-                "recommendedStage": {
-                  "stageKey": "intraday2",
-                  "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 45건)",
-                  "hitRate": 0.1556,
-                  "ev": -0.145,
-                  "sampleCount": 45
-                }
-              },
-              {
-                "profileKey": "conservative",
-                "label": "저항 우선형",
-                "recommended": false,
-                "selectionBasis": "fallback_same_as_aggressive",
-                "reasonSummary": "가까운 5일선/10일선 저항이 없어 기본 목표형과 동일합니다.",
-                "nearestResistanceType": "none",
-                "nearestResistancePrice": null,
-                "secondaryResistanceType": "none",
-                "secondaryResistancePrice": null,
-                "tradePlanRows": [
-                  {
-                    "stage": "🌅 프리마켓",
-                    "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
-                    "quantity": "35% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "32,378원",
-                    "historicalHitRate": 0.5111,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "🔔 장초반",
-                    "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
-                    "quantity": "30% 익절",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "32,697원",
-                    "historicalHitRate": 0.4,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "📈 장중 1차",
-                    "stageKey": "intraday1",
-                    "condition": "+4.5% 도달",
-                    "quantity": "25% 익절",
-                    "targetYield": "+4.5%",
-                    "targetPrice": "33,336원",
-                    "historicalHitRate": 0.2444,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "📈 장중 2차",
-                    "stageKey": "intraday2",
-                    "condition": "추세 유지 시",
-                    "quantity": "10% 익절",
-                    "targetYield": "+6.0%",
-                    "targetPrice": "33,814원",
-                    "historicalHitRate": 0.1556,
-                    "recommended": true
-                  },
-                  {
-                    "stage": "🛑 손절",
-                    "stageKey": "stop",
-                    "condition": "유효 손절가 31,172원 하향 이탈",
-                    "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "31,172원"
-                  }
-                ],
-                "recommendedStage": {
-                  "stageKey": "intraday2",
-                  "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 45건)",
-                  "hitRate": 0.1556,
-                  "ev": -0.145,
-                  "sampleCount": 45
-                }
-              }
-            ],
-            "recommendedTakeProfitProfile": {
-              "profileKey": "balanced",
-              "label": "1차 저항 반영형",
-              "selectionBasis": "fallback_same_as_aggressive",
-              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 45건)",
-              "sampleCount": 45,
-              "ev": -1.7449
-            },
-            "recommendedStage": {
-              "stageKey": "intraday2",
-              "evBasis": "historical:netStageReturn",
-              "reason": "EV=순수익 argmax (과거 45건)",
-              "hitRate": 0.1556,
-              "ev": -0.145,
-              "sampleCount": 45
-            },
-            "mixedExitPolicy": {
-              "version": "mixed-exit-v1-balanced",
-              "policyKey": "observe-pullback",
-              "label": "관찰 전용",
-              "active": false,
-              "priority": null,
-              "strategyCase": "",
-              "recommendationCase": "",
-              "stopPct": null,
-              "stopExecution": "close",
-              "stopCondition": "",
-              "stopTiming": "자동 진입 제외",
-              "takeProfitStages": [],
-              "positionWeightHint": "observe",
-              "positionWeightMultiplier": 0.0,
-              "intradayRiskRule": {
-                "active": false
-              },
-              "volatilityOverlay": {
-                "active": false
-              },
-              "reason": "매매금지 또는 시장 차단 상태라 혼합 전략도 관찰 전용으로 둡니다."
-            },
-            "entryEligible": false,
-            "entryWatch": false,
-            "entryBlockers": [
-              "핵심 Gate 미충족: G1",
-              "핵심 Gate 미충족: G4",
-              "핵심 Gate 미충족: G13",
-              "매매금지(핵심 Gate 미충족: G1, G4, G13)"
-            ],
-            "setupQuality": "setup_weak",
-            "statusReasonShort": "G1 미충족: 5MA 30,380 > 20MA 31,172 > 60MA 28,220 · 상승선 5MA, 20MA, 60MA · 정배열 미충족 · 외 2건",
-            "statusReason": "G1 미충족: 5MA 30,380 > 20MA 31,172 > 60MA 28,220 · 상승선 5MA, 20MA, 60MA · 정배열 미충족 / G4 미충족: MACD 히스토그램 조건 미충족 / G13 미충족: KIND 최근공시 2026-11-10 [정정]유상증자결정(종속회사의 주요경영사항)",
-            "stockIndicators": {
-              "snapshot": {
-                "currentPrice": 31900.0,
-                "vs52wHighPct": 63.04347826086957,
-                "vs52wLowPct": 141.48372445117334,
-                "dropFrom52wHighPct": 36.95652173913043,
-                "ma20GapPct": 2.3337877937284466,
-                "rsi14": 53.79244890623622,
-                "volumeRatio20d": 111.89671277802766,
-                "rs20Pct": 5.980066445182724,
-                "supportDistancePct": 0.01,
-                "tradingValueRank": 38.0,
-                "marketCapRank": 162.0,
-                "marketCapTrillion": 2.4638999999999998,
-                "per": 64.84,
-                "pbr": 2.37,
-                "cnsPer": 0.0,
-                "foreignRate": 4.74,
-                "supplyTrendScore": 4.0
-              },
-              "evaluatedAt": "2026-12-10T17:33:42+09:00",
-              "source": "jongga_analysis"
-            },
-            "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1730",
-            "analysisSessionLabel": "5시반 분석"
+            "analysisSession": "1500",
+            "analysisSessionLabel": "3시 분석"
           },
           {
             "rank": 3,
-            "name": "신한지주",
-            "code": "055550",
-            "strictScore": 9.0,
-            "signalScore": 9.0,
-            "score": 9.0,
+            "name": "로보티즈",
+            "code": "108490",
+            "strictScore": 8.5,
+            "signalScore": 8.5,
+            "score": 8.5,
             "scoreMax": 13.0,
             "effectiveScoreMax": 12.5,
-            "gradeScore": 7.2,
-            "grade": "A",
+            "gradeScore": 6.8,
+            "grade": "B",
             "overnightGapPenalty": 0.0,
             "scoreBreakdown": [
               {
                 "code": "S2",
-                "strictPoints": 2.0,
-                "signalPoints": 2.0,
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
                 "maxPoints": 2.0,
-                "evalStatus": "met",
-                "note": "외인 8,953주 / 기관 47,380주 · 당일 순매수"
+                "evalStatus": "not_met",
+                "note": "외인 -4,697주 / 기관 -62,490주 · 당일 순매수 없음"
               },
               {
                 "code": "P2",
@@ -2813,7 +3022,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.5,
                 "maxPoints": 1.5,
                 "evalStatus": "met",
-                "note": "종가 91,700 · 5MA·10MA·20MA 중 5MA, 10MA, 20MA 위"
+                "note": "종가 291,000 · 5MA·10MA·20MA 중 5MA, 10MA, 20MA 위"
               },
               {
                 "code": "C1",
@@ -2821,7 +3030,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.0,
                 "maxPoints": 1.0,
                 "evalStatus": "met",
-                "note": "아래꼬리:몸통 1.88 (필요 ≥ 1.0)"
+                "note": "양봉 (시가 273,500 ≤ 종가 291,000)"
               },
               {
                 "code": "C5",
@@ -2837,15 +3046,15 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.5,
                 "maxPoints": 2.5,
                 "evalStatus": "met",
-                "note": "52주 고가 대비 -21.3% (≥12% 만점·8~12% 부분) · 충족"
+                "note": "52주 고가 대비 -40.9% (≥12% 만점·8~12% 부분) · 충족"
               },
               {
                 "code": "D2",
-                "strictPoints": 2.0,
-                "signalPoints": 2.0,
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
                 "maxPoints": 2.0,
-                "evalStatus": "met",
-                "note": "수급추세 +2 (≥+2 만점·+1 부분) · 충족"
+                "evalStatus": "not_met",
+                "note": "수급추세 +0 (≥+2 만점·+1 부분) · 미충족"
               },
               {
                 "code": "D3",
@@ -2853,15 +3062,15 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.0,
                 "maxPoints": 2.0,
                 "evalStatus": "met",
-                "note": "거래량 191% (≥100% 만점·80~100% 부분) · 충족"
+                "note": "거래량 109% (≥100% 만점·80~100% 부분) · 충족"
               },
               {
                 "code": "D4",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
+                "strictPoints": 1.5,
+                "signalPoints": 1.5,
                 "maxPoints": 1.5,
-                "evalStatus": "not_met",
-                "note": "대차잔고 +10.8% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 숏커버링 징후) · 미충족"
+                "evalStatus": "met",
+                "note": "대차잔고 -18.3% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 숏커버링 징후) · 충족"
               },
               {
                 "code": "V1",
@@ -2873,32 +3082,32 @@ window.JONGGA_DATA = {
               }
             ],
             "scoreScope": "pullback",
-            "statusLabel": "매매금지(핵심 Gate 미충족: G1, G2, G3)",
+            "statusLabel": "진입 가능(B·조건부)",
             "strategy": "pullback",
             "gates": [
               {
                 "code": "G0",
                 "status": "✅",
-                "note": "최근 20일 최대 거래량 급증 261% (필요 ≥ 200%)",
+                "note": "최근 20일 최대 거래량 급증 216% (필요 ≥ 200%)",
                 "evalStatus": "met"
               },
               {
                 "code": "G1",
-                "status": "⛔",
-                "note": "5MA 90,540 > 20MA 87,545 > 60MA 94,240 · 상승선 5MA, 20MA · 정배열 미충족",
-                "evalStatus": "not_met"
+                "status": "✅",
+                "note": "5MA 282,100 > 20MA 272,400 > 60MA 266,867 · 상승선 5MA, 20MA",
+                "evalStatus": "met"
               },
               {
                 "code": "G2",
-                "status": "⛔",
-                "note": "종가 91,700 / 60MA 94,240",
-                "evalStatus": "not_met"
+                "status": "✅",
+                "note": "종가 291,000 / 60MA 266,867",
+                "evalStatus": "met"
               },
               {
                 "code": "G3",
-                "status": "⛔",
-                "note": "주봉 RSI 46.6 (필요 ≥ 50)",
-                "evalStatus": "not_met"
+                "status": "✅",
+                "note": "주봉 RSI 52.5 (필요 ≥ 50)",
+                "evalStatus": "met"
               },
               {
                 "code": "G4",
@@ -2909,38 +3118,38 @@ window.JONGGA_DATA = {
               {
                 "code": "G5",
                 "status": "⚠️",
-                "note": "KOSPI 5,351 / 5MA 5,281 (+1.3%) · VKOSPI 47.1 · 변동성 경계",
+                "note": "KOSPI 5,086 / 5MA 5,250 (-3.1%) · VKOSPI 49.5 · KOSPI 단기 추세 이탈",
                 "evalStatus": "not_met"
               },
               {
                 "code": "G6",
                 "status": "✅",
-                "note": "당일 등락 -1.29% (필요 ≤ +12%)",
+                "note": "당일 등락 +2.11% (필요 ≤ +12%)",
                 "evalStatus": "met"
               },
               {
                 "code": "G7",
                 "status": "✅",
-                "note": "주봉 RSI 46.6 (필요 ≤ 80)",
+                "note": "주봉 RSI 52.5 (필요 ≤ 80)",
                 "evalStatus": "met"
               },
               {
                 "code": "G8",
                 "status": "✅",
-                "note": "이격 20MA +4.7% (필요 ≤ +25%) · 60MA -2.7% (필요 ≤ +60%)",
+                "note": "이격 20MA +6.8% (필요 ≤ +25%) · 60MA +9.0% (필요 ≤ +60%)",
                 "evalStatus": "met"
               },
               {
                 "code": "Q1",
                 "status": "✅",
-                "note": "52주 고가 대비 -21.3% (≥12%) · 거래량 191% (≥80%) · 수급추세 +2 (≥0) · 진짜 눌림+반등 거래량+수급 유지",
+                "note": "52주 고가 대비 -40.9% (≥12%) · 거래량 109% (≥80%) · 수급추세 +0 (≥0) · 진짜 눌림+반등 거래량+수급 유지",
                 "evalStatus": "met"
               },
               {
                 "code": "G9",
-                "status": "✅",
-                "note": "복합 지지 강도 85점 · 현재가 아래 유효 family 4개",
-                "evalStatus": "met"
+                "status": "⚠️",
+                "note": "복합 지지선은 있으나 합의 강도가 중간 수준입니다.",
+                "evalStatus": "not_met"
               },
               {
                 "code": "G10",
@@ -2969,60 +3178,60 @@ window.JONGGA_DATA = {
             ],
             "matchedRules": [
               {
-                "code": "S2",
-                "note": "외인 8,953주 / 기관 47,380주 · 당일 순매수",
-                "evalStatus": "met"
-              },
-              {
                 "code": "P2",
-                "note": "종가 91,700 · 5MA·10MA·20MA 중 5MA, 10MA, 20MA 위",
+                "note": "종가 291,000 · 5MA·10MA·20MA 중 5MA, 10MA, 20MA 위",
                 "evalStatus": "met"
               },
               {
                 "code": "C1",
-                "note": "아래꼬리:몸통 1.88 (필요 ≥ 1.0)",
+                "note": "양봉 (시가 273,500 ≤ 종가 291,000)",
                 "evalStatus": "met"
               },
               {
                 "code": "D1",
-                "note": "52주 고가 대비 -21.3% (≥12% 만점·8~12% 부분) · 충족",
-                "evalStatus": "met"
-              },
-              {
-                "code": "D2",
-                "note": "수급추세 +2 (≥+2 만점·+1 부분) · 충족",
+                "note": "52주 고가 대비 -40.9% (≥12% 만점·8~12% 부분) · 충족",
                 "evalStatus": "met"
               },
               {
                 "code": "D3",
-                "note": "거래량 191% (≥100% 만점·80~100% 부분) · 충족",
+                "note": "거래량 109% (≥100% 만점·80~100% 부분) · 충족",
+                "evalStatus": "met"
+              },
+              {
+                "code": "D4",
+                "note": "대차잔고 -18.3% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 숏커버링 징후) · 충족",
                 "evalStatus": "met"
               }
             ],
             "unmatchedRules": [
+              {
+                "code": "S2",
+                "note": "외인 -4,697주 / 기관 -62,490주 · 당일 순매수 없음",
+                "evalStatus": "not_met"
+              },
               {
                 "code": "C5",
                 "note": "뉴스 수집 실패: HTTP Error 410: 410",
                 "evalStatus": "data_missing"
               },
               {
-                "code": "D4",
-                "note": "대차잔고 +10.8% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 숏커버링 징후) · 미충족",
+                "code": "D2",
+                "note": "수급추세 +0 (≥+2 만점·+1 부분) · 미충족",
                 "evalStatus": "not_met"
               }
             ],
-            "currentPrice": 91700,
-            "previousClose": 92900,
-            "dailyChange": -1200,
-            "dailyChangePct": -1.29,
-            "dailyDirection": "down",
-            "entryPriceText": "91,700원 (당일 종가 기준)",
-            "entryPrice": 91700,
+            "currentPrice": 291000,
+            "previousClose": 285000,
+            "dailyChange": 6000,
+            "dailyChangePct": 2.11,
+            "dailyDirection": "up",
+            "entryPriceText": "291,000원 (당일 종가 기준)",
+            "entryPrice": 291000,
             "entryMeta": "당일 종가 기준",
-            "marketCapTrillion": 42.449,
-            "marketCapRank": 13,
+            "marketCapTrillion": 4.2693,
+            "marketCapRank": 100,
             "marketCapUniverseCount": 2553,
-            "keyPoint": "5/20/60MA 정렬과 거래대금 상위 여부를 공개 데이터로 점검했습니다. 외인 8,953주 / 기관 47,380주. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
+            "keyPoint": "5/20/60MA 정렬과 거래대금 상위 여부를 공개 데이터로 점검했습니다. 외인 -4,697주 / 기관 -62,490주. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
             "notes": [
               "마지막 1시간 평균 체결강도 데이터 부족",
               "앵커 중심값 데이터 부족",
@@ -3039,34 +3248,32 @@ window.JONGGA_DATA = {
             },
             "pullbackContext": {
               "support": {
-                "summary": "주지지 84,892원 (7.42% 아래) · 강도 85점 · family 4개 · 급증봉 저점·수평 지지·매물대 지지",
+                "summary": "주지지 290,377원 (0.21% 아래) · 강도 65점 · family 3개 · 수평 지지·매물대 지지",
                 "lines": [
                   {
                     "label": "복합 지지",
-                    "price": 84892,
-                    "distancePct": 7.42,
+                    "price": 290377,
+                    "distancePct": 0.21,
                     "families": [
-                      "eventAnchors",
                       "horizontal",
                       "volumeShelf"
                     ],
                     "familyLabels": [
-                      "급증봉 저점",
                       "수평 지지",
                       "매물대 지지"
                     ],
-                    "familyCount": 3,
-                    "count": 30,
-                    "lastSeenDaysAgo": 6,
-                    "strengthPoints": 85,
+                    "familyCount": 2,
+                    "count": 16,
+                    "lastSeenDaysAgo": 0,
+                    "strengthPoints": 65,
                     "consensusBonus": 10,
                     "valid": true,
                     "role": "primary"
                   },
                   {
                     "label": "복합 지지",
-                    "price": 87364,
-                    "distancePct": 4.73,
+                    "price": 243174,
+                    "distancePct": 16.44,
                     "families": [
                       "horizontal",
                       "volumeShelf"
@@ -3076,8 +3283,8 @@ window.JONGGA_DATA = {
                       "매물대 지지"
                     ],
                     "familyCount": 2,
-                    "count": 36,
-                    "lastSeenDaysAgo": 3,
+                    "count": 13,
+                    "lastSeenDaysAgo": 14,
                     "strengthPoints": 65,
                     "consensusBonus": 10,
                     "valid": true,
@@ -3085,28 +3292,28 @@ window.JONGGA_DATA = {
                   },
                   {
                     "label": "복합 지지",
-                    "price": 82402,
-                    "distancePct": 10.14,
+                    "price": 257714,
+                    "distancePct": 11.44,
                     "families": [
-                      "horizontal",
-                      "swingCluster"
+                      "eventAnchors",
+                      "horizontal"
                     ],
                     "familyLabels": [
-                      "수평 지지",
-                      "스윙로우 군집"
+                      "급증봉 저점",
+                      "수평 지지"
                     ],
                     "familyCount": 2,
-                    "count": 10,
-                    "lastSeenDaysAgo": 9,
-                    "strengthPoints": 65,
+                    "count": 7,
+                    "lastSeenDaysAgo": 3,
+                    "strengthPoints": 60,
                     "consensusBonus": 10,
                     "valid": true,
                     "role": "secondary"
                   },
                   {
                     "label": "수평 지지",
-                    "price": 91989,
-                    "distancePct": -0.32,
+                    "price": 282083,
+                    "distancePct": 3.06,
                     "families": [
                       "horizontal"
                     ],
@@ -3115,7 +3322,7 @@ window.JONGGA_DATA = {
                     ],
                     "familyCount": 1,
                     "count": 8,
-                    "lastSeenDaysAgo": 0,
+                    "lastSeenDaysAgo": 1,
                     "strengthPoints": 30,
                     "consensusBonus": 0,
                     "valid": true,
@@ -3123,8 +3330,8 @@ window.JONGGA_DATA = {
                   },
                   {
                     "label": "수평 지지",
-                    "price": 89785,
-                    "distancePct": 2.09,
+                    "price": 273643,
+                    "distancePct": 5.96,
                     "families": [
                       "horizontal"
                     ],
@@ -3132,7 +3339,7 @@ window.JONGGA_DATA = {
                       "수평 지지"
                     ],
                     "familyCount": 1,
-                    "count": 12,
+                    "count": 7,
                     "lastSeenDaysAgo": 0,
                     "strengthPoints": 30,
                     "consensusBonus": 0,
@@ -3142,31 +3349,29 @@ window.JONGGA_DATA = {
                 ],
                 "primaryLine": {
                   "label": "복합 지지",
-                  "price": 84892,
-                  "distancePct": 7.42,
+                  "price": 290377,
+                  "distancePct": 0.21,
                   "families": [
-                    "eventAnchors",
                     "horizontal",
                     "volumeShelf"
                   ],
                   "familyLabels": [
-                    "급증봉 저점",
                     "수평 지지",
                     "매물대 지지"
                   ],
-                  "familyCount": 3,
-                  "count": 30,
-                  "lastSeenDaysAgo": 6,
-                  "strengthPoints": 85,
+                  "familyCount": 2,
+                  "count": 16,
+                  "lastSeenDaysAgo": 0,
+                  "strengthPoints": 65,
                   "consensusBonus": 10,
                   "valid": true,
                   "role": "primary"
                 },
-                "strengthScore": 85,
-                "strengthLabel": "strong",
-                "warningLevel": "clear",
-                "warningReason": "급증봉 저점·수평 지지·매물대 지지 합의가 겹친 주지지선이 확인됩니다.",
-                "activeFamilyCount": 4,
+                "strengthScore": 65,
+                "strengthLabel": "watch",
+                "warningLevel": "warning",
+                "warningReason": "복합 지지선은 있으나 합의 강도가 중간 수준입니다.",
+                "activeFamilyCount": 3,
                 "barCount": 60
               },
               "families": {
@@ -3175,43 +3380,144 @@ window.JONGGA_DATA = {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 82429,
-                    "distancePct": 10.11,
+                    "price": 202333,
+                    "distancePct": 30.47,
+                    "count": 2,
+                    "lastSeenDaysAgo": 18,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 200000,
+                    "bandHigh": 204000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 210800,
+                    "distancePct": 27.56,
+                    "count": 4,
+                    "lastSeenDaysAgo": 17,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 210000,
+                    "bandHigh": 212000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 216786,
+                    "distancePct": 25.5,
                     "count": 6,
-                    "lastSeenDaysAgo": 9,
+                    "lastSeenDaysAgo": 23,
                     "valid": true,
                     "weight": 30,
                     "sources": [
                       "close",
                       "low"
                     ],
-                    "bandLow": 81800,
-                    "bandHigh": 83200
+                    "bandLow": 215000,
+                    "bandHigh": 219500
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 85297,
-                    "distancePct": 6.98,
-                    "count": 23,
-                    "lastSeenDaysAgo": 6,
+                    "price": 223000,
+                    "distancePct": 23.37,
+                    "count": 2,
+                    "lastSeenDaysAgo": 14,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "low"
+                    ],
+                    "bandLow": 223000,
+                    "bandHigh": 223000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 229923,
+                    "distancePct": 20.99,
+                    "count": 10,
+                    "lastSeenDaysAgo": 15,
                     "valid": true,
                     "weight": 30,
                     "sources": [
                       "close",
                       "low"
                     ],
-                    "bandLow": 83800,
-                    "bandHigh": 86400
+                    "bandLow": 226500,
+                    "bandHigh": 233000
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 87358,
-                    "distancePct": 4.74,
-                    "count": 16,
+                    "price": 234250,
+                    "distancePct": 19.5,
+                    "count": 6,
+                    "lastSeenDaysAgo": 15,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 233500,
+                    "bandHigh": 235500
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 242286,
+                    "distancePct": 16.74,
+                    "count": 7,
+                    "lastSeenDaysAgo": 17,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 238500,
+                    "bandHigh": 244000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 249833,
+                    "distancePct": 14.15,
+                    "count": 11,
+                    "lastSeenDaysAgo": 14,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 246500,
+                    "bandHigh": 253000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 258929,
+                    "distancePct": 11.02,
+                    "count": 6,
                     "lastSeenDaysAgo": 3,
                     "valid": true,
                     "weight": 30,
@@ -3219,16 +3525,33 @@ window.JONGGA_DATA = {
                       "close",
                       "low"
                     ],
-                    "bandLow": 86600,
-                    "bandHigh": 88000
+                    "bandLow": 256500,
+                    "bandHigh": 262000
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 89785,
-                    "distancePct": 2.09,
-                    "count": 12,
+                    "price": 264000,
+                    "distancePct": 9.28,
+                    "count": 2,
+                    "lastSeenDaysAgo": 4,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 263000,
+                    "bandHigh": 265000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 273643,
+                    "distancePct": 5.96,
+                    "count": 7,
                     "lastSeenDaysAgo": 0,
                     "valid": true,
                     "weight": 30,
@@ -3236,16 +3559,33 @@ window.JONGGA_DATA = {
                       "close",
                       "low"
                     ],
-                    "bandLow": 88800,
-                    "bandHigh": 90900
+                    "bandLow": 269500,
+                    "bandHigh": 277000
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 91989,
-                    "distancePct": -0.32,
+                    "price": 282083,
+                    "distancePct": 3.06,
                     "count": 8,
+                    "lastSeenDaysAgo": 1,
+                    "valid": true,
+                    "weight": 30,
+                    "sources": [
+                      "close",
+                      "low"
+                    ],
+                    "bandLow": 279000,
+                    "bandHigh": 285000
+                  },
+                  {
+                    "family": "horizontal",
+                    "familyLabel": "수평 지지",
+                    "label": "수평 지지",
+                    "price": 290900,
+                    "distancePct": 0.03,
+                    "count": 9,
                     "lastSeenDaysAgo": 0,
                     "valid": true,
                     "weight": 30,
@@ -3253,83 +3593,49 @@ window.JONGGA_DATA = {
                       "close",
                       "low"
                     ],
-                    "bandLow": 91300,
-                    "bandHigh": 92900
+                    "bandLow": 287500,
+                    "bandHigh": 294000
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 94500,
-                    "distancePct": -3.05,
-                    "count": 2,
-                    "lastSeenDaysAgo": 39,
+                    "price": 301219,
+                    "distancePct": -3.51,
+                    "count": 12,
+                    "lastSeenDaysAgo": 6,
                     "valid": false,
                     "weight": 30,
                     "sources": [
                       "close",
                       "low"
                     ],
-                    "bandLow": 93800,
-                    "bandHigh": 95400
+                    "bandLow": 296000,
+                    "bandHigh": 304500
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 96450,
-                    "distancePct": -5.18,
-                    "count": 2,
-                    "lastSeenDaysAgo": 40,
+                    "price": 308929,
+                    "distancePct": -6.16,
+                    "count": 6,
+                    "lastSeenDaysAgo": 47,
                     "valid": false,
                     "weight": 30,
                     "sources": [
                       "close",
                       "low"
                     ],
-                    "bandLow": 96100,
-                    "bandHigh": 96800
+                    "bandLow": 306000,
+                    "bandHigh": 312000
                   },
                   {
                     "family": "horizontal",
                     "familyLabel": "수평 지지",
                     "label": "수평 지지",
-                    "price": 99280,
-                    "distancePct": -8.27,
-                    "count": 3,
-                    "lastSeenDaysAgo": 42,
-                    "valid": false,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 98200,
-                    "bandHigh": 100100
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 103343,
-                    "distancePct": -12.7,
-                    "count": 4,
-                    "lastSeenDaysAgo": 45,
-                    "valid": false,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 102200,
-                    "bandHigh": 104600
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 105967,
-                    "distancePct": -15.56,
+                    "price": 318000,
+                    "distancePct": -9.28,
                     "count": 2,
                     "lastSeenDaysAgo": 47,
                     "valid": false,
@@ -3338,105 +3644,56 @@ window.JONGGA_DATA = {
                       "close",
                       "low"
                     ],
-                    "bandLow": 105500,
-                    "bandHigh": 106500
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 110371,
-                    "distancePct": -20.36,
-                    "count": 9,
-                    "lastSeenDaysAgo": 50,
-                    "valid": false,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 108800,
-                    "bandHigh": 111900
-                  },
-                  {
-                    "family": "horizontal",
-                    "familyLabel": "수평 지지",
-                    "label": "수평 지지",
-                    "price": 112980,
-                    "distancePct": -23.21,
-                    "count": 4,
-                    "lastSeenDaysAgo": 53,
-                    "valid": false,
-                    "weight": 30,
-                    "sources": [
-                      "close",
-                      "low"
-                    ],
-                    "bandLow": 112200,
-                    "bandHigh": 114100
+                    "bandLow": 317000,
+                    "bandHigh": 319000
                   }
                 ],
-                "swingCluster": [
-                  {
-                    "family": "swingCluster",
-                    "familyLabel": "스윙로우 군집",
-                    "label": "스윙로우 군집",
-                    "price": 82375,
-                    "distancePct": 10.17,
-                    "count": 4,
-                    "lastSeenDaysAgo": 9,
-                    "valid": true,
-                    "weight": 25,
-                    "pivotCount": 4,
-                    "bandLow": 81800,
-                    "bandHigh": 83200
-                  }
-                ],
+                "swingCluster": [],
                 "volumeShelf": [
                   {
                     "family": "volumeShelf",
                     "familyLabel": "매물대 지지",
                     "label": "매물대 지지",
-                    "price": 88062,
-                    "distancePct": 3.97,
-                    "count": 10,
-                    "lastSeenDaysAgo": 3,
+                    "price": 289854,
+                    "distancePct": 0.39,
+                    "count": 7,
+                    "lastSeenDaysAgo": 0,
                     "valid": true,
                     "weight": 25,
-                    "volume": 10034871,
-                    "binIndex": 4,
-                    "binLow": 87367,
-                    "binHigh": 88758
+                    "volume": 2028467,
+                    "binIndex": 14,
+                    "binLow": 286583,
+                    "binHigh": 293125
                   },
                   {
                     "family": "volumeShelf",
                     "familyLabel": "매물대 지지",
                     "label": "매물대 지지",
-                    "price": 86671,
-                    "distancePct": 5.48,
-                    "count": 10,
-                    "lastSeenDaysAgo": 6,
-                    "valid": true,
-                    "weight": 25,
-                    "volume": 8333580,
-                    "binIndex": 3,
-                    "binLow": 85975,
-                    "binHigh": 87367
-                  },
-                  {
-                    "family": "volumeShelf",
-                    "familyLabel": "매물대 지지",
-                    "label": "매물대 지지",
-                    "price": 85279,
-                    "distancePct": 7.0,
+                    "price": 244062,
+                    "distancePct": 16.13,
                     "count": 6,
-                    "lastSeenDaysAgo": 8,
+                    "lastSeenDaysAgo": 14,
                     "valid": true,
                     "weight": 25,
-                    "volume": 7473381,
-                    "binIndex": 2,
-                    "binLow": 84583,
-                    "binHigh": 85975
+                    "volume": 1829516,
+                    "binIndex": 7,
+                    "binLow": 240792,
+                    "binHigh": 247333
+                  },
+                  {
+                    "family": "volumeShelf",
+                    "familyLabel": "매물대 지지",
+                    "label": "매물대 지지",
+                    "price": 302938,
+                    "distancePct": -4.1,
+                    "count": 5,
+                    "lastSeenDaysAgo": 8,
+                    "valid": false,
+                    "weight": 25,
+                    "volume": 1713832,
+                    "binIndex": 16,
+                    "binLow": 299667,
+                    "binHigh": 306208
                   }
                 ],
                 "eventAnchors": [
@@ -3444,22 +3701,22 @@ window.JONGGA_DATA = {
                     "family": "eventAnchors",
                     "familyLabel": "급증봉 저점",
                     "label": "급증봉 저점",
-                    "price": 84100,
-                    "distancePct": 8.29,
+                    "price": 256500,
+                    "distancePct": 11.86,
                     "count": 1,
-                    "lastSeenDaysAgo": 8,
+                    "lastSeenDaysAgo": 13,
                     "valid": true,
                     "weight": 20,
-                    "burstRatioPct": 272.3,
+                    "burstRatioPct": 312.1,
                     "anchorCount": 1
                   }
                 ]
               },
               "volumeBurst": {
-                "summary": "최근 20일 최대 거래량 261% (8일 전) · 200%+ 급증 1회",
+                "summary": "최근 20일 최대 거래량 216% (13일 전) · 200%+ 급증 1회",
                 "burstCount": 1,
-                "maxRatioPct": 261.2,
-                "latestBurstDaysAgo": 8
+                "maxRatioPct": 215.9,
+                "latestBurstDaysAgo": 13
               },
               "anchor": null,
               "trapDiagnostics": {
@@ -3492,17 +3749,17 @@ window.JONGGA_DATA = {
             },
             "volatilityContext": {
               "marketState": "volatile",
-              "stockState": "neutral",
+              "stockState": "volatile",
               "blendedState": "volatile",
               "strategyFit": "favorable",
               "scoreDelta": 0.75,
               "summary": "유리 (고변동성 장세라 눌림목 반등 포착에 유리합니다)",
-              "reason": "시장 고변동성 / 종목 중립 변동성 → 혼합 고변동성. 고변동성 장세라 눌림목 반등 포착에 유리합니다. VKOSPI 47.09, ATR10 3.45%, 일간 표준편차 2.20%, 당일 레인지 2.80%.",
+              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세라 눌림목 반등 포착에 유리합니다. VKOSPI 49.49, ATR10 7.63%, 일간 표준편차 6.42%, 당일 레인지 9.12%.",
               "metrics": {
-                "atrPct10": 3.45,
-                "returnStd20": 2.2,
-                "todayRangePct": 2.8,
-                "vkospi": 47.09
+                "atrPct10": 7.63,
+                "returnStd20": 6.42,
+                "todayRangePct": 9.12,
+                "vkospi": 49.49
               },
               "strategyLabel": "눌림목"
             },
@@ -3513,10 +3770,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.avgStrength",
                   "label": "당일 평균 체결강도 (%)",
                   "sourceName": "토스증권 주문 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A055550/order",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A108490/order",
                   "copyHint": "체결강도 평균 값을 그대로 복사해 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 신한지주 (055550) 주문 화면을 엽니다.",
+                    "토스증권에서 로보티즈 (108490) 주문 화면을 엽니다.",
                     "체결강도 영역의 당일 평균 값을 확인합니다.",
                     "예: 98.4 처럼 숫자만 붙여넣습니다."
                   ]
@@ -3525,10 +3782,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.lastHourAvgStrength",
                   "label": "마지막 1시간 평균 체결강도 (%)",
                   "sourceName": "토스증권 체결강도 분봉 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A055550/chart",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A108490/chart",
                   "copyHint": "마감 전 최근 1시간 평균 체결강도만 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 신한지주 (055550) 차트 화면을 엽니다.",
+                    "토스증권에서 로보티즈 (108490) 차트 화면을 엽니다.",
                     "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
                     "예: 101.5 처럼 숫자만 붙여넣습니다."
                   ]
@@ -3554,37 +3811,37 @@ window.JONGGA_DATA = {
               "anchorVolumeRatio": null,
               "anchorStopMode": "",
               "anchorStopPrice": null,
-              "ma10Price": 88530,
-              "ma10PrevPrice": 87830,
-              "ma20Price": 87545,
-              "ma20PrevPrice": 87240,
+              "ma10Price": 287900,
+              "ma10PrevPrice": 289200,
+              "ma20Price": 272400,
+              "ma20PrevPrice": 270250,
               "ma10WarningPrice": null,
-              "hardStopPrice": 88949,
-              "fallbackStopPrice": 88949,
-              "effectiveStopPrice": 88949,
+              "hardStopPrice": 280815,
+              "fallbackStopPrice": 280815,
+              "effectiveStopPrice": 280815,
               "warningRuleSummary": "10일선 경고 없음",
-              "hardStopRuleSummary": "앵커 부재 → 기존 % 손절 88,949원 사용",
-              "reasonSummary": "앵커 부재로 기존 % 손절 88,949원를 유지합니다."
+              "hardStopRuleSummary": "앵커 부재 → 기존 % 손절 280,815원 사용",
+              "reasonSummary": "앵커 부재로 기존 % 손절 280,815원를 유지합니다."
             },
             "tradePlanRows": [
               {
                 "stage": "🌅 프리마켓",
                 "stageKey": "premarket",
-                "condition": "+1.5% 도달",
+                "condition": "+1.0% 도달",
                 "quantity": "35% 익절",
-                "targetYield": "+1.5%",
-                "targetPrice": "93,075원",
-                "historicalHitRate": 0.5111,
-                "recommended": false
+                "targetYield": "+1.0%",
+                "targetPrice": "293,910원",
+                "historicalHitRate": 0.875,
+                "recommended": true
               },
               {
                 "stage": "🔔 장초반",
                 "stageKey": "openPhase",
-                "condition": "+2.5% 도달",
+                "condition": "+2.0% 도달",
                 "quantity": "30% 익절",
-                "targetYield": "+2.5%",
-                "targetPrice": "93,992원",
-                "historicalHitRate": 0.4,
+                "targetYield": "+2.0%",
+                "targetPrice": "296,820원",
+                "historicalHitRate": 0.875,
                 "recommended": false
               },
               {
@@ -3593,8 +3850,8 @@ window.JONGGA_DATA = {
                 "condition": "+4.5% 도달",
                 "quantity": "25% 익절",
                 "targetYield": "+4.5%",
-                "targetPrice": "95,826원",
-                "historicalHitRate": 0.2444,
+                "targetPrice": "304,095원",
+                "historicalHitRate": 0.5,
                 "recommended": false
               },
               {
@@ -3603,26 +3860,26 @@ window.JONGGA_DATA = {
                 "condition": "추세 유지 시",
                 "quantity": "10% 익절",
                 "targetYield": "+6.0%",
-                "targetPrice": "97,202원",
-                "historicalHitRate": 0.1556,
-                "recommended": true
+                "targetPrice": "308,460원",
+                "historicalHitRate": 0.25,
+                "recommended": false
               },
               {
                 "stage": "🛑 손절",
                 "stageKey": "stop",
-                "condition": "유효 손절가 88,949원 하향 이탈",
+                "condition": "유효 손절가 280,815원 하향 이탈",
                 "quantity": "전량",
-                "targetYield": "-3.0%",
-                "targetPrice": "88,949원"
+                "targetYield": "-3.5%",
+                "targetPrice": "280,815원"
               }
             ],
-            "rr": "1 : 1.0",
+            "rr": "1 : 0.8",
             "source": "jongga-live",
             "recommendedEntryBand": {
-              "low": 90554,
-              "high": 91471,
-              "anchor": 91700,
-              "label": "90,554~91,471원 (종가 ±, 분할매수)"
+              "low": 286635,
+              "high": 289545,
+              "anchor": 291000,
+              "label": "286,635~289,545원 (종가 ±, 분할매수)"
             },
             "pullbackTakeProfitProfiles": [
               {
@@ -3639,21 +3896,21 @@ window.JONGGA_DATA = {
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "35% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "93,075원",
-                    "historicalHitRate": 0.5111,
-                    "recommended": false
+                    "targetYield": "+1.0%",
+                    "targetPrice": "293,910원",
+                    "historicalHitRate": 0.875,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
+                    "condition": "+2.0% 도달",
                     "quantity": "30% 익절",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "93,992원",
-                    "historicalHitRate": 0.4,
+                    "targetYield": "+2.0%",
+                    "targetPrice": "296,820원",
+                    "historicalHitRate": 0.875,
                     "recommended": false
                   },
                   {
@@ -3662,8 +3919,8 @@ window.JONGGA_DATA = {
                     "condition": "+4.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+4.5%",
-                    "targetPrice": "95,826원",
-                    "historicalHitRate": 0.2444,
+                    "targetPrice": "304,095원",
+                    "historicalHitRate": 0.5,
                     "recommended": false
                   },
                   {
@@ -3672,26 +3929,26 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "10% 익절",
                     "targetYield": "+6.0%",
-                    "targetPrice": "97,202원",
-                    "historicalHitRate": 0.1556,
-                    "recommended": true
+                    "targetPrice": "308,460원",
+                    "historicalHitRate": 0.25,
+                    "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 손절가 88,949원 하향 이탈",
+                    "condition": "유효 손절가 280,815원 하향 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.0%",
-                    "targetPrice": "88,949원"
+                    "targetYield": "-3.5%",
+                    "targetPrice": "280,815원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "intraday2",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 45건)",
-                  "hitRate": 0.1556,
-                  "ev": -0.145,
-                  "sampleCount": 45
+                  "reason": "EV=순수익 argmax (과거 8건)",
+                  "hitRate": 0.875,
+                  "ev": 1.903,
+                  "sampleCount": 8
                 }
               },
               {
@@ -3699,7 +3956,7 @@ window.JONGGA_DATA = {
                 "label": "1차 저항 반영형",
                 "recommended": true,
                 "selectionBasis": "fallback_same_as_aggressive",
-                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 45건)",
+                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 162건)",
                 "nearestResistanceType": "none",
                 "nearestResistancePrice": null,
                 "secondaryResistanceType": "none",
@@ -3708,21 +3965,21 @@ window.JONGGA_DATA = {
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "35% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "93,075원",
-                    "historicalHitRate": 0.5111,
-                    "recommended": false
+                    "targetYield": "+1.0%",
+                    "targetPrice": "293,910원",
+                    "historicalHitRate": 0.875,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
+                    "condition": "+2.0% 도달",
                     "quantity": "30% 익절",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "93,992원",
-                    "historicalHitRate": 0.4,
+                    "targetYield": "+2.0%",
+                    "targetPrice": "296,820원",
+                    "historicalHitRate": 0.875,
                     "recommended": false
                   },
                   {
@@ -3731,8 +3988,8 @@ window.JONGGA_DATA = {
                     "condition": "+4.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+4.5%",
-                    "targetPrice": "95,826원",
-                    "historicalHitRate": 0.2444,
+                    "targetPrice": "304,095원",
+                    "historicalHitRate": 0.5,
                     "recommended": false
                   },
                   {
@@ -3741,26 +3998,26 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "10% 익절",
                     "targetYield": "+6.0%",
-                    "targetPrice": "97,202원",
-                    "historicalHitRate": 0.1556,
-                    "recommended": true
+                    "targetPrice": "308,460원",
+                    "historicalHitRate": 0.25,
+                    "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 손절가 88,949원 하향 이탈",
+                    "condition": "유효 손절가 280,815원 하향 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.0%",
-                    "targetPrice": "88,949원"
+                    "targetYield": "-3.5%",
+                    "targetPrice": "280,815원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "intraday2",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 45건)",
-                  "hitRate": 0.1556,
-                  "ev": -0.145,
-                  "sampleCount": 45
+                  "reason": "EV=순수익 argmax (과거 8건)",
+                  "hitRate": 0.875,
+                  "ev": 1.903,
+                  "sampleCount": 8
                 }
               },
               {
@@ -3777,21 +4034,21 @@ window.JONGGA_DATA = {
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "35% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "93,075원",
-                    "historicalHitRate": 0.5111,
-                    "recommended": false
+                    "targetYield": "+1.0%",
+                    "targetPrice": "293,910원",
+                    "historicalHitRate": 0.875,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
+                    "condition": "+2.0% 도달",
                     "quantity": "30% 익절",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "93,992원",
-                    "historicalHitRate": 0.4,
+                    "targetYield": "+2.0%",
+                    "targetPrice": "296,820원",
+                    "historicalHitRate": 0.875,
                     "recommended": false
                   },
                   {
@@ -3800,8 +4057,8 @@ window.JONGGA_DATA = {
                     "condition": "+4.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+4.5%",
-                    "targetPrice": "95,826원",
-                    "historicalHitRate": 0.2444,
+                    "targetPrice": "304,095원",
+                    "historicalHitRate": 0.5,
                     "recommended": false
                   },
                   {
@@ -3810,26 +4067,26 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "10% 익절",
                     "targetYield": "+6.0%",
-                    "targetPrice": "97,202원",
-                    "historicalHitRate": 0.1556,
-                    "recommended": true
+                    "targetPrice": "308,460원",
+                    "historicalHitRate": 0.25,
+                    "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 손절가 88,949원 하향 이탈",
+                    "condition": "유효 손절가 280,815원 하향 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.0%",
-                    "targetPrice": "88,949원"
+                    "targetYield": "-3.5%",
+                    "targetPrice": "280,815원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "intraday2",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 45건)",
-                  "hitRate": 0.1556,
-                  "ev": -0.145,
-                  "sampleCount": 45
+                  "reason": "EV=순수익 argmax (과거 8건)",
+                  "hitRate": 0.875,
+                  "ev": 1.903,
+                  "sampleCount": 8
                 }
               }
             ],
@@ -3837,93 +4094,131 @@ window.JONGGA_DATA = {
               "profileKey": "balanced",
               "label": "1차 저항 반영형",
               "selectionBasis": "fallback_same_as_aggressive",
-              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 45건)",
-              "sampleCount": 45,
-              "ev": -1.7449
+              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 162건)",
+              "sampleCount": 162,
+              "ev": -1.3242
             },
             "recommendedStage": {
-              "stageKey": "intraday2",
+              "stageKey": "premarket",
               "evBasis": "historical:netStageReturn",
-              "reason": "EV=순수익 argmax (과거 45건)",
-              "hitRate": 0.1556,
-              "ev": -0.145,
-              "sampleCount": 45
+              "reason": "EV=순수익 argmax (과거 8건)",
+              "hitRate": 0.875,
+              "ev": 1.903,
+              "sampleCount": 8
             },
             "mixedExitPolicy": {
               "version": "mixed-exit-v1-balanced",
-              "policyKey": "observe-pullback",
-              "label": "관찰 전용",
-              "active": false,
-              "priority": null,
-              "strategyCase": "",
-              "recommendationCase": "",
-              "stopPct": null,
+              "policyKey": "pullback-recommendation-balanced",
+              "active": true,
               "stopExecution": "close",
-              "stopCondition": "",
-              "stopTiming": "자동 진입 제외",
-              "takeProfitStages": [],
-              "positionWeightHint": "observe",
-              "positionWeightMultiplier": 0.0,
+              "stopCondition": "종가 -2% 이탈 시 전량 정리, 장중 -5% 이상 훼손 후 회복 실패 시 50% 축소",
+              "stopTiming": "장중 조건은 10:00/14:00 확인 후 부분 축소, 최종 손절은 종가 확인 후",
+              "positionWeightMultiplier": 0.5,
               "intradayRiskRule": {
-                "active": false
+                "active": true,
+                "triggerPct": -5.0,
+                "action": "50% 축소",
+                "timing": "10:00 또는 14:00 확인",
+                "recoveryRule": "진입가 대비 -3% 안쪽으로 회복하지 못하면 부분 축소",
+                "finalStopRule": "종가 기준 -2% 이탈 시 남은 물량 전량 정리"
               },
               "volatilityOverlay": {
-                "active": false
+                "active": true,
+                "mode": "high-volatility",
+                "label": "고변동성 방어",
+                "reason": "시장 또는 종목 변동성이 커서 비중을 줄이고 1차 익절을 앞당깁니다.",
+                "triggerMetrics": {
+                  "blendedState": "volatile",
+                  "marketState": "volatile",
+                  "stockState": "volatile",
+                  "atrPct10": 7.63,
+                  "todayRangePct": 9.12,
+                  "returnStd20": 6.42,
+                  "vkospi": 49.49
+                },
+                "originalTakeProfitStages": [
+                  {
+                    "targetPct": 5.0,
+                    "quantityPct": 100.0
+                  }
+                ],
+                "adjustedTakeProfitStages": [
+                  {
+                    "targetPct": 3.0,
+                    "quantityPct": 50.0
+                  },
+                  {
+                    "targetPct": 8.0,
+                    "quantityPct": 50.0
+                  }
+                ],
+                "positionWeightMultiplier": 0.5
               },
-              "reason": "매매금지 또는 시장 차단 상태라 혼합 전략도 관찰 전용으로 둡니다."
+              "label": "눌림목 × 매수추천",
+              "priority": 4,
+              "strategyCase": "pullback",
+              "recommendationCase": "recommendation",
+              "stopPct": -2.0,
+              "takeProfitStages": [
+                {
+                  "targetPct": 3.0,
+                  "quantityPct": 50.0
+                },
+                {
+                  "targetPct": 8.0,
+                  "quantityPct": 50.0
+                }
+              ],
+              "positionWeightHint": "very_small",
+              "reason": "매수추천 라벨은 보조 가산점으로만 보고 5% 익절을 우선합니다. 고변동성 방어로 비중을 50%로 낮추고 1차 익절을 앞당깁니다."
             },
-            "entryEligible": false,
+            "entryEligible": true,
             "entryWatch": false,
-            "entryBlockers": [
-              "핵심 Gate 미충족: G1",
-              "핵심 Gate 미충족: G2",
-              "핵심 Gate 미충족: G3",
-              "매매금지(핵심 Gate 미충족: G1, G2, G3)"
-            ],
-            "setupQuality": "setup_weak",
-            "statusReasonShort": "G1 미충족: 5MA 90,540 > 20MA 87,545 > 60MA 94,240 · 상승선 5MA, 20MA · 정배열 미충족 · 외 2건",
-            "statusReason": "G1 미충족: 5MA 90,540 > 20MA 87,545 > 60MA 94,240 · 상승선 5MA, 20MA · 정배열 미충족 / G2 미충족: 종가 91,700 / 60MA 94,240 / G3 미충족: 주봉 RSI 46.6 (필요 ≥ 50)",
+            "entryBlockers": [],
+            "setupQuality": "eligible",
+            "statusReasonShort": "",
+            "statusReason": "",
             "stockIndicators": {
               "snapshot": {
-                "currentPrice": 91700.0,
-                "vs52wHighPct": 78.71244635193133,
-                "vs52wLowPct": 22.92225201072386,
-                "dropFrom52wHighPct": 21.28755364806867,
-                "ma20GapPct": 4.746130561425552,
-                "rsi14": 58.00480099819173,
-                "volumeRatio20d": 190.94282166219898,
-                "rs20Pct": 7.1261682242990645,
-                "supportDistancePct": 7.42,
-                "tradingValueRank": 40.0,
-                "marketCapRank": 13.0,
-                "marketCapTrillion": 42.449,
-                "per": 7.9,
-                "pbr": 0.71,
-                "cnsPer": 7.46,
-                "foreignRate": 61.67,
-                "supplyTrendScore": 2.0,
-                "shortBalanceChangePct": 10.782931829830856
+                "currentPrice": 291000.0,
+                "vs52wHighPct": 59.14634146341463,
+                "vs52wLowPct": 91.57340355497038,
+                "dropFrom52wHighPct": 40.853658536585364,
+                "ma20GapPct": 6.828193832599119,
+                "rsi14": 56.69073691525411,
+                "volumeRatio20d": 108.5621810750703,
+                "rs20Pct": 17.338709677419356,
+                "supportDistancePct": 0.21,
+                "tradingValueRank": 35.0,
+                "marketCapRank": 100.0,
+                "marketCapTrillion": 4.2693,
+                "per": 0.0,
+                "pbr": 12.17,
+                "cnsPer": -926.75,
+                "foreignRate": 7.79,
+                "supplyTrendScore": 0.0,
+                "shortBalanceChangePct": -18.265334641644213
               },
-              "evaluatedAt": "2026-12-10T17:33:42+09:00",
+              "evaluatedAt": "2026-12-11T15:04:07+09:00",
               "source": "jongga_analysis"
             },
-            "stockExchangeName": "KOSPI",
-            "analysisSession": "1730",
-            "analysisSessionLabel": "5시반 분석"
+            "stockExchangeName": "KOSDAQ",
+            "analysisSession": "1500",
+            "analysisSessionLabel": "3시 분석"
           }
         ],
         "breakout": [
           {
             "rank": 1,
-            "name": "한라캐스트",
-            "code": "125490",
-            "strictScore": 5.4,
-            "signalScore": 5.4,
-            "score": 5.4,
+            "name": "삼현",
+            "code": "437730",
+            "strictScore": 3.5,
+            "signalScore": 3.5,
+            "score": 3.5,
             "scoreMax": 12.5,
             "effectiveScoreMax": 8.5,
-            "gradeScore": 6.4,
-            "grade": "B",
+            "gradeScore": 4.1,
+            "grade": "C",
             "overnightGapPenalty": 0.0,
             "scoreBreakdown": [
               {
@@ -3940,7 +4235,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.0,
                 "maxPoints": 2.0,
                 "evalStatus": "met",
-                "note": "외인 25,512주 / 기관 27,685주 · 외인·기관 양매수"
+                "note": "외인 12,672주 / 기관 110,710주 · 외인·기관 양매수"
               },
               {
                 "code": "S2",
@@ -3956,15 +4251,15 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.5,
                 "maxPoints": 1.5,
                 "evalStatus": "met",
-                "note": "20일 고점 대비 98.7% (미돌파 시 필요 ≥ 95%)"
+                "note": "20일 고점 대비 96.0% (미돌파 시 필요 ≥ 95%)"
               },
               {
                 "code": "P2",
-                "strictPoints": 1.5,
-                "signalPoints": 1.5,
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
                 "maxPoints": 1.5,
-                "evalStatus": "met",
-                "note": "당일 거래량 / 20일 평균 777% · 폭발적 급증 (≥300%)"
+                "evalStatus": "not_met",
+                "note": "당일 거래량 / 20일 평균 131% (필요 ≥ 150%)"
               },
               {
                 "code": "C1",
@@ -3972,15 +4267,15 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.0,
                 "maxPoints": 1.0,
                 "evalStatus": "met",
-                "note": "종가 / 당일 고가 98.7% (필요 ≥ 95%)"
+                "note": "종가 / 당일 고가 96.8% (필요 ≥ 95%)"
               },
               {
                 "code": "C2",
-                "strictPoints": 1.0,
-                "signalPoints": 1.0,
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
                 "maxPoints": 1.0,
-                "evalStatus": "met",
-                "note": "몸통 91% / 윗꼬리·몸통 0.08 · 완벽한 강마감"
+                "evalStatus": "not_met",
+                "note": "몸통 20% / 윗꼬리·몸통 3.00 (필요: 몸통 ≥70%, 윗꼬리·몸통 ≤0.3)"
               },
               {
                 "code": "C3",
@@ -4008,49 +4303,49 @@ window.JONGGA_DATA = {
               }
             ],
             "scoreScope": "breakout",
-            "statusLabel": "매매금지(핵심 Gate 미충족: G2, G6)",
+            "statusLabel": "매매금지(핵심 Gate 미충족: G4)",
             "strategy": "breakout",
             "gates": [
               {
                 "code": "G1",
                 "status": "✅",
-                "note": "5일 초과 +10.5% / 20일 초과 +53.8%",
+                "note": "5일 초과 +36.0% / 20일 초과 +75.1%",
                 "evalStatus": "met"
               },
               {
                 "code": "G2",
-                "status": "⛔",
-                "note": "52주 고가 대비 58.7% (필요 ≥ 90%)",
-                "evalStatus": "not_met"
+                "status": "✅",
+                "note": "52주 고가 대비 95.3% (필요 ≥ 90%)",
+                "evalStatus": "met"
               },
               {
                 "code": "G3",
                 "status": "✅",
-                "note": "거래대금 TOP100 순위 35",
+                "note": "거래대금 TOP100 순위 32",
                 "evalStatus": "met"
               },
               {
                 "code": "G4",
-                "status": "✅",
-                "note": "당일 거래량 / 20일 평균 777% · 폭발적 급증 (≥300%)",
-                "evalStatus": "met"
+                "status": "⛔",
+                "note": "당일 거래량 / 20일 평균 131% (필요 ≥ 150%)",
+                "evalStatus": "not_met"
               },
               {
                 "code": "G5",
-                "status": "✅",
-                "note": "몸통 91% / 윗꼬리·몸통 0.08 · 완벽한 강마감",
-                "evalStatus": "met"
+                "status": "⚠️",
+                "note": "몸통 20% / 윗꼬리·몸통 3.00 (필요: 몸통 ≥70%, 윗꼬리·몸통 ≤0.3)",
+                "evalStatus": "not_met"
               },
               {
                 "code": "G6",
-                "status": "⛔",
-                "note": "당일 등락 +21.89% (필요 ≤ +12%)",
-                "evalStatus": "not_met"
+                "status": "✅",
+                "note": "당일 등락 -1.93% (필요 ≤ +12%)",
+                "evalStatus": "met"
               },
               {
                 "code": "G7",
                 "status": "✅",
-                "note": "종가 14,870 / 5MA 12,638 (전일 5MA 12,430) · 5MA 위·우상향",
+                "note": "종가 81,400 / 5MA 70,680 (전일 5MA 66,640) · 5MA 위·우상향",
                 "evalStatus": "met"
               }
             ],
@@ -4062,27 +4357,17 @@ window.JONGGA_DATA = {
               },
               {
                 "code": "S1",
-                "note": "외인 25,512주 / 기관 27,685주 · 외인·기관 양매수",
+                "note": "외인 12,672주 / 기관 110,710주 · 외인·기관 양매수",
                 "evalStatus": "met"
               },
               {
                 "code": "P1",
-                "note": "20일 고점 대비 98.7% (미돌파 시 필요 ≥ 95%)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "P2",
-                "note": "당일 거래량 / 20일 평균 777% · 폭발적 급증 (≥300%)",
+                "note": "20일 고점 대비 96.0% (미돌파 시 필요 ≥ 95%)",
                 "evalStatus": "met"
               },
               {
                 "code": "C1",
-                "note": "종가 / 당일 고가 98.7% (필요 ≥ 95%)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "C2",
-                "note": "몸통 91% / 윗꼬리·몸통 0.08 · 완벽한 강마감",
+                "note": "종가 / 당일 고가 96.8% (필요 ≥ 95%)",
                 "evalStatus": "met"
               }
             ],
@@ -4091,6 +4376,16 @@ window.JONGGA_DATA = {
                 "code": "S2",
                 "note": "토스 체결강도 데이터 없음 (수동 입력 필요)",
                 "evalStatus": "manual_required"
+              },
+              {
+                "code": "P2",
+                "note": "당일 거래량 / 20일 평균 131% (필요 ≥ 150%)",
+                "evalStatus": "not_met"
+              },
+              {
+                "code": "C2",
+                "note": "몸통 20% / 윗꼬리·몸통 3.00 (필요: 몸통 ≥70%, 윗꼬리·몸통 ≤0.3)",
+                "evalStatus": "not_met"
               },
               {
                 "code": "C3",
@@ -4103,18 +4398,18 @@ window.JONGGA_DATA = {
                 "evalStatus": "data_missing"
               }
             ],
-            "currentPrice": 14870,
-            "previousClose": 12200,
-            "dailyChange": 2670,
-            "dailyChangePct": 21.89,
-            "dailyDirection": "up",
-            "entryPriceText": "14,870원 (당일 종가 기준)",
-            "entryPrice": 14870,
+            "currentPrice": 81400,
+            "previousClose": 83000,
+            "dailyChange": -1600,
+            "dailyChangePct": -1.93,
+            "dailyDirection": "down",
+            "entryPriceText": "81,400원 (당일 종가 기준)",
+            "entryPrice": 81400,
             "entryMeta": "당일 종가 기준",
-            "marketCapTrillion": 0.5428,
-            "marketCapRank": 428,
+            "marketCapTrillion": 2.6338,
+            "marketCapRank": 146,
             "marketCapUniverseCount": 2553,
-            "keyPoint": "주도주 돌파형 — RS·거래량·강마감·5MA 추세를 점검했습니다. 외인 25,512주 / 기관 27,685주. 고변동성 장세라 현재 전략은 보수적으로 해석해야 합니다.",
+            "keyPoint": "주도주 돌파형 — RS·거래량·강마감·5MA 추세를 점검했습니다. 외인 12,672주 / 기관 110,710주. 고변동성 장세라 현재 전략은 보수적으로 해석해야 합니다.",
             "notes": [
               "토스 체결강도 미반영",
               "체결강도 100% 유지 비율 미반영",
@@ -4129,12 +4424,12 @@ window.JONGGA_DATA = {
               "strategyFit": "unfavorable",
               "scoreDelta": -1.0,
               "summary": "불리 (고변동성 장세라 실패 돌파·윗꼬리 위험이 커 불리합니다)",
-              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세라 실패 돌파·윗꼬리 위험이 커 불리합니다. VKOSPI 47.09, ATR10 9.62%, 일간 표준편차 7.50%, 당일 레인지 20.57%.",
+              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세라 실패 돌파·윗꼬리 위험이 커 불리합니다. VKOSPI 49.49, ATR10 11.05%, 일간 표준편차 7.92%, 당일 레인지 5.42%.",
               "metrics": {
-                "atrPct10": 9.62,
-                "returnStd20": 7.5,
-                "todayRangePct": 20.57,
-                "vkospi": 47.09
+                "atrPct10": 11.05,
+                "returnStd20": 7.92,
+                "todayRangePct": 5.42,
+                "vkospi": 49.49
               },
               "strategyLabel": "주도주돌파형"
             },
@@ -4145,10 +4440,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.avgStrength",
                   "label": "당일 평균 체결강도 (%)",
                   "sourceName": "토스증권 주문 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A125490/order",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A437730/order",
                   "copyHint": "체결강도 평균 값을 그대로 복사해 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 한라캐스트 (125490) 주문 화면을 엽니다.",
+                    "토스증권에서 삼현 (437730) 주문 화면을 엽니다.",
                     "체결강도 영역에서 당일 평균 값을 확인합니다.",
                     "예: 112.5 처럼 숫자만 붙여넣습니다."
                   ]
@@ -4157,10 +4452,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.intradayAbove100Ratio",
                   "label": "100% 이상 유지 비율 (%)",
                   "sourceName": "토스증권 체결강도 분봉 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A125490/chart",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A437730/chart",
                   "copyHint": "장중 체결강도가 100% 이상이었던 비율만 입력합니다.",
                   "instructions": [
-                    "토스증권에서 한라캐스트 (125490) 차트 화면을 엽니다.",
+                    "토스증권에서 삼현 (437730) 차트 화면을 엽니다.",
                     "당일 분봉에서 체결강도 100% 이상 구간 비율을 계산하거나 표시값을 확인합니다.",
                     "예: 73.0 처럼 퍼센트 숫자만 붙여넣습니다."
                   ]
@@ -4169,10 +4464,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "orderbook.bidAskRatio",
                   "label": "매수/매도 호가잔량 비율",
                   "sourceName": "토스증권 호가창",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A125490/order",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A437730/order",
                   "copyHint": "매수 잔량 ÷ 매도 잔량 결과만 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 한라캐스트 (125490) 호가창을 엽니다.",
+                    "토스증권에서 삼현 (437730) 호가창을 엽니다.",
                     "총 매수잔량과 총 매도잔량을 확인합니다.",
                     "매수잔량을 매도잔량으로 나눈 비율만 입력합니다. 예: 1.25"
                   ]
@@ -4191,20 +4486,20 @@ window.JONGGA_DATA = {
               "referenceSource": "prior_resistance_band",
               "referenceLookbackDays": 60,
               "referenceClusterPct": 1.0,
-              "referencePrice": 14340,
-              "referenceBandLow": 14060,
-              "referenceBandHigh": 14340,
-              "entryDayOpenPrice": 12590,
-              "fallbackStopPrice": 14201,
-              "effectiveHardStopPrice": 14340,
+              "referencePrice": 74800,
+              "referenceBandLow": 74800,
+              "referenceBandHigh": 74800,
+              "entryDayOpenPrice": 80500,
+              "fallbackStopPrice": 77330,
+              "effectiveHardStopPrice": 77330,
               "openExitCheckCutoff": "10:00",
               "microTrendBarUnit": "3m",
               "microTrendShortMa": 8,
               "microTrendLongMa": 10,
-              "hardStopRuleSummary": "직전 돌파 저항 밴드 14,340원와 기존 % 손절 14,201원 중 더 높은 14,340원을 하드 스톱으로 사용합니다.",
+              "hardStopRuleSummary": "직전 돌파 저항 밴드 74,800원와 기존 % 손절 77,330원 중 더 높은 77,330원을 하드 스톱으로 사용합니다.",
               "openExitRuleSummary": "09:00~10:00에 돌파 기준선 재이탈 또는 갭 시가 이탈이 나오면 즉시 손절합니다.",
               "microTrendRuleSummary": "09:05~10:00에는 3분 프록시 8EMA/10EMA 아래 2개 연속 마감 시 즉시 손절합니다.",
-              "reasonSummary": "돌파 기준선은 직전 돌파 저항 밴드 14,340원이며, 기존 % 손절 14,201원보다 느슨해지지 않게 14,340원으로 고정합니다."
+              "reasonSummary": "돌파 기준선은 직전 돌파 저항 밴드 74,800원이며, 기존 % 손절 77,330원보다 느슨해지지 않게 77,330원으로 고정합니다."
             },
             "tradePlanRows": [
               {
@@ -4212,29 +4507,29 @@ window.JONGGA_DATA = {
                 "stageKey": "premarket",
                 "condition": "상단 매물대 1 도달",
                 "quantity": "20% 익절",
-                "targetYield": "+1.3%",
-                "targetPrice": "15,060원",
-                "historicalHitRate": 0.6667,
+                "targetYield": "+3.3%",
+                "targetPrice": "84,100원",
+                "historicalHitRate": 0.6463,
                 "recommended": false
               },
               {
                 "stage": "🔔 장초반",
                 "stageKey": "openPhase",
-                "condition": "+4.5% 도달",
+                "condition": "+4.0% 도달",
                 "quantity": "20% 익절",
-                "targetYield": "+4.5%",
-                "targetPrice": "15,539원",
-                "historicalHitRate": 0.1667,
+                "targetYield": "+4.0%",
+                "targetPrice": "84,656원",
+                "historicalHitRate": 0.4024,
                 "recommended": false
               },
               {
                 "stage": "📈 장중 1차",
                 "stageKey": "intraday1",
-                "condition": "+7.5% 도달",
+                "condition": "+7.0% 도달",
                 "quantity": "25% 익절",
-                "targetYield": "+7.5%",
-                "targetPrice": "15,985원",
-                "historicalHitRate": 0.0833,
+                "targetYield": "+7.0%",
+                "targetPrice": "87,098원",
+                "historicalHitRate": 0.2805,
                 "recommended": false
               },
               {
@@ -4242,9 +4537,9 @@ window.JONGGA_DATA = {
                 "stageKey": "intraday2",
                 "condition": "추세 유지 시",
                 "quantity": "20% 익절",
-                "targetYield": "+10.5%",
-                "targetPrice": "16,431원",
-                "historicalHitRate": 0.0833,
+                "targetYield": "+10.0%",
+                "targetPrice": "89,540원",
+                "historicalHitRate": 0.2195,
                 "recommended": false
               },
               {
@@ -4252,27 +4547,27 @@ window.JONGGA_DATA = {
                 "stageKey": "swing",
                 "condition": "V 조건 충족 시",
                 "quantity": "15% 익절",
-                "targetYield": "+13.5%",
-                "targetPrice": "16,877원",
-                "historicalHitRate": 0.0833,
+                "targetYield": "+13.0%",
+                "targetPrice": "91,982원",
+                "historicalHitRate": 0.1523,
                 "recommended": true
               },
               {
                 "stage": "🛑 손절",
                 "stageKey": "stop",
-                "condition": "유효 하드 스톱 14,340원 종가 이탈",
+                "condition": "유효 하드 스톱 77,330원 종가 이탈",
                 "quantity": "전량",
-                "targetYield": "-3.6%",
-                "targetPrice": "14,340원"
+                "targetYield": "-5.0%",
+                "targetPrice": "77,330원"
               }
             ],
-            "rr": "1 : 2.0",
+            "rr": "1 : 1.4",
             "source": "jongga-live",
             "recommendedEntryBand": {
-              "low": 14684,
-              "high": 14833,
-              "anchor": 14870,
-              "label": "14,684~14,833원 (종가 ±, 분할매수)"
+              "low": 80179,
+              "high": 80993,
+              "anchor": 81400,
+              "label": "80,179~80,993원 (종가 ±, 분할매수)"
             },
             "breakoutTakeProfitProfiles": [
               {
@@ -4281,37 +4576,37 @@ window.JONGGA_DATA = {
                 "recommended": false,
                 "selectionBasis": "market_stock_heuristic",
                 "reasonSummary": "기존 퍼센트 목표가를 그대로 따르는 기본형입니다.",
-                "nearestResistancePrice": 15060,
+                "nearestResistancePrice": 84100,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "+2.5% 도달",
+                    "condition": "+2.0% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "15,242원",
-                    "historicalHitRate": 0.6667,
+                    "targetYield": "+2.0%",
+                    "targetPrice": "83,028원",
+                    "historicalHitRate": 0.6463,
                     "recommended": false
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
-                    "condition": "+4.5% 도달",
+                    "condition": "+4.0% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+4.5%",
-                    "targetPrice": "15,539원",
-                    "historicalHitRate": 0.1667,
+                    "targetYield": "+4.0%",
+                    "targetPrice": "84,656원",
+                    "historicalHitRate": 0.4024,
                     "recommended": false
                   },
                   {
                     "stage": "📈 장중 1차",
                     "stageKey": "intraday1",
-                    "condition": "+7.5% 도달",
+                    "condition": "+7.0% 도달",
                     "quantity": "25% 익절",
-                    "targetYield": "+7.5%",
-                    "targetPrice": "15,985원",
-                    "historicalHitRate": 0.0833,
+                    "targetYield": "+7.0%",
+                    "targetPrice": "87,098원",
+                    "historicalHitRate": 0.2805,
                     "recommended": false
                   },
                   {
@@ -4319,9 +4614,9 @@ window.JONGGA_DATA = {
                     "stageKey": "intraday2",
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
-                    "targetYield": "+10.5%",
-                    "targetPrice": "16,431원",
-                    "historicalHitRate": 0.0833,
+                    "targetYield": "+10.0%",
+                    "targetPrice": "89,540원",
+                    "historicalHitRate": 0.2195,
                     "recommended": false
                   },
                   {
@@ -4329,18 +4624,18 @@ window.JONGGA_DATA = {
                     "stageKey": "swing",
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
-                    "targetYield": "+13.5%",
-                    "targetPrice": "16,877원",
-                    "historicalHitRate": 0.0833,
+                    "targetYield": "+13.0%",
+                    "targetPrice": "91,982원",
+                    "historicalHitRate": 0.1523,
                     "recommended": true
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 14,340원 종가 이탈",
+                    "condition": "유효 하드 스톱 77,330원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.6%",
-                    "targetPrice": "14,340원"
+                    "targetYield": "-5.0%",
+                    "targetPrice": "77,330원"
                   }
                 ],
                 "trailingActivationPct": 8.0,
@@ -4348,49 +4643,49 @@ window.JONGGA_DATA = {
                 "recommendedStage": {
                   "stageKey": "swing",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 12건)",
-                  "hitRate": 0.0833,
-                  "ev": -0.438,
-                  "sampleCount": 12
+                  "reason": "EV=순수익 argmax (과거 151건)",
+                  "hitRate": 0.1523,
+                  "ev": 1.169,
+                  "sampleCount": 151
                 }
               },
               {
                 "profileKey": "balanced",
                 "label": "1차 저항 반영형",
                 "recommended": false,
-                "selectionBasis": "market_stock_heuristic",
-                "reasonSummary": "상단 매물대 1 저항만 앞단 목표가에 반영합니다.",
-                "nearestResistancePrice": 15060,
+                "selectionBasis": "fallback_same_as_aggressive",
+                "reasonSummary": "가까운 상단 매물대가 기존 목표보다 높아 기본 목표형과 동일합니다.",
+                "nearestResistancePrice": 84100,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "상단 매물대 1 도달",
+                    "condition": "+2.0% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+1.3%",
-                    "targetPrice": "15,060원",
-                    "historicalHitRate": 0.6667,
+                    "targetYield": "+2.0%",
+                    "targetPrice": "83,028원",
+                    "historicalHitRate": 0.6463,
                     "recommended": false
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
-                    "condition": "+4.5% 도달",
+                    "condition": "+4.0% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+4.5%",
-                    "targetPrice": "15,539원",
-                    "historicalHitRate": 0.1667,
+                    "targetYield": "+4.0%",
+                    "targetPrice": "84,656원",
+                    "historicalHitRate": 0.4024,
                     "recommended": false
                   },
                   {
                     "stage": "📈 장중 1차",
                     "stageKey": "intraday1",
-                    "condition": "+7.5% 도달",
+                    "condition": "+7.0% 도달",
                     "quantity": "25% 익절",
-                    "targetYield": "+7.5%",
-                    "targetPrice": "15,985원",
-                    "historicalHitRate": 0.0833,
+                    "targetYield": "+7.0%",
+                    "targetPrice": "87,098원",
+                    "historicalHitRate": 0.2805,
                     "recommended": false
                   },
                   {
@@ -4398,9 +4693,9 @@ window.JONGGA_DATA = {
                     "stageKey": "intraday2",
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
-                    "targetYield": "+10.5%",
-                    "targetPrice": "16,431원",
-                    "historicalHitRate": 0.0833,
+                    "targetYield": "+10.0%",
+                    "targetPrice": "89,540원",
+                    "historicalHitRate": 0.2195,
                     "recommended": false
                   },
                   {
@@ -4408,18 +4703,18 @@ window.JONGGA_DATA = {
                     "stageKey": "swing",
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
-                    "targetYield": "+13.5%",
-                    "targetPrice": "16,877원",
-                    "historicalHitRate": 0.0833,
+                    "targetYield": "+13.0%",
+                    "targetPrice": "91,982원",
+                    "historicalHitRate": 0.1523,
                     "recommended": true
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 14,340원 종가 이탈",
+                    "condition": "유효 하드 스톱 77,330원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.6%",
-                    "targetPrice": "14,340원"
+                    "targetYield": "-5.0%",
+                    "targetPrice": "77,330원"
                   }
                 ],
                 "trailingActivationPct": 6.0,
@@ -4427,10 +4722,10 @@ window.JONGGA_DATA = {
                 "recommendedStage": {
                   "stageKey": "swing",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 12건)",
-                  "hitRate": 0.0833,
-                  "ev": -0.438,
-                  "sampleCount": 12
+                  "reason": "EV=순수익 argmax (과거 151건)",
+                  "hitRate": 0.1523,
+                  "ev": 1.169,
+                  "sampleCount": 151
                 }
               },
               {
@@ -4438,8 +4733,8 @@ window.JONGGA_DATA = {
                 "label": "저항 우선형",
                 "recommended": true,
                 "selectionBasis": "historical_profile_ev",
-                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 12건)",
-                "nearestResistancePrice": 15060,
+                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 67건)",
+                "nearestResistancePrice": 84100,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
@@ -4447,29 +4742,29 @@ window.JONGGA_DATA = {
                     "stageKey": "premarket",
                     "condition": "상단 매물대 1 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+1.3%",
-                    "targetPrice": "15,060원",
-                    "historicalHitRate": 0.6667,
+                    "targetYield": "+3.3%",
+                    "targetPrice": "84,100원",
+                    "historicalHitRate": 0.6463,
                     "recommended": false
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
-                    "condition": "+4.5% 도달",
+                    "condition": "+4.0% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+4.5%",
-                    "targetPrice": "15,539원",
-                    "historicalHitRate": 0.1667,
+                    "targetYield": "+4.0%",
+                    "targetPrice": "84,656원",
+                    "historicalHitRate": 0.4024,
                     "recommended": false
                   },
                   {
                     "stage": "📈 장중 1차",
                     "stageKey": "intraday1",
-                    "condition": "+7.5% 도달",
+                    "condition": "+7.0% 도달",
                     "quantity": "25% 익절",
-                    "targetYield": "+7.5%",
-                    "targetPrice": "15,985원",
-                    "historicalHitRate": 0.0833,
+                    "targetYield": "+7.0%",
+                    "targetPrice": "87,098원",
+                    "historicalHitRate": 0.2805,
                     "recommended": false
                   },
                   {
@@ -4477,9 +4772,9 @@ window.JONGGA_DATA = {
                     "stageKey": "intraday2",
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
-                    "targetYield": "+10.5%",
-                    "targetPrice": "16,431원",
-                    "historicalHitRate": 0.0833,
+                    "targetYield": "+10.0%",
+                    "targetPrice": "89,540원",
+                    "historicalHitRate": 0.2195,
                     "recommended": false
                   },
                   {
@@ -4487,18 +4782,18 @@ window.JONGGA_DATA = {
                     "stageKey": "swing",
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
-                    "targetYield": "+13.5%",
-                    "targetPrice": "16,877원",
-                    "historicalHitRate": 0.0833,
+                    "targetYield": "+13.0%",
+                    "targetPrice": "91,982원",
+                    "historicalHitRate": 0.1523,
                     "recommended": true
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 14,340원 종가 이탈",
+                    "condition": "유효 하드 스톱 77,330원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.6%",
-                    "targetPrice": "14,340원"
+                    "targetYield": "-5.0%",
+                    "targetPrice": "77,330원"
                   }
                 ],
                 "trailingActivationPct": 4.5,
@@ -4506,10 +4801,10 @@ window.JONGGA_DATA = {
                 "recommendedStage": {
                   "stageKey": "swing",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 12건)",
-                  "hitRate": 0.0833,
-                  "ev": -0.438,
-                  "sampleCount": 12
+                  "reason": "EV=순수익 argmax (과거 151건)",
+                  "hitRate": 0.1523,
+                  "ev": 1.169,
+                  "sampleCount": 151
                 }
               }
             ],
@@ -4517,17 +4812,17 @@ window.JONGGA_DATA = {
               "profileKey": "conservative",
               "label": "저항 우선형",
               "selectionBasis": "historical_profile_ev",
-              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 12건)",
-              "sampleCount": 12,
-              "ev": -2.3664
+              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 67건)",
+              "sampleCount": 67,
+              "ev": -1.6016
             },
             "recommendedStage": {
               "stageKey": "swing",
               "evBasis": "historical:netStageReturn",
-              "reason": "EV=순수익 argmax (과거 12건)",
-              "hitRate": 0.0833,
-              "ev": -0.438,
-              "sampleCount": 12
+              "reason": "EV=순수익 argmax (과거 151건)",
+              "hitRate": 0.1523,
+              "ev": 1.169,
+              "sampleCount": 151
             },
             "breakoutLiveExitPolicy": {
               "version": "breakout-live-exit-v1",
@@ -4570,69 +4865,69 @@ window.JONGGA_DATA = {
             "entryEligible": false,
             "entryWatch": false,
             "entryBlockers": [
-              "핵심 Gate 미충족: G2",
-              "핵심 Gate 미충족: G6",
-              "매매금지(핵심 Gate 미충족: G2, G6)"
+              "핵심 Gate 미충족: G4",
+              "매매금지(핵심 Gate 미충족: G4)",
+              "등급 C — 진입 최소 A, B, S"
             ],
             "setupQuality": "setup_weak",
-            "statusReasonShort": "G2 미충족: 52주 고가 대비 58.7% (필요 ≥ 90%) · 외 1건",
-            "statusReason": "G2 미충족: 52주 고가 대비 58.7% (필요 ≥ 90%) / G6 미충족: 당일 등락 +21.89% (필요 ≤ +12%)",
+            "statusReasonShort": "G4 미충족: 당일 거래량 / 20일 평균 131% (필요 ≥ 150%)",
+            "statusReason": "G4 미충족: 당일 거래량 / 20일 평균 131% (필요 ≥ 150%)",
             "stockIndicators": {
               "snapshot": {
-                "currentPrice": 14870.0,
-                "vs52wHighPct": 58.658777120315584,
-                "vs52wLowPct": 145.3795379537954,
-                "dropFrom52wHighPct": 41.341222879684416,
-                "ma20GapPct": 28.533148932492004,
-                "rsi14": 67.62085877899723,
-                "volumeRatio20d": 776.9734403545624,
-                "rs20Pct": 53.93374741200828,
-                "tradingValueRank": 35.0,
-                "marketCapRank": 428.0,
-                "marketCapTrillion": 0.5428,
-                "per": 232.34,
-                "pbr": 5.1,
-                "cnsPer": 99.8,
-                "foreignRate": 2.45,
-                "supplyTrendScore": 0.0
+                "currentPrice": 81400.0,
+                "vs52wHighPct": 95.31615925058547,
+                "vs52wLowPct": 214.28571428571428,
+                "dropFrom52wHighPct": 4.683840749414521,
+                "ma20GapPct": 31.672597864768683,
+                "rsi14": 71.98075565383473,
+                "volumeRatio20d": 130.94583344551089,
+                "rs20Pct": 71.1882229232387,
+                "tradingValueRank": 32.0,
+                "marketCapRank": 146.0,
+                "marketCapTrillion": 2.6338,
+                "per": 0.0,
+                "pbr": 22.44,
+                "cnsPer": -129.62,
+                "foreignRate": 3.3,
+                "supplyTrendScore": 4.0
               },
-              "evaluatedAt": "2026-12-10T17:33:42+09:00",
+              "evaluatedAt": "2026-12-11T15:04:07+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1730",
-            "analysisSessionLabel": "5시반 분석"
+            "analysisSession": "1500",
+            "analysisSessionLabel": "3시 분석"
           }
         ],
         "accumulation": [
           {
             "rank": 1,
-            "name": "SK스퀘어",
-            "code": "402340",
-            "strictScore": 7.3,
-            "signalScore": 7.3,
-            "score": 7.3,
+            "name": "LG씨엔에스",
+            "code": "064400",
+            "strictScore": 8.7,
+            "signalScore": 8.7,
+            "score": 8.7,
             "scoreMax": 14.0,
             "effectiveScoreMax": 12.0,
-            "gradeScore": 6.1,
-            "grade": "B",
+            "gradeScore": 7.2,
+            "grade": "A",
             "overnightGapPenalty": 0.0,
             "scoreBreakdown": [
               {
                 "code": "S1",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
+                "strictPoints": 2.0,
+                "signalPoints": 2.0,
                 "maxPoints": 2.0,
-                "evalStatus": "not_met",
-                "note": "외인 33,264주 / 기관 -77,533주 · 양매수 아님"
+                "evalStatus": "met",
+                "note": "외인 74,074주 / 기관 349,683주 · 외인·기관 양매수"
               },
               {
                 "code": "S2",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
+                "strictPoints": 2.0,
+                "signalPoints": 2.0,
                 "maxPoints": 2.0,
-                "evalStatus": "not_met",
-                "note": "외인 당일 +33,264 / 전일 -31,026 · 기관 당일 -77,533 / 전일 -16,139 · 2일 연속 수급 유입 미확인"
+                "evalStatus": "met",
+                "note": "외인 당일 +74,074 / 전일 -13,542 · 기관 당일 +349,683 / 전일 +301,993 · 당일 양매수 + 전일 수급 유입"
               },
               {
                 "code": "S3",
@@ -4652,19 +4947,19 @@ window.JONGGA_DATA = {
               },
               {
                 "code": "S5",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
+                "strictPoints": 1.0,
+                "signalPoints": 1.0,
                 "maxPoints": 1.0,
-                "evalStatus": "not_met",
-                "note": "최근 5일 매집 추세 약함"
+                "evalStatus": "met",
+                "note": "기관 최근 5일 누적 +1,477,397주 · 양수 5/5일 · 증가 3회"
               },
               {
                 "code": "P1",
-                "strictPoints": 1.5,
-                "signalPoints": 1.5,
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
                 "maxPoints": 1.5,
-                "evalStatus": "met",
-                "note": "종가 / 20MA 101.1% (필요 98~102%)"
+                "evalStatus": "not_met",
+                "note": "종가 / 20MA 116.8% (필요 98~102%)"
               },
               {
                 "code": "P2",
@@ -4672,31 +4967,31 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.5,
                 "maxPoints": 1.5,
                 "evalStatus": "met",
-                "note": "5MA 762,200 / 20MA 733,300 · 5MA > 20MA"
+                "note": "5MA 91,080 / 20MA 78,245 · 5MA > 20MA"
               },
               {
                 "code": "C1",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
-                "maxPoints": 1.0,
-                "evalStatus": "not_met",
-                "note": "당일 거래량 / 5일 평균 107% (필요 ≤ 90%)"
-              },
-              {
-                "code": "C2",
                 "strictPoints": 1.0,
                 "signalPoints": 1.0,
                 "maxPoints": 1.0,
                 "evalStatus": "met",
-                "note": "당일 등락 +0.82% (필요 -3% ~ +5%)"
+                "note": "당일 거래량 / 5일 평균 36% (필요 ≤ 90%)"
               },
               {
-                "code": "C3",
+                "code": "C2",
                 "strictPoints": 0.0,
                 "signalPoints": 0.0,
                 "maxPoints": 1.0,
                 "evalStatus": "not_met",
-                "note": "동종업종 평균 +1.61% / KOSPI +1.71% underperform"
+                "note": "당일 등락 -4.99% (필요 -3% ~ +5%)"
+              },
+              {
+                "code": "C3",
+                "strictPoints": 1.0,
+                "signalPoints": 1.0,
+                "maxPoints": 1.0,
+                "evalStatus": "met",
+                "note": "동종업종 평균 -3.40% / KOSPI -4.96% outperform"
               },
               {
                 "code": "C4",
@@ -4708,11 +5003,11 @@ window.JONGGA_DATA = {
               },
               {
                 "code": "L1",
-                "strictPoints": 0.5,
-                "signalPoints": 0.5,
+                "strictPoints": 1.0,
+                "signalPoints": 1.0,
                 "maxPoints": 1.0,
                 "evalStatus": "met",
-                "note": "대차잔고 -5.1% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 클린 매집 징후) · 부분 충족"
+                "note": "대차잔고 -33.9% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 클린 매집 징후) · 충족"
               },
               {
                 "code": "V1",
@@ -4724,80 +5019,90 @@ window.JONGGA_DATA = {
               }
             ],
             "scoreScope": "accumulation",
-            "statusLabel": "관심후보",
+            "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
             "strategy": "accumulation",
             "gates": [
               {
                 "code": "G0",
-                "status": "⚠️",
-                "note": "외인 전일 -31,026/당일 +33,264 · 기관 전일 -16,139/당일 -77,533 · 2일 연속 수급 유입 미충족",
-                "evalStatus": "not_met"
+                "status": "✅",
+                "note": "외인 전일 -13,542/당일 +74,074 · 기관 전일 +301,993/당일 +349,683 · 2일 연속 수급 유입",
+                "evalStatus": "met"
               },
               {
                 "code": "G1",
-                "status": "⛔",
-                "note": "종가 741,000 / 60MA 867,767",
-                "evalStatus": "not_met"
+                "status": "✅",
+                "note": "종가 91,400 / 60MA 73,975",
+                "evalStatus": "met"
               },
               {
                 "code": "G2",
                 "status": "✅",
-                "note": "52주 고가 대비 31.7% (필요 < 92%)",
+                "note": "52주 고가 대비 59.6% (필요 < 92%)",
                 "evalStatus": "met"
               },
               {
                 "code": "G3",
                 "status": "✅",
-                "note": "거래대금 TOP100 순위 14",
+                "note": "거래대금 TOP100 순위 29",
                 "evalStatus": "met"
               },
               {
                 "code": "G4",
                 "status": "✅",
-                "note": "당일 거래량 / 20일 평균 102% (필요 < 150%)",
+                "note": "당일 거래량 / 20일 평균 75% (필요 < 150%)",
                 "evalStatus": "met"
               },
               {
                 "code": "Q1",
                 "status": "⛔",
-                "note": "외인 보유율 46.0% (≥25%) · 20일 수익률 -4.1% (≥0%) · 20일 약세(낙하 칼날)",
+                "note": "외인 보유율 6.1% (≥25%) · 20일 수익률 +15.3% (≥0%) · 외인 매집 주체 약함",
                 "evalStatus": "not_met"
               },
               {
                 "code": "G5",
                 "status": "⚠️",
-                "note": "KOSPI 5,351 / 5MA 5,281 (+1.3%) · VKOSPI 47.1 · 변동성 경계",
+                "note": "KOSPI 5,086 / 5MA 5,250 (-3.1%) · VKOSPI 49.5 · KOSPI 단기 추세 이탈",
                 "evalStatus": "not_met"
               }
             ],
             "matchedRules": [
               {
-                "code": "P1",
-                "note": "종가 / 20MA 101.1% (필요 98~102%)",
+                "code": "S1",
+                "note": "외인 74,074주 / 기관 349,683주 · 외인·기관 양매수",
+                "evalStatus": "met"
+              },
+              {
+                "code": "S2",
+                "note": "외인 당일 +74,074 / 전일 -13,542 · 기관 당일 +349,683 / 전일 +301,993 · 당일 양매수 + 전일 수급 유입",
+                "evalStatus": "met"
+              },
+              {
+                "code": "S5",
+                "note": "기관 최근 5일 누적 +1,477,397주 · 양수 5/5일 · 증가 3회",
                 "evalStatus": "met"
               },
               {
                 "code": "P2",
-                "note": "5MA 762,200 / 20MA 733,300 · 5MA > 20MA",
+                "note": "5MA 91,080 / 20MA 78,245 · 5MA > 20MA",
                 "evalStatus": "met"
               },
               {
-                "code": "C2",
-                "note": "당일 등락 +0.82% (필요 -3% ~ +5%)",
+                "code": "C1",
+                "note": "당일 거래량 / 5일 평균 36% (필요 ≤ 90%)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "C3",
+                "note": "동종업종 평균 -3.40% / KOSPI -4.96% outperform",
+                "evalStatus": "met"
+              },
+              {
+                "code": "L1",
+                "note": "대차잔고 -33.9% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 클린 매집 징후) · 충족",
                 "evalStatus": "met"
               }
             ],
             "unmatchedRules": [
-              {
-                "code": "S1",
-                "note": "외인 33,264주 / 기관 -77,533주 · 양매수 아님",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "S2",
-                "note": "외인 당일 +33,264 / 전일 -31,026 · 기관 당일 -77,533 / 전일 -16,139 · 2일 연속 수급 유입 미확인",
-                "evalStatus": "not_met"
-              },
               {
                 "code": "S3",
                 "note": "마지막 1시간 평균 체결강도 미입력",
@@ -4809,43 +5114,33 @@ window.JONGGA_DATA = {
                 "evalStatus": "manual_required"
               },
               {
-                "code": "S5",
-                "note": "최근 5일 매집 추세 약함",
+                "code": "P1",
+                "note": "종가 / 20MA 116.8% (필요 98~102%)",
                 "evalStatus": "not_met"
               },
               {
-                "code": "C1",
-                "note": "당일 거래량 / 5일 평균 107% (필요 ≤ 90%)",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "C3",
-                "note": "동종업종 평균 +1.61% / KOSPI +1.71% underperform",
+                "code": "C2",
+                "note": "당일 등락 -4.99% (필요 -3% ~ +5%)",
                 "evalStatus": "not_met"
               },
               {
                 "code": "C4",
                 "note": "마지막 30분 틱 프록시 데이터 부족",
                 "evalStatus": "data_missing"
-              },
-              {
-                "code": "L1",
-                "note": "대차잔고 -5.1% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 클린 매집 징후) · 부분 충족",
-                "evalStatus": "met"
               }
             ],
-            "currentPrice": 741000,
-            "previousClose": 735000,
-            "dailyChange": 6000,
-            "dailyChangePct": 0.82,
-            "dailyDirection": "up",
-            "entryPriceText": "741,000원 (당일 종가 기준)",
-            "entryPrice": 741000,
+            "currentPrice": 91400,
+            "previousClose": 96200,
+            "dailyChange": -4800,
+            "dailyChangePct": -4.99,
+            "dailyDirection": "down",
+            "entryPriceText": "91,400원 (당일 종가 기준)",
+            "entryPrice": 91400,
             "entryMeta": "당일 종가 기준",
-            "marketCapTrillion": 97.7557,
-            "marketCapRank": 3,
+            "marketCapTrillion": 8.8554,
+            "marketCapRank": 69,
             "marketCapUniverseCount": 2553,
-            "keyPoint": "수급 매집형 — 조용한 거래량·20MA 횡보·양매수 흐름과 장후반 수급 강화 여부를 점검했습니다. 외인 33,264주 / 기관 -77,533주. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
+            "keyPoint": "수급 매집형 — 조용한 거래량·20MA 횡보·양매수 흐름과 장후반 수급 강화 여부를 점검했습니다. 외인 74,074주 / 기관 349,683주. 기관 최근 5일 매집 추세 강화 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
             "notes": [
               "당일 평균 체결강도 미반영",
               "마지막 1시간 체결강도 미반영",
@@ -4859,72 +5154,93 @@ window.JONGGA_DATA = {
               "strategyFit": "favorable",
               "scoreDelta": 0.75,
               "summary": "유리 (고변동성 장세에서는 조용한 매집 구간이 상대적으로 유리합니다)",
-              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 조용한 매집 구간이 상대적으로 유리합니다. VKOSPI 47.09, ATR10 7.81%, 일간 표준편차 5.97%, 당일 레인지 6.26%.",
+              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 조용한 매집 구간이 상대적으로 유리합니다. VKOSPI 49.49, ATR10 9.25%, 일간 표준편차 7.36%, 당일 레인지 5.30%.",
               "metrics": {
-                "atrPct10": 7.81,
-                "returnStd20": 5.97,
-                "todayRangePct": 6.26,
-                "vkospi": 47.09
+                "atrPct10": 9.25,
+                "returnStd20": 7.36,
+                "todayRangePct": 5.3,
+                "vkospi": 49.49
               },
               "strategyLabel": "수급매집형"
             },
             "accumulationTrend": {
               "lookbackDays": 5,
-              "sponsor": "none",
-              "cumulativeNet": 0.0,
-              "positiveDays": 0,
-              "improvementCount": 0,
+              "sponsor": "institution",
+              "cumulativeNet": 1477397.0,
+              "positiveDays": 5,
+              "improvementCount": 3,
               "series": {
                 "foreign": [
                   {
+                    "date": "20261210",
+                    "net": 74074.0
+                  },
+                  {
                     "date": "20261209",
-                    "net": 33264.0
+                    "net": -13542.0
                   },
                   {
                     "date": "20261208",
-                    "net": -31026.0
+                    "net": -127854.0
                   },
                   {
                     "date": "20261207",
-                    "net": -15527.0
+                    "net": -496555.0
                   },
                   {
                     "date": "20261204",
-                    "net": -51567.0
-                  },
-                  {
-                    "date": "20261203",
-                    "net": -77785.0
+                    "net": -82332.0
                   }
                 ],
                 "institution": [
                   {
+                    "date": "20261210",
+                    "net": 349683.0
+                  },
+                  {
                     "date": "20261209",
-                    "net": -77533.0
+                    "net": 301993.0
                   },
                   {
                     "date": "20261208",
-                    "net": -16139.0
+                    "net": 256231.0
                   },
                   {
                     "date": "20261207",
-                    "net": -32887.0
+                    "net": 300814.0
                   },
                   {
                     "date": "20261204",
-                    "net": 84325.0
-                  },
-                  {
-                    "date": "20261203",
-                    "net": 76602.0
+                    "net": 268676.0
                   }
                 ],
-                "sponsor": []
+                "sponsor": [
+                  {
+                    "date": "20261210",
+                    "net": 349683.0
+                  },
+                  {
+                    "date": "20261209",
+                    "net": 301993.0
+                  },
+                  {
+                    "date": "20261208",
+                    "net": 256231.0
+                  },
+                  {
+                    "date": "20261207",
+                    "net": 300814.0
+                  },
+                  {
+                    "date": "20261204",
+                    "net": 268676.0
+                  }
+                ]
               },
-              "status": "not_met",
-              "score": 0.0,
-              "summary": "최근 매집 추세 약함",
-              "note": "최근 5일 매집 추세 약함"
+              "status": "met",
+              "score": 1.0,
+              "summary": "기관 최근 5일 매집 추세 강화",
+              "note": "기관 최근 5일 누적 +1,477,397주 · 양수 5/5일 · 증가 3회"
             },
             "manualInput": {
               "required": true,
@@ -4933,10 +5249,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.avgStrength",
                   "label": "당일 평균 체결강도 (%)",
                   "sourceName": "토스증권 주문 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A402340/order",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A064400/order",
                   "copyHint": "체결강도 평균 값을 그대로 복사해 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 SK스퀘어 (402340) 주문 화면을 엽니다.",
+                    "토스증권에서 LG씨엔에스 (064400) 주문 화면을 엽니다.",
                     "체결강도 영역의 당일 평균 값을 확인합니다.",
                     "예: 97.5 처럼 숫자만 붙여넣습니다."
                   ]
@@ -4945,10 +5261,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.lastHourAvgStrength",
                   "label": "마지막 1시간 평균 체결강도 (%)",
                   "sourceName": "토스증권 체결강도 분봉 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A402340/chart",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A064400/chart",
                   "copyHint": "마감 전 최근 1시간 평균 체결강도만 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 SK스퀘어 (402340) 차트 화면을 엽니다.",
+                    "토스증권에서 LG씨엔에스 (064400) 차트 화면을 엽니다.",
                     "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
                     "예: 104.2 처럼 숫자만 붙여넣습니다."
                   ]
@@ -4967,9 +5283,9 @@ window.JONGGA_DATA = {
                 "stageKey": "premarket",
                 "condition": "상단 매물대 1 도달",
                 "quantity": "20% 익절",
-                "targetYield": "+0.4%",
-                "targetPrice": "744,000원",
-                "historicalHitRate": 0.6923,
+                "targetYield": "+1.2%",
+                "targetPrice": "92,500원",
+                "historicalHitRate": 0.7857,
                 "recommended": true
               },
               {
@@ -4977,9 +5293,9 @@ window.JONGGA_DATA = {
                 "stageKey": "openPhase",
                 "condition": "상단 매물대 2 도달",
                 "quantity": "20% 익절",
-                "targetYield": "+3.9%",
-                "targetPrice": "770,000원",
-                "historicalHitRate": 0.2885,
+                "targetYield": "+2.5%",
+                "targetPrice": "93,700원",
+                "historicalHitRate": 0.5714,
                 "recommended": false
               },
               {
@@ -4988,8 +5304,8 @@ window.JONGGA_DATA = {
                 "condition": "+5.5% 도달",
                 "quantity": "25% 익절",
                 "targetYield": "+5.5%",
-                "targetPrice": "781,755원",
-                "historicalHitRate": 0.2308,
+                "targetPrice": "96,427원",
+                "historicalHitRate": 0.2857,
                 "recommended": false
               },
               {
@@ -4998,8 +5314,8 @@ window.JONGGA_DATA = {
                 "condition": "추세 유지 시",
                 "quantity": "20% 익절",
                 "targetYield": "+8.0%",
-                "targetPrice": "800,280원",
-                "historicalHitRate": 0.1154,
+                "targetPrice": "98,712원",
+                "historicalHitRate": 0.0714,
                 "recommended": false
               },
               {
@@ -5008,44 +5324,44 @@ window.JONGGA_DATA = {
                 "condition": "V 조건 충족 시",
                 "quantity": "15% 익절",
                 "targetYield": "+11.0%",
-                "targetPrice": "822,510원",
-                "historicalHitRate": 0.1154,
+                "targetPrice": "101,454원",
+                "historicalHitRate": 0.0,
                 "recommended": false
               },
               {
                 "stage": "손절",
                 "stageKey": "stop",
-                "condition": "유효 하드 스톱 715,065원 종가 이탈",
+                "condition": "유효 하드 스톱 92,100원 종가 이탈",
                 "quantity": "전량",
-                "targetYield": "-3.5%",
-                "targetPrice": "715,065원"
+                "targetYield": "+0.8%",
+                "targetPrice": "92,100원"
               }
             ],
             "accumulationStopPolicy": {
               "version": "accumulation-stop-v1-live",
-              "anchorSource": "fallback_percent_stop",
-              "sponsorMode": "foreign",
-              "anchorDate": "",
-              "anchorOpen": null,
-              "anchorClose": null,
-              "anchorVolumeRatio20d": null,
-              "anchorStopPrice": null,
-              "fallbackStopPrice": 715065,
-              "effectiveHardStopPrice": 715065,
+              "anchorSource": "prior_sponsor_candle",
+              "sponsorMode": "both",
+              "anchorDate": "20261210",
+              "anchorOpen": 92100,
+              "anchorClose": 96200,
+              "anchorVolumeRatio20d": 1.66,
+              "anchorStopPrice": 92100,
+              "fallbackStopPrice": 87744,
+              "effectiveHardStopPrice": 92100,
               "openExitCheckCutoff": "10:00",
               "openExitMode": "flow_and_price_confirm",
               "openExitRuleSummary": "09:00~10:00 장초반에 수급 주체가 순매도로 돌아섰고 현재가가 진입가/하드 스톱 이하이면 즉시 손절합니다.",
-              "hardStopRuleSummary": "앵커 부재 → 기존 % 손절 715,065원 사용",
-              "marketShockHoldRuleSummary": "갭 등급 G-C 또는 고변동성 장세에서 수급 주체 순매수가 유지되면 장초반 흔들림 손절은 보류하고 종가형 하드 스톱만 유지합니다.",
-              "reasonSummary": "앵커가 없어 기존 % 손절 715,065원만 유지합니다."
+              "hardStopRuleSummary": "당일 매집 시작 봉 시가 92,100원와 기존 % 손절 87,744원 중 더 높은 92,100원를 하드 스톱으로 사용합니다.",
+              "marketShockHoldRuleSummary": "갭 등급 G-D 또는 고변동성 장세에서 수급 주체 순매수가 유지되면 장초반 흔들림 손절은 보류하고 종가형 하드 스톱만 유지합니다.",
+              "reasonSummary": "외인·기관 매집 시작 봉(-) 시가 92,100원를 기준으로 잡고, 기존 % 손절 87,744원보다 느슨해지지 않게 92,100원로 고정합니다."
             },
-            "rr": "1 : 1.6",
+            "rr": "1 : 6.7",
             "source": "jongga-live",
             "recommendedEntryBand": {
-              "low": 731738,
-              "high": 739148,
-              "anchor": 741000,
-              "label": "731,738~739,148원 (종가 ±, 분할매수)"
+              "low": 90029,
+              "high": 90943,
+              "anchor": 91400,
+              "label": "90,029~90,943원 (종가 ±, 분할매수)"
             },
             "accumulationTakeProfitProfiles": [
               {
@@ -5054,27 +5370,27 @@ window.JONGGA_DATA = {
                 "recommended": false,
                 "selectionBasis": "market_stock_heuristic",
                 "reasonSummary": "기존 퍼센트 목표가를 그대로 따르는 기본형입니다.",
-                "nearestResistancePrice": 744000,
-                "secondaryResistancePrice": 770000,
+                "nearestResistancePrice": 92500,
+                "secondaryResistancePrice": 93700,
                 "tradePlanRows": [
                   {
                     "stage": "1차 익절",
                     "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "752,115원",
-                    "historicalHitRate": 0.6923,
+                    "targetYield": "+1.0%",
+                    "targetPrice": "92,314원",
+                    "historicalHitRate": 0.7857,
                     "recommended": true
                   },
                   {
                     "stage": "2차 익절",
                     "stageKey": "openPhase",
-                    "condition": "+3.0% 도달",
+                    "condition": "+2.5% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+3.0%",
-                    "targetPrice": "763,230원",
-                    "historicalHitRate": 0.2885,
+                    "targetYield": "+2.5%",
+                    "targetPrice": "93,685원",
+                    "historicalHitRate": 0.5714,
                     "recommended": false
                   },
                   {
@@ -5083,8 +5399,8 @@ window.JONGGA_DATA = {
                     "condition": "+5.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+5.5%",
-                    "targetPrice": "781,755원",
-                    "historicalHitRate": 0.2308,
+                    "targetPrice": "96,427원",
+                    "historicalHitRate": 0.2857,
                     "recommended": false
                   },
                   {
@@ -5093,8 +5409,8 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
                     "targetYield": "+8.0%",
-                    "targetPrice": "800,280원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "98,712원",
+                    "historicalHitRate": 0.0714,
                     "recommended": false
                   },
                   {
@@ -5103,55 +5419,55 @@ window.JONGGA_DATA = {
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
                     "targetYield": "+11.0%",
-                    "targetPrice": "822,510원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "101,454원",
+                    "historicalHitRate": 0.0,
                     "recommended": false
                   },
                   {
                     "stage": "손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 715,065원 종가 이탈",
+                    "condition": "유효 하드 스톱 92,100원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.5%",
-                    "targetPrice": "715,065원"
+                    "targetYield": "+0.8%",
+                    "targetPrice": "92,100원"
                   }
                 ],
                 "recommendedStage": {
                   "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 52건)",
-                  "hitRate": 0.6923,
-                  "ev": 0.392,
-                  "sampleCount": 52
+                  "reason": "EV=순수익 argmax (과거 14건)",
+                  "hitRate": 0.7857,
+                  "ev": 0.789,
+                  "sampleCount": 14
                 }
               },
               {
                 "profileKey": "balanced",
                 "label": "1차 저항 반영형",
                 "recommended": false,
-                "selectionBasis": "market_stock_heuristic",
-                "reasonSummary": "상단 매물대 1 저항만 앞단 목표가에 반영합니다.",
-                "nearestResistancePrice": 744000,
-                "secondaryResistancePrice": 770000,
+                "selectionBasis": "fallback_same_as_aggressive",
+                "reasonSummary": "가까운 상단 매물대가 기존 목표보다 높아 기본 목표형과 동일합니다.",
+                "nearestResistancePrice": 92500,
+                "secondaryResistancePrice": 93700,
                 "tradePlanRows": [
                   {
                     "stage": "1차 익절",
                     "stageKey": "premarket",
-                    "condition": "상단 매물대 1 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+0.4%",
-                    "targetPrice": "744,000원",
-                    "historicalHitRate": 0.6923,
+                    "targetYield": "+1.0%",
+                    "targetPrice": "92,314원",
+                    "historicalHitRate": 0.7857,
                     "recommended": true
                   },
                   {
                     "stage": "2차 익절",
                     "stageKey": "openPhase",
-                    "condition": "+3.0% 도달",
+                    "condition": "+2.5% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+3.0%",
-                    "targetPrice": "763,230원",
-                    "historicalHitRate": 0.2885,
+                    "targetYield": "+2.5%",
+                    "targetPrice": "93,685원",
+                    "historicalHitRate": 0.5714,
                     "recommended": false
                   },
                   {
@@ -5160,8 +5476,8 @@ window.JONGGA_DATA = {
                     "condition": "+5.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+5.5%",
-                    "targetPrice": "781,755원",
-                    "historicalHitRate": 0.2308,
+                    "targetPrice": "96,427원",
+                    "historicalHitRate": 0.2857,
                     "recommended": false
                   },
                   {
@@ -5170,8 +5486,8 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
                     "targetYield": "+8.0%",
-                    "targetPrice": "800,280원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "98,712원",
+                    "historicalHitRate": 0.0714,
                     "recommended": false
                   },
                   {
@@ -5180,26 +5496,26 @@ window.JONGGA_DATA = {
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
                     "targetYield": "+11.0%",
-                    "targetPrice": "822,510원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "101,454원",
+                    "historicalHitRate": 0.0,
                     "recommended": false
                   },
                   {
                     "stage": "손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 715,065원 종가 이탈",
+                    "condition": "유효 하드 스톱 92,100원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.5%",
-                    "targetPrice": "715,065원"
+                    "targetYield": "+0.8%",
+                    "targetPrice": "92,100원"
                   }
                 ],
                 "recommendedStage": {
                   "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 52건)",
-                  "hitRate": 0.6923,
-                  "ev": 0.392,
-                  "sampleCount": 52
+                  "reason": "EV=순수익 argmax (과거 14건)",
+                  "hitRate": 0.7857,
+                  "ev": 0.789,
+                  "sampleCount": 14
                 }
               },
               {
@@ -5207,18 +5523,18 @@ window.JONGGA_DATA = {
                 "label": "저항 우선형",
                 "recommended": true,
                 "selectionBasis": "historical_profile_ev",
-                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 52건)",
-                "nearestResistancePrice": 744000,
-                "secondaryResistancePrice": 770000,
+                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 10건)",
+                "nearestResistancePrice": 92500,
+                "secondaryResistancePrice": 93700,
                 "tradePlanRows": [
                   {
                     "stage": "1차 익절",
                     "stageKey": "premarket",
                     "condition": "상단 매물대 1 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+0.4%",
-                    "targetPrice": "744,000원",
-                    "historicalHitRate": 0.6923,
+                    "targetYield": "+1.2%",
+                    "targetPrice": "92,500원",
+                    "historicalHitRate": 0.7857,
                     "recommended": true
                   },
                   {
@@ -5226,9 +5542,9 @@ window.JONGGA_DATA = {
                     "stageKey": "openPhase",
                     "condition": "상단 매물대 2 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+3.9%",
-                    "targetPrice": "770,000원",
-                    "historicalHitRate": 0.2885,
+                    "targetYield": "+2.5%",
+                    "targetPrice": "93,700원",
+                    "historicalHitRate": 0.5714,
                     "recommended": false
                   },
                   {
@@ -5237,8 +5553,8 @@ window.JONGGA_DATA = {
                     "condition": "+5.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+5.5%",
-                    "targetPrice": "781,755원",
-                    "historicalHitRate": 0.2308,
+                    "targetPrice": "96,427원",
+                    "historicalHitRate": 0.2857,
                     "recommended": false
                   },
                   {
@@ -5247,8 +5563,8 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
                     "targetYield": "+8.0%",
-                    "targetPrice": "800,280원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "98,712원",
+                    "historicalHitRate": 0.0714,
                     "recommended": false
                   },
                   {
@@ -5257,26 +5573,26 @@ window.JONGGA_DATA = {
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
                     "targetYield": "+11.0%",
-                    "targetPrice": "822,510원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "101,454원",
+                    "historicalHitRate": 0.0,
                     "recommended": false
                   },
                   {
                     "stage": "손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 715,065원 종가 이탈",
+                    "condition": "유효 하드 스톱 92,100원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.5%",
-                    "targetPrice": "715,065원"
+                    "targetYield": "+0.8%",
+                    "targetPrice": "92,100원"
                   }
                 ],
                 "recommendedStage": {
                   "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 52건)",
-                  "hitRate": 0.6923,
-                  "ev": 0.392,
-                  "sampleCount": 52
+                  "reason": "EV=순수익 argmax (과거 14건)",
+                  "hitRate": 0.7857,
+                  "ev": 0.789,
+                  "sampleCount": 14
                 }
               }
             ],
@@ -5284,17 +5600,17 @@ window.JONGGA_DATA = {
               "profileKey": "conservative",
               "label": "저항 우선형",
               "selectionBasis": "historical_profile_ev",
-              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 52건)",
-              "sampleCount": 52,
-              "ev": -1.6765
+              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 10건)",
+              "sampleCount": 10,
+              "ev": -0.0309
             },
             "recommendedStage": {
               "stageKey": "premarket",
               "evBasis": "historical:netStageReturn",
-              "reason": "EV=순수익 argmax (과거 52건)",
-              "hitRate": 0.6923,
-              "ev": 0.392,
-              "sampleCount": 52
+              "reason": "EV=순수익 argmax (과거 14건)",
+              "hitRate": 0.7857,
+              "ev": 0.789,
+              "sampleCount": 14
             },
             "mixedExitPolicy": {
               "version": "mixed-exit-v1-balanced",
@@ -5317,55 +5633,55 @@ window.JONGGA_DATA = {
               "volatilityOverlay": {
                 "active": false
               },
-              "reason": "현재 혼합 전략 기준에서는 자동 진입 대상이 아닙니다."
+              "reason": "매매금지 또는 시장 차단 상태라 혼합 전략도 관찰 전용으로 둡니다."
             },
             "entryEligible": false,
             "entryWatch": false,
             "entryBlockers": [
-              "핵심 Gate 미충족: G1",
-              "핵심 Gate 미충족: Q1"
+              "핵심 Gate 미충족: Q1",
+              "매매금지(핵심 Gate 미충족: Q1)"
             ],
             "setupQuality": "setup_weak",
-            "statusReasonShort": "G1 미충족: 종가 741,000 / 60MA 867,767 · 외 1건",
-            "statusReason": "G1 미충족: 종가 741,000 / 60MA 867,767 / Q1 미충족: 외인 보유율 46.0% (≥25%) · 20일 수익률 -4.1% (≥0%) · 20일 약세(낙하 칼날)",
+            "statusReasonShort": "Q1 미충족: 외인 보유율 6.1% (≥25%) · 20일 수익률 +15.3% (≥0%) · 외인 매집 주체 약함",
+            "statusReason": "Q1 미충족: 외인 보유율 6.1% (≥25%) · 20일 수익률 +15.3% (≥0%) · 외인 매집 주체 약함",
             "stockIndicators": {
               "snapshot": {
-                "currentPrice": 741000.0,
-                "vs52wHighPct": 31.693755346449958,
-                "vs52wLowPct": 170.93235831809872,
-                "dropFrom52wHighPct": 68.30624465355004,
-                "ma20GapPct": 1.0500477294422474,
-                "rsi14": 46.56187263145133,
-                "volumeRatio20d": 101.95288253798105,
-                "rs20Pct": -4.139715394566624,
-                "tradingValueRank": 14.0,
-                "marketCapRank": 3.0,
-                "marketCapTrillion": 97.7557,
-                "per": 2.28,
-                "pbr": 1.47,
-                "cnsPer": 1.94,
-                "foreignRate": 45.98,
-                "supplyTrendScore": -2.0,
-                "shortBalanceChangePct": -5.111417524033595
+                "currentPrice": 91400.0,
+                "vs52wHighPct": 59.62165688193085,
+                "vs52wLowPct": 64.98194945848375,
+                "dropFrom52wHighPct": 40.37834311806915,
+                "ma20GapPct": 16.81257588344303,
+                "rsi14": 61.41840501096266,
+                "volumeRatio20d": 74.98436091661664,
+                "rs20Pct": 15.258511979823455,
+                "tradingValueRank": 29.0,
+                "marketCapRank": 69.0,
+                "marketCapTrillion": 8.8554,
+                "per": 19.29,
+                "pbr": 2.93,
+                "cnsPer": 19.19,
+                "foreignRate": 6.08,
+                "supplyTrendScore": 2.0,
+                "shortBalanceChangePct": -33.85688958773868
               },
-              "evaluatedAt": "2026-12-10T17:33:42+09:00",
+              "evaluatedAt": "2026-12-11T15:04:07+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1730",
-            "analysisSessionLabel": "5시반 분석"
+            "analysisSession": "1500",
+            "analysisSessionLabel": "3시 분석"
           },
           {
             "rank": 2,
-            "name": "지니언스",
-            "code": "263860",
-            "strictScore": 6.4,
-            "signalScore": 6.4,
-            "score": 6.4,
+            "name": "삼현",
+            "code": "437730",
+            "strictScore": 7.9,
+            "signalScore": 7.9,
+            "score": 7.9,
             "scoreMax": 14.0,
             "effectiveScoreMax": 11.0,
-            "gradeScore": 5.8,
-            "grade": "B",
+            "gradeScore": 7.2,
+            "grade": "A",
             "overnightGapPenalty": 0.0,
             "scoreBreakdown": [
               {
@@ -5374,7 +5690,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.0,
                 "maxPoints": 2.0,
                 "evalStatus": "met",
-                "note": "외인 137,338주 / 기관 5,376주 · 외인·기관 양매수"
+                "note": "외인 12,672주 / 기관 110,710주 · 외인·기관 양매수"
               },
               {
                 "code": "S2",
@@ -5382,7 +5698,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.0,
                 "maxPoints": 2.0,
                 "evalStatus": "met",
-                "note": "외인 당일 +137,338 / 전일 -239,725 · 기관 당일 +5,376 / 전일 +21,674 · 당일 양매수 + 전일 수급 유입"
+                "note": "외인 당일 +12,672 / 전일 +12,900 · 기관 당일 +110,710 / 전일 +181,418 · 2일 연속 외인·기관 양매수"
               },
               {
                 "code": "S3",
@@ -5406,7 +5722,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.0,
                 "maxPoints": 1.0,
                 "evalStatus": "met",
-                "note": "기관 최근 5일 누적 +228,708주 · 양수 5/5일 · 증가 2회"
+                "note": "기관 최근 5일 누적 +116,191주 · 양수 4/5일 · 증가 2회"
               },
               {
                 "code": "P1",
@@ -5414,7 +5730,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 0.0,
                 "maxPoints": 1.5,
                 "evalStatus": "not_met",
-                "note": "종가 / 20MA 155.3% (필요 98~102%)"
+                "note": "종가 / 20MA 131.7% (필요 98~102%)"
               },
               {
                 "code": "P2",
@@ -5422,23 +5738,23 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.5,
                 "maxPoints": 1.5,
                 "evalStatus": "met",
-                "note": "5MA 66,300 / 20MA 46,675 · 5MA > 20MA"
+                "note": "5MA 70,680 / 20MA 61,820 · 5MA > 20MA"
               },
               {
                 "code": "C1",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
+                "strictPoints": 1.0,
+                "signalPoints": 1.0,
                 "maxPoints": 1.0,
-                "evalStatus": "not_met",
-                "note": "당일 거래량 / 5일 평균 115% (필요 ≤ 90%)"
+                "evalStatus": "met",
+                "note": "당일 거래량 / 5일 평균 87% (필요 ≤ 90%)"
               },
               {
                 "code": "C2",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
+                "strictPoints": 1.0,
+                "signalPoints": 1.0,
                 "maxPoints": 1.0,
-                "evalStatus": "not_met",
-                "note": "당일 등락 +9.85% (필요 -3% ~ +5%)"
+                "evalStatus": "met",
+                "note": "당일 등락 -1.93% (필요 -3% ~ +5%)"
               },
               {
                 "code": "C3",
@@ -5446,7 +5762,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.0,
                 "maxPoints": 1.0,
                 "evalStatus": "met",
-                "note": "동종업종 평균 +4.25% / KOSPI +1.71% outperform"
+                "note": "동종업종 평균 -0.34% / KOSPI -4.96% outperform"
               },
               {
                 "code": "C4",
@@ -5480,70 +5796,80 @@ window.JONGGA_DATA = {
               {
                 "code": "G0",
                 "status": "✅",
-                "note": "외인 전일 -239,725/당일 +137,338 · 기관 전일 +21,674/당일 +5,376 · 2일 연속 수급 유입",
+                "note": "외인 전일 +12,900/당일 +12,672 · 기관 전일 +181,418/당일 +110,710 · 2일 연속 수급 유입",
                 "evalStatus": "met"
               },
               {
                 "code": "G1",
                 "status": "✅",
-                "note": "종가 72,500 / 60MA 30,385",
+                "note": "종가 81,400 / 60MA 50,920",
                 "evalStatus": "met"
               },
               {
                 "code": "G2",
                 "status": "⚠️",
-                "note": "52주 고가 대비 94.6% (필요 < 92%)",
+                "note": "52주 고가 대비 95.3% (필요 < 92%)",
                 "evalStatus": "not_met"
               },
               {
                 "code": "G3",
                 "status": "✅",
-                "note": "거래대금 TOP100 순위 17",
+                "note": "거래대금 TOP100 순위 32",
                 "evalStatus": "met"
               },
               {
                 "code": "G4",
                 "status": "✅",
-                "note": "당일 거래량 / 20일 평균 135% (필요 < 150%)",
+                "note": "당일 거래량 / 20일 평균 131% (필요 < 150%)",
                 "evalStatus": "met"
               },
               {
                 "code": "Q1",
                 "status": "⛔",
-                "note": "외인 보유율 10.1% (≥25%) · 20일 수익률 +117.7% (≥0%) · 외인 매집 주체 약함",
+                "note": "외인 보유율 3.3% (≥25%) · 20일 수익률 +71.2% (≥0%) · 외인 매집 주체 약함",
                 "evalStatus": "not_met"
               },
               {
                 "code": "G5",
                 "status": "⚠️",
-                "note": "KOSPI 5,351 / 5MA 5,281 (+1.3%) · VKOSPI 47.1 · 변동성 경계",
+                "note": "KOSPI 5,086 / 5MA 5,250 (-3.1%) · VKOSPI 49.5 · KOSPI 단기 추세 이탈",
                 "evalStatus": "not_met"
               }
             ],
             "matchedRules": [
               {
                 "code": "S1",
-                "note": "외인 137,338주 / 기관 5,376주 · 외인·기관 양매수",
+                "note": "외인 12,672주 / 기관 110,710주 · 외인·기관 양매수",
                 "evalStatus": "met"
               },
               {
                 "code": "S2",
-                "note": "외인 당일 +137,338 / 전일 -239,725 · 기관 당일 +5,376 / 전일 +21,674 · 당일 양매수 + 전일 수급 유입",
+                "note": "외인 당일 +12,672 / 전일 +12,900 · 기관 당일 +110,710 / 전일 +181,418 · 2일 연속 외인·기관 양매수",
                 "evalStatus": "met"
               },
               {
                 "code": "S5",
-                "note": "기관 최근 5일 누적 +228,708주 · 양수 5/5일 · 증가 2회",
+                "note": "기관 최근 5일 누적 +116,191주 · 양수 4/5일 · 증가 2회",
                 "evalStatus": "met"
               },
               {
                 "code": "P2",
-                "note": "5MA 66,300 / 20MA 46,675 · 5MA > 20MA",
+                "note": "5MA 70,680 / 20MA 61,820 · 5MA > 20MA",
+                "evalStatus": "met"
+              },
+              {
+                "code": "C1",
+                "note": "당일 거래량 / 5일 평균 87% (필요 ≤ 90%)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "C2",
+                "note": "당일 등락 -1.93% (필요 -3% ~ +5%)",
                 "evalStatus": "met"
               },
               {
                 "code": "C3",
-                "note": "동종업종 평균 +4.25% / KOSPI +1.71% outperform",
+                "note": "동종업종 평균 -0.34% / KOSPI -4.96% outperform",
                 "evalStatus": "met"
               }
             ],
@@ -5560,17 +5886,7 @@ window.JONGGA_DATA = {
               },
               {
                 "code": "P1",
-                "note": "종가 / 20MA 155.3% (필요 98~102%)",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "C1",
-                "note": "당일 거래량 / 5일 평균 115% (필요 ≤ 90%)",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "C2",
-                "note": "당일 등락 +9.85% (필요 -3% ~ +5%)",
+                "note": "종가 / 20MA 131.7% (필요 98~102%)",
                 "evalStatus": "not_met"
               },
               {
@@ -5584,18 +5900,18 @@ window.JONGGA_DATA = {
                 "evalStatus": "data_missing"
               }
             ],
-            "currentPrice": 72500,
-            "previousClose": 66000,
-            "dailyChange": 6500,
-            "dailyChangePct": 9.85,
-            "dailyDirection": "up",
-            "entryPriceText": "72,500원 (당일 종가 기준)",
-            "entryPrice": 72500,
+            "currentPrice": 81400,
+            "previousClose": 83000,
+            "dailyChange": -1600,
+            "dailyChangePct": -1.93,
+            "dailyDirection": "down",
+            "entryPriceText": "81,400원 (당일 종가 기준)",
+            "entryPrice": 81400,
             "entryMeta": "당일 종가 기준",
-            "marketCapTrillion": 0.6583,
-            "marketCapRank": 380,
+            "marketCapTrillion": 2.6338,
+            "marketCapRank": 146,
             "marketCapUniverseCount": 2553,
-            "keyPoint": "수급 매집형 — 조용한 거래량·20MA 횡보·양매수 흐름과 장후반 수급 강화 여부를 점검했습니다. 외인 137,338주 / 기관 5,376주. 기관 최근 5일 매집 추세 강화 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
+            "keyPoint": "수급 매집형 — 조용한 거래량·20MA 횡보·양매수 흐름과 장후반 수급 강화 여부를 점검했습니다. 외인 12,672주 / 기관 110,710주. 기관 최근 5일 매집 추세 강화 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
             "notes": [
               "당일 평균 체결강도 미반영",
               "마지막 1시간 체결강도 미반영",
@@ -5609,93 +5925,93 @@ window.JONGGA_DATA = {
               "strategyFit": "favorable",
               "scoreDelta": 0.75,
               "summary": "유리 (고변동성 장세에서는 조용한 매집 구간이 상대적으로 유리합니다)",
-              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 조용한 매집 구간이 상대적으로 유리합니다. VKOSPI 47.09, ATR10 16.01%, 일간 표준편차 9.38%, 당일 레인지 19.55%.",
+              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 조용한 매집 구간이 상대적으로 유리합니다. VKOSPI 49.49, ATR10 11.05%, 일간 표준편차 7.92%, 당일 레인지 5.42%.",
               "metrics": {
-                "atrPct10": 16.01,
-                "returnStd20": 9.38,
-                "todayRangePct": 19.55,
-                "vkospi": 47.09
+                "atrPct10": 11.05,
+                "returnStd20": 7.92,
+                "todayRangePct": 5.42,
+                "vkospi": 49.49
               },
               "strategyLabel": "수급매집형"
             },
             "accumulationTrend": {
               "lookbackDays": 5,
               "sponsor": "institution",
-              "cumulativeNet": 228708.0,
-              "positiveDays": 5,
+              "cumulativeNet": 116191.0,
+              "positiveDays": 4,
               "improvementCount": 2,
               "series": {
                 "foreign": [
                   {
+                    "date": "20261210",
+                    "net": 12672.0
+                  },
+                  {
                     "date": "20261209",
-                    "net": 137338.0
+                    "net": 12900.0
                   },
                   {
                     "date": "20261208",
-                    "net": -239725.0
+                    "net": -76967.0
                   },
                   {
                     "date": "20261207",
-                    "net": -19733.0
+                    "net": -10162.0
                   },
                   {
                     "date": "20261204",
-                    "net": -40728.0
-                  },
-                  {
-                    "date": "20261203",
-                    "net": -96997.0
+                    "net": 138246.0
                   }
                 ],
                 "institution": [
                   {
+                    "date": "20261210",
+                    "net": 110710.0
+                  },
+                  {
                     "date": "20261209",
-                    "net": 5376.0
+                    "net": 181418.0
                   },
                   {
                     "date": "20261208",
-                    "net": 21674.0
+                    "net": 3432.0
                   },
                   {
                     "date": "20261207",
-                    "net": 153676.0
+                    "net": 53704.0
                   },
                   {
                     "date": "20261204",
-                    "net": 28657.0
-                  },
-                  {
-                    "date": "20261203",
-                    "net": 19325.0
+                    "net": -233073.0
                   }
                 ],
                 "sponsor": [
                   {
+                    "date": "20261210",
+                    "net": 110710.0
+                  },
+                  {
                     "date": "20261209",
-                    "net": 5376.0
+                    "net": 181418.0
                   },
                   {
                     "date": "20261208",
-                    "net": 21674.0
+                    "net": 3432.0
                   },
                   {
                     "date": "20261207",
-                    "net": 153676.0
+                    "net": 53704.0
                   },
                   {
                     "date": "20261204",
-                    "net": 28657.0
-                  },
-                  {
-                    "date": "20261203",
-                    "net": 19325.0
+                    "net": -233073.0
                   }
                 ]
               },
               "status": "met",
               "score": 1.0,
               "summary": "기관 최근 5일 매집 추세 강화",
-              "note": "기관 최근 5일 누적 +228,708주 · 양수 5/5일 · 증가 2회"
+              "note": "기관 최근 5일 누적 +116,191주 · 양수 4/5일 · 증가 2회"
             },
             "manualInput": {
               "required": true,
@@ -5704,10 +6020,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.avgStrength",
                   "label": "당일 평균 체결강도 (%)",
                   "sourceName": "토스증권 주문 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A263860/order",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A437730/order",
                   "copyHint": "체결강도 평균 값을 그대로 복사해 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 지니언스 (263860) 주문 화면을 엽니다.",
+                    "토스증권에서 삼현 (437730) 주문 화면을 엽니다.",
                     "체결강도 영역의 당일 평균 값을 확인합니다.",
                     "예: 97.5 처럼 숫자만 붙여넣습니다."
                   ]
@@ -5716,10 +6032,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.lastHourAvgStrength",
                   "label": "마지막 1시간 평균 체결강도 (%)",
                   "sourceName": "토스증권 체결강도 분봉 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A263860/chart",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A437730/chart",
                   "copyHint": "마감 전 최근 1시간 평균 체결강도만 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 지니언스 (263860) 차트 화면을 엽니다.",
+                    "토스증권에서 삼현 (437730) 차트 화면을 엽니다.",
                     "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
                     "예: 104.2 처럼 숫자만 붙여넣습니다."
                   ]
@@ -5738,19 +6054,19 @@ window.JONGGA_DATA = {
                 "stageKey": "premarket",
                 "condition": "상단 매물대 1 도달",
                 "quantity": "20% 익절",
-                "targetYield": "+5.7%",
-                "targetPrice": "76,600원",
-                "historicalHitRate": 0.6923,
+                "targetYield": "+3.3%",
+                "targetPrice": "84,100원",
+                "historicalHitRate": 0.7857,
                 "recommended": true
               },
               {
                 "stage": "2차 익절",
                 "stageKey": "openPhase",
-                "condition": "+3.0% 도달",
+                "condition": "+2.5% 도달",
                 "quantity": "20% 익절",
-                "targetYield": "+5.7%",
-                "targetPrice": "76,600원",
-                "historicalHitRate": 0.2885,
+                "targetYield": "+3.3%",
+                "targetPrice": "84,100원",
+                "historicalHitRate": 0.5714,
                 "recommended": false
               },
               {
@@ -5758,9 +6074,9 @@ window.JONGGA_DATA = {
                 "stageKey": "intraday1",
                 "condition": "+5.5% 도달",
                 "quantity": "25% 익절",
-                "targetYield": "+5.7%",
-                "targetPrice": "76,600원",
-                "historicalHitRate": 0.2308,
+                "targetYield": "+5.5%",
+                "targetPrice": "85,877원",
+                "historicalHitRate": 0.2857,
                 "recommended": false
               },
               {
@@ -5769,8 +6085,8 @@ window.JONGGA_DATA = {
                 "condition": "추세 유지 시",
                 "quantity": "20% 익절",
                 "targetYield": "+8.0%",
-                "targetPrice": "78,300원",
-                "historicalHitRate": 0.1154,
+                "targetPrice": "87,912원",
+                "historicalHitRate": 0.0714,
                 "recommended": false
               },
               {
@@ -5779,44 +6095,44 @@ window.JONGGA_DATA = {
                 "condition": "V 조건 충족 시",
                 "quantity": "15% 익절",
                 "targetYield": "+11.0%",
-                "targetPrice": "80,475원",
-                "historicalHitRate": 0.1154,
+                "targetPrice": "90,354원",
+                "historicalHitRate": 0.0,
                 "recommended": false
               },
               {
                 "stage": "손절",
                 "stageKey": "stop",
-                "condition": "유효 하드 스톱 69,962원 종가 이탈",
+                "condition": "유효 하드 스톱 78,144원 종가 이탈",
                 "quantity": "전량",
-                "targetYield": "-3.5%",
-                "targetPrice": "69,962원"
+                "targetYield": "-4.0%",
+                "targetPrice": "78,144원"
               }
             ],
             "accumulationStopPolicy": {
               "version": "accumulation-stop-v1-live",
-              "anchorSource": "entry_sponsor_candle",
+              "anchorSource": "prior_sponsor_candle",
               "sponsorMode": "both",
               "anchorDate": "20261210",
-              "anchorOpen": 64500,
-              "anchorClose": 72500,
-              "anchorVolumeRatio20d": 1.35,
-              "anchorStopPrice": 64500,
-              "fallbackStopPrice": 69962,
-              "effectiveHardStopPrice": 69962,
+              "anchorOpen": 69300,
+              "anchorClose": 83000,
+              "anchorVolumeRatio20d": 5.05,
+              "anchorStopPrice": 69300,
+              "fallbackStopPrice": 78144,
+              "effectiveHardStopPrice": 78144,
               "openExitCheckCutoff": "10:00",
               "openExitMode": "flow_and_price_confirm",
               "openExitRuleSummary": "09:00~10:00 장초반에 수급 주체가 순매도로 돌아섰고 현재가가 진입가/하드 스톱 이하이면 즉시 손절합니다.",
-              "hardStopRuleSummary": "당일 매집 시작 봉 시가 64,500원와 기존 % 손절 69,962원 중 더 높은 69,962원를 하드 스톱으로 사용합니다.",
-              "marketShockHoldRuleSummary": "갭 등급 G-C 또는 고변동성 장세에서 수급 주체 순매수가 유지되면 장초반 흔들림 손절은 보류하고 종가형 하드 스톱만 유지합니다.",
-              "reasonSummary": "외인·기관 매집 시작 봉(-) 시가 64,500원를 기준으로 잡고, 기존 % 손절 69,962원보다 느슨해지지 않게 69,962원로 고정합니다."
+              "hardStopRuleSummary": "당일 매집 시작 봉 시가 69,300원와 기존 % 손절 78,144원 중 더 높은 78,144원를 하드 스톱으로 사용합니다.",
+              "marketShockHoldRuleSummary": "갭 등급 G-D 또는 고변동성 장세에서 수급 주체 순매수가 유지되면 장초반 흔들림 손절은 보류하고 종가형 하드 스톱만 유지합니다.",
+              "reasonSummary": "외인·기관 매집 시작 봉(-) 시가 69,300원를 기준으로 잡고, 기존 % 손절 78,144원보다 느슨해지지 않게 78,144원로 고정합니다."
             },
-            "rr": "1 : 2.0",
+            "rr": "1 : 1.5",
             "source": "jongga-live",
             "recommendedEntryBand": {
-              "low": 71594,
-              "high": 72319,
-              "anchor": 72500,
-              "label": "71,594~72,319원 (종가 ±, 분할매수)"
+              "low": 80179,
+              "high": 80993,
+              "anchor": 81400,
+              "label": "80,179~80,993원 (종가 ±, 분할매수)"
             },
             "accumulationTakeProfitProfiles": [
               {
@@ -5825,27 +6141,27 @@ window.JONGGA_DATA = {
                 "recommended": false,
                 "selectionBasis": "market_stock_heuristic",
                 "reasonSummary": "기존 퍼센트 목표가를 그대로 따르는 기본형입니다.",
-                "nearestResistancePrice": 76600,
+                "nearestResistancePrice": 84100,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
                     "stage": "1차 익절",
                     "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "73,588원",
-                    "historicalHitRate": 0.6923,
+                    "targetYield": "+1.0%",
+                    "targetPrice": "82,214원",
+                    "historicalHitRate": 0.7857,
                     "recommended": true
                   },
                   {
                     "stage": "2차 익절",
                     "stageKey": "openPhase",
-                    "condition": "+3.0% 도달",
+                    "condition": "+2.5% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+3.0%",
-                    "targetPrice": "74,675원",
-                    "historicalHitRate": 0.2885,
+                    "targetYield": "+2.5%",
+                    "targetPrice": "83,435원",
+                    "historicalHitRate": 0.5714,
                     "recommended": false
                   },
                   {
@@ -5854,8 +6170,8 @@ window.JONGGA_DATA = {
                     "condition": "+5.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+5.5%",
-                    "targetPrice": "76,488원",
-                    "historicalHitRate": 0.2308,
+                    "targetPrice": "85,877원",
+                    "historicalHitRate": 0.2857,
                     "recommended": false
                   },
                   {
@@ -5864,8 +6180,8 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
                     "targetYield": "+8.0%",
-                    "targetPrice": "78,300원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "87,912원",
+                    "historicalHitRate": 0.0714,
                     "recommended": false
                   },
                   {
@@ -5874,26 +6190,26 @@ window.JONGGA_DATA = {
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
                     "targetYield": "+11.0%",
-                    "targetPrice": "80,475원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "90,354원",
+                    "historicalHitRate": 0.0,
                     "recommended": false
                   },
                   {
                     "stage": "손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 69,962원 종가 이탈",
+                    "condition": "유효 하드 스톱 78,144원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.5%",
-                    "targetPrice": "69,962원"
+                    "targetYield": "-4.0%",
+                    "targetPrice": "78,144원"
                   }
                 ],
                 "recommendedStage": {
                   "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 52건)",
-                  "hitRate": 0.6923,
-                  "ev": 0.392,
-                  "sampleCount": 52
+                  "reason": "EV=순수익 argmax (과거 14건)",
+                  "hitRate": 0.7857,
+                  "ev": 0.789,
+                  "sampleCount": 14
                 }
               },
               {
@@ -5902,27 +6218,27 @@ window.JONGGA_DATA = {
                 "recommended": false,
                 "selectionBasis": "fallback_same_as_aggressive",
                 "reasonSummary": "가까운 상단 매물대가 기존 목표보다 높아 기본 목표형과 동일합니다.",
-                "nearestResistancePrice": 76600,
+                "nearestResistancePrice": 84100,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
                     "stage": "1차 익절",
                     "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "73,588원",
-                    "historicalHitRate": 0.6923,
+                    "targetYield": "+1.0%",
+                    "targetPrice": "82,214원",
+                    "historicalHitRate": 0.7857,
                     "recommended": true
                   },
                   {
                     "stage": "2차 익절",
                     "stageKey": "openPhase",
-                    "condition": "+3.0% 도달",
+                    "condition": "+2.5% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+3.0%",
-                    "targetPrice": "74,675원",
-                    "historicalHitRate": 0.2885,
+                    "targetYield": "+2.5%",
+                    "targetPrice": "83,435원",
+                    "historicalHitRate": 0.5714,
                     "recommended": false
                   },
                   {
@@ -5931,8 +6247,8 @@ window.JONGGA_DATA = {
                     "condition": "+5.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+5.5%",
-                    "targetPrice": "76,488원",
-                    "historicalHitRate": 0.2308,
+                    "targetPrice": "85,877원",
+                    "historicalHitRate": 0.2857,
                     "recommended": false
                   },
                   {
@@ -5941,8 +6257,8 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
                     "targetYield": "+8.0%",
-                    "targetPrice": "78,300원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "87,912원",
+                    "historicalHitRate": 0.0714,
                     "recommended": false
                   },
                   {
@@ -5951,26 +6267,26 @@ window.JONGGA_DATA = {
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
                     "targetYield": "+11.0%",
-                    "targetPrice": "80,475원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "90,354원",
+                    "historicalHitRate": 0.0,
                     "recommended": false
                   },
                   {
                     "stage": "손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 69,962원 종가 이탈",
+                    "condition": "유효 하드 스톱 78,144원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.5%",
-                    "targetPrice": "69,962원"
+                    "targetYield": "-4.0%",
+                    "targetPrice": "78,144원"
                   }
                 ],
                 "recommendedStage": {
                   "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 52건)",
-                  "hitRate": 0.6923,
-                  "ev": 0.392,
-                  "sampleCount": 52
+                  "reason": "EV=순수익 argmax (과거 14건)",
+                  "hitRate": 0.7857,
+                  "ev": 0.789,
+                  "sampleCount": 14
                 }
               },
               {
@@ -5978,8 +6294,8 @@ window.JONGGA_DATA = {
                 "label": "저항 우선형",
                 "recommended": true,
                 "selectionBasis": "historical_profile_ev",
-                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 52건)",
-                "nearestResistancePrice": 76600,
+                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 10건)",
+                "nearestResistancePrice": 84100,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
@@ -5987,19 +6303,19 @@ window.JONGGA_DATA = {
                     "stageKey": "premarket",
                     "condition": "상단 매물대 1 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+5.7%",
-                    "targetPrice": "76,600원",
-                    "historicalHitRate": 0.6923,
+                    "targetYield": "+3.3%",
+                    "targetPrice": "84,100원",
+                    "historicalHitRate": 0.7857,
                     "recommended": true
                   },
                   {
                     "stage": "2차 익절",
                     "stageKey": "openPhase",
-                    "condition": "+3.0% 도달",
+                    "condition": "+2.5% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+5.7%",
-                    "targetPrice": "76,600원",
-                    "historicalHitRate": 0.2885,
+                    "targetYield": "+3.3%",
+                    "targetPrice": "84,100원",
+                    "historicalHitRate": 0.5714,
                     "recommended": false
                   },
                   {
@@ -6007,9 +6323,9 @@ window.JONGGA_DATA = {
                     "stageKey": "intraday1",
                     "condition": "+5.5% 도달",
                     "quantity": "25% 익절",
-                    "targetYield": "+5.7%",
-                    "targetPrice": "76,600원",
-                    "historicalHitRate": 0.2308,
+                    "targetYield": "+5.5%",
+                    "targetPrice": "85,877원",
+                    "historicalHitRate": 0.2857,
                     "recommended": false
                   },
                   {
@@ -6018,8 +6334,8 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
                     "targetYield": "+8.0%",
-                    "targetPrice": "78,300원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "87,912원",
+                    "historicalHitRate": 0.0714,
                     "recommended": false
                   },
                   {
@@ -6028,26 +6344,26 @@ window.JONGGA_DATA = {
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
                     "targetYield": "+11.0%",
-                    "targetPrice": "80,475원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "90,354원",
+                    "historicalHitRate": 0.0,
                     "recommended": false
                   },
                   {
                     "stage": "손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 69,962원 종가 이탈",
+                    "condition": "유효 하드 스톱 78,144원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-3.5%",
-                    "targetPrice": "69,962원"
+                    "targetYield": "-4.0%",
+                    "targetPrice": "78,144원"
                   }
                 ],
                 "recommendedStage": {
                   "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 52건)",
-                  "hitRate": 0.6923,
-                  "ev": 0.392,
-                  "sampleCount": 52
+                  "reason": "EV=순수익 argmax (과거 14건)",
+                  "hitRate": 0.7857,
+                  "ev": 0.789,
+                  "sampleCount": 14
                 }
               }
             ],
@@ -6055,17 +6371,17 @@ window.JONGGA_DATA = {
               "profileKey": "conservative",
               "label": "저항 우선형",
               "selectionBasis": "historical_profile_ev",
-              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 52건)",
-              "sampleCount": 52,
-              "ev": -1.6765
+              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 10건)",
+              "sampleCount": 10,
+              "ev": -0.0309
             },
             "recommendedStage": {
               "stageKey": "premarket",
               "evBasis": "historical:netStageReturn",
-              "reason": "EV=순수익 argmax (과거 52건)",
-              "hitRate": 0.6923,
-              "ev": 0.392,
-              "sampleCount": 52
+              "reason": "EV=순수익 argmax (과거 14건)",
+              "hitRate": 0.7857,
+              "ev": 0.789,
+              "sampleCount": 14
             },
             "mixedExitPolicy": {
               "version": "mixed-exit-v1-balanced",
@@ -6097,44 +6413,44 @@ window.JONGGA_DATA = {
               "매매금지(핵심 Gate 미충족: Q1)"
             ],
             "setupQuality": "setup_weak",
-            "statusReasonShort": "Q1 미충족: 외인 보유율 10.1% (≥25%) · 20일 수익률 +117.7% (≥0%) · 외인 매집 주체 약함",
-            "statusReason": "Q1 미충족: 외인 보유율 10.1% (≥25%) · 20일 수익률 +117.7% (≥0%) · 외인 매집 주체 약함",
+            "statusReasonShort": "Q1 미충족: 외인 보유율 3.3% (≥25%) · 20일 수익률 +71.2% (≥0%) · 외인 매집 주체 약함",
+            "statusReason": "Q1 미충족: 외인 보유율 3.3% (≥25%) · 20일 수익률 +71.2% (≥0%) · 외인 매집 주체 약함",
             "stockIndicators": {
               "snapshot": {
-                "currentPrice": 72500.0,
-                "vs52wHighPct": 94.64751958224544,
-                "vs52wLowPct": 559.0909090909091,
-                "dropFrom52wHighPct": 5.352480417754569,
-                "ma20GapPct": 55.329405463310124,
-                "rsi14": 80.19705437852524,
-                "volumeRatio20d": 135.18902453122485,
-                "rs20Pct": 117.7177177177177,
-                "tradingValueRank": 17.0,
-                "marketCapRank": 380.0,
-                "marketCapTrillion": 0.6583,
-                "per": 54.92,
-                "pbr": 9.34,
-                "cnsPer": 0.0,
-                "foreignRate": 10.07,
-                "supplyTrendScore": 2.0
+                "currentPrice": 81400.0,
+                "vs52wHighPct": 95.31615925058547,
+                "vs52wLowPct": 214.28571428571428,
+                "dropFrom52wHighPct": 4.683840749414521,
+                "ma20GapPct": 31.672597864768683,
+                "rsi14": 71.98075565383473,
+                "volumeRatio20d": 130.94583344551089,
+                "rs20Pct": 71.1882229232387,
+                "tradingValueRank": 32.0,
+                "marketCapRank": 146.0,
+                "marketCapTrillion": 2.6338,
+                "per": 0.0,
+                "pbr": 22.44,
+                "cnsPer": -129.62,
+                "foreignRate": 3.3,
+                "supplyTrendScore": 4.0
               },
-              "evaluatedAt": "2026-12-10T17:33:42+09:00",
+              "evaluatedAt": "2026-12-11T15:04:07+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1730",
-            "analysisSessionLabel": "5시반 분석"
+            "analysisSession": "1500",
+            "analysisSessionLabel": "3시 분석"
           },
           {
             "rank": 3,
-            "name": "주성엔지니어링",
-            "code": "036930",
-            "strictScore": 7.3,
-            "signalScore": 7.3,
-            "score": 7.3,
+            "name": "한라캐스트",
+            "code": "125490",
+            "strictScore": 7.1,
+            "signalScore": 7.1,
+            "score": 7.1,
             "scoreMax": 14.0,
-            "effectiveScoreMax": 12.0,
-            "gradeScore": 6.1,
+            "effectiveScoreMax": 11.0,
+            "gradeScore": 6.5,
             "grade": "B",
             "overnightGapPenalty": 0.0,
             "scoreBreakdown": [
@@ -6144,7 +6460,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.0,
                 "maxPoints": 2.0,
                 "evalStatus": "met",
-                "note": "외인 7,326주 / 기관 17,781주 · 외인·기관 양매수"
+                "note": "외인 471,859주 / 기관 54,429주 · 외인·기관 양매수"
               },
               {
                 "code": "S2",
@@ -6152,7 +6468,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.0,
                 "maxPoints": 2.0,
                 "evalStatus": "met",
-                "note": "외인 당일 +7,326 / 전일 +53,150 · 기관 당일 +17,781 / 전일 +48,401 · 2일 연속 외인·기관 양매수"
+                "note": "외인 당일 +471,859 / 전일 +25,512 · 기관 당일 +54,429 / 전일 +27,685 · 2일 연속 외인·기관 양매수"
               },
               {
                 "code": "S3",
@@ -6172,27 +6488,27 @@ window.JONGGA_DATA = {
               },
               {
                 "code": "S5",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
+                "strictPoints": 1.0,
+                "signalPoints": 1.0,
                 "maxPoints": 1.0,
-                "evalStatus": "not_met",
-                "note": "최근 5일 매집 추세 약함"
+                "evalStatus": "met",
+                "note": "외국인 최근 5일 누적 +809,312주 · 양수 4/5일 · 증가 2회"
               },
               {
                 "code": "P1",
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
+                "maxPoints": 1.5,
+                "evalStatus": "not_met",
+                "note": "종가 / 20MA 124.3% (필요 98~102%)"
+              },
+              {
+                "code": "P2",
                 "strictPoints": 1.5,
                 "signalPoints": 1.5,
                 "maxPoints": 1.5,
                 "evalStatus": "met",
-                "note": "종가 / 20MA 98.4% (필요 98~102%)"
-              },
-              {
-                "code": "P2",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
-                "maxPoints": 1.5,
-                "evalStatus": "not_met",
-                "note": "5MA 152,020 / 20MA 153,455 · 정배열 미충족"
+                "note": "5MA 13,166 / 20MA 11,816 · 5MA > 20MA"
               },
               {
                 "code": "C1",
@@ -6200,7 +6516,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 0.0,
                 "maxPoints": 1.0,
                 "evalStatus": "not_met",
-                "note": "당일 거래량 / 5일 평균 94% (필요 ≤ 90%)"
+                "note": "당일 거래량 / 5일 평균 265% (필요 ≤ 90%)"
               },
               {
                 "code": "C2",
@@ -6208,15 +6524,15 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.0,
                 "maxPoints": 1.0,
                 "evalStatus": "met",
-                "note": "당일 등락 +0.33% (필요 -3% ~ +5%)"
+                "note": "당일 등락 -2.46% (필요 -3% ~ +5%)"
               },
               {
                 "code": "C3",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
+                "strictPoints": 1.0,
+                "signalPoints": 1.0,
                 "maxPoints": 1.0,
-                "evalStatus": "not_met",
-                "note": "동종업종 평균 +1.66% / KOSPI +1.71% underperform"
+                "evalStatus": "met",
+                "note": "동종업종 평균 -1.10% / KOSPI -4.96% outperform"
               },
               {
                 "code": "C4",
@@ -6228,11 +6544,11 @@ window.JONGGA_DATA = {
               },
               {
                 "code": "L1",
-                "strictPoints": 1.0,
-                "signalPoints": 1.0,
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
                 "maxPoints": 1.0,
-                "evalStatus": "met",
-                "note": "대차잔고 -15.6% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 클린 매집 징후) · 충족"
+                "evalStatus": "data_missing",
+                "note": "대차잔고 추이 데이터 부족 (대형주만 수집)"
               },
               {
                 "code": "V1",
@@ -6244,76 +6560,81 @@ window.JONGGA_DATA = {
               }
             ],
             "scoreScope": "accumulation",
-            "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
+            "statusLabel": "매매금지(핵심 Gate 미충족: G4, Q1)",
             "strategy": "accumulation",
             "gates": [
               {
                 "code": "G0",
                 "status": "✅",
-                "note": "외인 전일 +53,150/당일 +7,326 · 기관 전일 +48,401/당일 +17,781 · 2일 연속 수급 유입",
+                "note": "외인 전일 +25,512/당일 +471,859 · 기관 전일 +27,685/당일 +54,429 · 2일 연속 수급 유입",
                 "evalStatus": "met"
               },
               {
                 "code": "G1",
-                "status": "⛔",
-                "note": "종가 151,000 / 60MA 184,717",
-                "evalStatus": "not_met"
+                "status": "✅",
+                "note": "종가 14,690 / 60MA 11,087",
+                "evalStatus": "met"
               },
               {
                 "code": "G2",
                 "status": "✅",
-                "note": "52주 고가 대비 53.2% (필요 < 92%)",
+                "note": "52주 고가 대비 57.9% (필요 < 92%)",
                 "evalStatus": "met"
               },
               {
                 "code": "G3",
                 "status": "✅",
-                "note": "거래대금 TOP100 순위 34",
+                "note": "거래대금 TOP100 순위 24",
                 "evalStatus": "met"
               },
               {
                 "code": "G4",
-                "status": "✅",
-                "note": "당일 거래량 / 20일 평균 82% (필요 < 150%)",
-                "evalStatus": "met"
+                "status": "⛔",
+                "note": "당일 거래량 / 20일 평균 473% (필요 < 150%)",
+                "evalStatus": "not_met"
               },
               {
                 "code": "Q1",
                 "status": "⛔",
-                "note": "외인 보유율 8.3% (≥25%) · 20일 수익률 -11.4% (≥0%) · 외인 매집 주체 약함, 20일 약세(낙하 칼날)",
+                "note": "외인 보유율 3.8% (≥25%) · 20일 수익률 +47.9% (≥0%) · 외인 매집 주체 약함",
                 "evalStatus": "not_met"
               },
               {
                 "code": "G5",
                 "status": "⚠️",
-                "note": "KOSPI 5,351 / 5MA 5,281 (+1.3%) · VKOSPI 47.1 · 변동성 경계",
+                "note": "KOSPI 5,086 / 5MA 5,250 (-3.1%) · VKOSPI 49.5 · KOSPI 단기 추세 이탈",
                 "evalStatus": "not_met"
               }
             ],
             "matchedRules": [
               {
                 "code": "S1",
-                "note": "외인 7,326주 / 기관 17,781주 · 외인·기관 양매수",
+                "note": "외인 471,859주 / 기관 54,429주 · 외인·기관 양매수",
                 "evalStatus": "met"
               },
               {
                 "code": "S2",
-                "note": "외인 당일 +7,326 / 전일 +53,150 · 기관 당일 +17,781 / 전일 +48,401 · 2일 연속 외인·기관 양매수",
+                "note": "외인 당일 +471,859 / 전일 +25,512 · 기관 당일 +54,429 / 전일 +27,685 · 2일 연속 외인·기관 양매수",
                 "evalStatus": "met"
               },
               {
-                "code": "P1",
-                "note": "종가 / 20MA 98.4% (필요 98~102%)",
+                "code": "S5",
+                "note": "외국인 최근 5일 누적 +809,312주 · 양수 4/5일 · 증가 2회",
+                "evalStatus": "met"
+              },
+              {
+                "code": "P2",
+                "note": "5MA 13,166 / 20MA 11,816 · 5MA > 20MA",
                 "evalStatus": "met"
               },
               {
                 "code": "C2",
-                "note": "당일 등락 +0.33% (필요 -3% ~ +5%)",
+                "note": "당일 등락 -2.46% (필요 -3% ~ +5%)",
                 "evalStatus": "met"
               },
               {
-                "code": "L1",
-                "note": "대차잔고 -15.6% (최근 10거래일) (감소 ≥10% 만점·5~10% 부분, 클린 매집 징후) · 충족",
+                "code": "C3",
+                "note": "동종업종 평균 -1.10% / KOSPI -4.96% outperform",
                 "evalStatus": "met"
               }
             ],
@@ -6329,43 +6650,38 @@ window.JONGGA_DATA = {
                 "evalStatus": "manual_required"
               },
               {
-                "code": "S5",
-                "note": "최근 5일 매집 추세 약함",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "P2",
-                "note": "5MA 152,020 / 20MA 153,455 · 정배열 미충족",
+                "code": "P1",
+                "note": "종가 / 20MA 124.3% (필요 98~102%)",
                 "evalStatus": "not_met"
               },
               {
                 "code": "C1",
-                "note": "당일 거래량 / 5일 평균 94% (필요 ≤ 90%)",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "C3",
-                "note": "동종업종 평균 +1.66% / KOSPI +1.71% underperform",
+                "note": "당일 거래량 / 5일 평균 265% (필요 ≤ 90%)",
                 "evalStatus": "not_met"
               },
               {
                 "code": "C4",
                 "note": "마지막 30분 틱 프록시 데이터 부족",
                 "evalStatus": "data_missing"
+              },
+              {
+                "code": "L1",
+                "note": "대차잔고 추이 데이터 부족 (대형주만 수집)",
+                "evalStatus": "data_missing"
               }
             ],
-            "currentPrice": 151000,
-            "previousClose": 150500,
-            "dailyChange": 500,
-            "dailyChangePct": 0.33,
-            "dailyDirection": "up",
-            "entryPriceText": "151,000원 (당일 종가 기준)",
-            "entryPrice": 151000,
+            "currentPrice": 14690,
+            "previousClose": 15060,
+            "dailyChange": -370,
+            "dailyChangePct": -2.46,
+            "dailyDirection": "down",
+            "entryPriceText": "14,690원 (당일 종가 기준)",
+            "entryPrice": 14690,
             "entryMeta": "당일 종가 기준",
-            "marketCapTrillion": 7.0186,
-            "marketCapRank": 84,
+            "marketCapTrillion": 0.5369,
+            "marketCapRank": 426,
             "marketCapUniverseCount": 2553,
-            "keyPoint": "수급 매집형 — 조용한 거래량·20MA 횡보·양매수 흐름과 장후반 수급 강화 여부를 점검했습니다. 외인 7,326주 / 기관 17,781주. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
+            "keyPoint": "수급 매집형 — 조용한 거래량·20MA 횡보·양매수 흐름과 장후반 수급 강화 여부를 점검했습니다. 외인 471,859주 / 기관 54,429주. 외국인 최근 5일 매집 추세 강화 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
             "notes": [
               "당일 평균 체결강도 미반영",
               "마지막 1시간 체결강도 미반영",
@@ -6379,72 +6695,93 @@ window.JONGGA_DATA = {
               "strategyFit": "favorable",
               "scoreDelta": 0.75,
               "summary": "유리 (고변동성 장세에서는 조용한 매집 구간이 상대적으로 유리합니다)",
-              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 조용한 매집 구간이 상대적으로 유리합니다. VKOSPI 47.09, ATR10 9.38%, 일간 표준편차 6.76%, 당일 레인지 7.84%.",
+              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 조용한 매집 구간이 상대적으로 유리합니다. VKOSPI 49.49, ATR10 10.04%, 일간 표준편차 7.78%, 당일 레인지 10.23%.",
               "metrics": {
-                "atrPct10": 9.38,
-                "returnStd20": 6.76,
-                "todayRangePct": 7.84,
-                "vkospi": 47.09
+                "atrPct10": 10.04,
+                "returnStd20": 7.78,
+                "todayRangePct": 10.23,
+                "vkospi": 49.49
               },
               "strategyLabel": "수급매집형"
             },
             "accumulationTrend": {
               "lookbackDays": 5,
-              "sponsor": "none",
-              "cumulativeNet": 0.0,
-              "positiveDays": 0,
-              "improvementCount": 0,
+              "sponsor": "foreign",
+              "cumulativeNet": 809312.0,
+              "positiveDays": 4,
+              "improvementCount": 2,
               "series": {
                 "foreign": [
                   {
+                    "date": "20261210",
+                    "net": 471859.0
+                  },
+                  {
                     "date": "20261209",
-                    "net": 7326.0
+                    "net": 25512.0
                   },
                   {
                     "date": "20261208",
-                    "net": 53150.0
+                    "net": -66609.0
                   },
                   {
                     "date": "20261207",
-                    "net": -204197.0
+                    "net": 70836.0
                   },
                   {
                     "date": "20261204",
-                    "net": 83085.0
-                  },
-                  {
-                    "date": "20261203",
-                    "net": 53780.0
+                    "net": 307714.0
                   }
                 ],
                 "institution": [
                   {
+                    "date": "20261210",
+                    "net": 54429.0
+                  },
+                  {
                     "date": "20261209",
-                    "net": 17781.0
+                    "net": 27685.0
                   },
                   {
                     "date": "20261208",
-                    "net": 48401.0
+                    "net": -169628.0
                   },
                   {
                     "date": "20261207",
-                    "net": -130196.0
+                    "net": -14912.0
                   },
                   {
                     "date": "20261204",
-                    "net": -117580.0
-                  },
-                  {
-                    "date": "20261203",
-                    "net": 46033.0
+                    "net": -438390.0
                   }
                 ],
-                "sponsor": []
+                "sponsor": [
+                  {
+                    "date": "20261210",
+                    "net": 471859.0
+                  },
+                  {
+                    "date": "20261209",
+                    "net": 25512.0
+                  },
+                  {
+                    "date": "20261208",
+                    "net": -66609.0
+                  },
+                  {
+                    "date": "20261207",
+                    "net": 70836.0
+                  },
+                  {
+                    "date": "20261204",
+                    "net": 307714.0
+                  }
+                ]
               },
-              "status": "not_met",
-              "score": 0.0,
-              "summary": "최근 매집 추세 약함",
-              "note": "최근 5일 매집 추세 약함"
+              "status": "met",
+              "score": 1.0,
+              "summary": "외국인 최근 5일 매집 추세 강화",
+              "note": "외국인 최근 5일 누적 +809,312주 · 양수 4/5일 · 증가 2회"
             },
             "manualInput": {
               "required": true,
@@ -6453,10 +6790,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.avgStrength",
                   "label": "당일 평균 체결강도 (%)",
                   "sourceName": "토스증권 주문 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A036930/order",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A125490/order",
                   "copyHint": "체결강도 평균 값을 그대로 복사해 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 주성엔지니어링 (036930) 주문 화면을 엽니다.",
+                    "토스증권에서 한라캐스트 (125490) 주문 화면을 엽니다.",
                     "체결강도 영역의 당일 평균 값을 확인합니다.",
                     "예: 97.5 처럼 숫자만 붙여넣습니다."
                   ]
@@ -6465,10 +6802,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.lastHourAvgStrength",
                   "label": "마지막 1시간 평균 체결강도 (%)",
                   "sourceName": "토스증권 체결강도 분봉 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A036930/chart",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A125490/chart",
                   "copyHint": "마감 전 최근 1시간 평균 체결강도만 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 주성엔지니어링 (036930) 차트 화면을 엽니다.",
+                    "토스증권에서 한라캐스트 (125490) 차트 화면을 엽니다.",
                     "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
                     "예: 104.2 처럼 숫자만 붙여넣습니다."
                   ]
@@ -6487,9 +6824,9 @@ window.JONGGA_DATA = {
                 "stageKey": "premarket",
                 "condition": "상단 매물대 1 도달",
                 "quantity": "20% 익절",
-                "targetYield": "+0.9%",
-                "targetPrice": "152,300원",
-                "historicalHitRate": 0.6923,
+                "targetYield": "+2.9%",
+                "targetPrice": "15,120원",
+                "historicalHitRate": 0.7857,
                 "recommended": true
               },
               {
@@ -6497,9 +6834,9 @@ window.JONGGA_DATA = {
                 "stageKey": "openPhase",
                 "condition": "상단 매물대 2 도달",
                 "quantity": "20% 익절",
-                "targetYield": "+2.6%",
-                "targetPrice": "154,900원",
-                "historicalHitRate": 0.2885,
+                "targetYield": "+7.5%",
+                "targetPrice": "15,790원",
+                "historicalHitRate": 0.5714,
                 "recommended": false
               },
               {
@@ -6507,9 +6844,9 @@ window.JONGGA_DATA = {
                 "stageKey": "intraday1",
                 "condition": "+5.5% 도달",
                 "quantity": "25% 익절",
-                "targetYield": "+5.5%",
-                "targetPrice": "159,305원",
-                "historicalHitRate": 0.2308,
+                "targetYield": "+7.5%",
+                "targetPrice": "15,790원",
+                "historicalHitRate": 0.2857,
                 "recommended": false
               },
               {
@@ -6518,8 +6855,8 @@ window.JONGGA_DATA = {
                 "condition": "추세 유지 시",
                 "quantity": "20% 익절",
                 "targetYield": "+8.0%",
-                "targetPrice": "163,080원",
-                "historicalHitRate": 0.1154,
+                "targetPrice": "15,865원",
+                "historicalHitRate": 0.0714,
                 "recommended": false
               },
               {
@@ -6528,44 +6865,44 @@ window.JONGGA_DATA = {
                 "condition": "V 조건 충족 시",
                 "quantity": "15% 익절",
                 "targetYield": "+11.0%",
-                "targetPrice": "167,610원",
-                "historicalHitRate": 0.1154,
+                "targetPrice": "16,306원",
+                "historicalHitRate": 0.0,
                 "recommended": false
               },
               {
                 "stage": "손절",
                 "stageKey": "stop",
-                "condition": "유효 하드 스톱 150,400원 종가 이탈",
+                "condition": "유효 하드 스톱 14,102원 종가 이탈",
                 "quantity": "전량",
-                "targetYield": "-0.4%",
-                "targetPrice": "150,400원"
+                "targetYield": "-4.0%",
+                "targetPrice": "14,102원"
               }
             ],
             "accumulationStopPolicy": {
               "version": "accumulation-stop-v1-live",
               "anchorSource": "prior_sponsor_candle",
               "sponsorMode": "both",
-              "anchorDate": "20261209",
-              "anchorOpen": 150400,
-              "anchorClose": 150500,
-              "anchorVolumeRatio20d": 0.43,
-              "anchorStopPrice": 150400,
-              "fallbackStopPrice": 145715,
-              "effectiveHardStopPrice": 150400,
+              "anchorDate": "20261210",
+              "anchorOpen": 12590,
+              "anchorClose": 15060,
+              "anchorVolumeRatio20d": 8.87,
+              "anchorStopPrice": 12590,
+              "fallbackStopPrice": 14102,
+              "effectiveHardStopPrice": 14102,
               "openExitCheckCutoff": "10:00",
               "openExitMode": "flow_and_price_confirm",
               "openExitRuleSummary": "09:00~10:00 장초반에 수급 주체가 순매도로 돌아섰고 현재가가 진입가/하드 스톱 이하이면 즉시 손절합니다.",
-              "hardStopRuleSummary": "당일 매집 시작 봉 시가 150,400원와 기존 % 손절 145,715원 중 더 높은 150,400원를 하드 스톱으로 사용합니다.",
-              "marketShockHoldRuleSummary": "갭 등급 G-C 또는 고변동성 장세에서 수급 주체 순매수가 유지되면 장초반 흔들림 손절은 보류하고 종가형 하드 스톱만 유지합니다.",
-              "reasonSummary": "외인·기관 매집 시작 봉(-) 시가 150,400원를 기준으로 잡고, 기존 % 손절 145,715원보다 느슨해지지 않게 150,400원로 고정합니다."
+              "hardStopRuleSummary": "당일 매집 시작 봉 시가 12,590원와 기존 % 손절 14,102원 중 더 높은 14,102원를 하드 스톱으로 사용합니다.",
+              "marketShockHoldRuleSummary": "갭 등급 G-D 또는 고변동성 장세에서 수급 주체 순매수가 유지되면 장초반 흔들림 손절은 보류하고 종가형 하드 스톱만 유지합니다.",
+              "reasonSummary": "외인·기관 매집 시작 봉(-) 시가 12,590원를 기준으로 잡고, 기존 % 손절 14,102원보다 느슨해지지 않게 14,102원로 고정합니다."
             },
-            "rr": "1 : 13.3",
+            "rr": "1 : 1.8",
             "source": "jongga-live",
             "recommendedEntryBand": {
-              "low": 149112,
-              "high": 150622,
-              "anchor": 151000,
-              "label": "149,112~150,622원 (종가 ±, 분할매수)"
+              "low": 14470,
+              "high": 14617,
+              "anchor": 14690,
+              "label": "14,470~14,617원 (종가 ±, 분할매수)"
             },
             "accumulationTakeProfitProfiles": [
               {
@@ -6574,27 +6911,27 @@ window.JONGGA_DATA = {
                 "recommended": false,
                 "selectionBasis": "market_stock_heuristic",
                 "reasonSummary": "기존 퍼센트 목표가를 그대로 따르는 기본형입니다.",
-                "nearestResistancePrice": 152300,
-                "secondaryResistancePrice": 154900,
+                "nearestResistancePrice": 15120,
+                "secondaryResistancePrice": 15790,
                 "tradePlanRows": [
                   {
                     "stage": "1차 익절",
                     "stageKey": "premarket",
-                    "condition": "+1.5% 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+1.5%",
-                    "targetPrice": "153,265원",
-                    "historicalHitRate": 0.6923,
+                    "targetYield": "+1.0%",
+                    "targetPrice": "14,837원",
+                    "historicalHitRate": 0.7857,
                     "recommended": true
                   },
                   {
                     "stage": "2차 익절",
                     "stageKey": "openPhase",
-                    "condition": "+3.0% 도달",
+                    "condition": "+2.5% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+3.0%",
-                    "targetPrice": "155,530원",
-                    "historicalHitRate": 0.2885,
+                    "targetYield": "+2.5%",
+                    "targetPrice": "15,057원",
+                    "historicalHitRate": 0.5714,
                     "recommended": false
                   },
                   {
@@ -6603,8 +6940,8 @@ window.JONGGA_DATA = {
                     "condition": "+5.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+5.5%",
-                    "targetPrice": "159,305원",
-                    "historicalHitRate": 0.2308,
+                    "targetPrice": "15,498원",
+                    "historicalHitRate": 0.2857,
                     "recommended": false
                   },
                   {
@@ -6613,8 +6950,8 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
                     "targetYield": "+8.0%",
-                    "targetPrice": "163,080원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "15,865원",
+                    "historicalHitRate": 0.0714,
                     "recommended": false
                   },
                   {
@@ -6623,55 +6960,55 @@ window.JONGGA_DATA = {
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
                     "targetYield": "+11.0%",
-                    "targetPrice": "167,610원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "16,306원",
+                    "historicalHitRate": 0.0,
                     "recommended": false
                   },
                   {
                     "stage": "손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 150,400원 종가 이탈",
+                    "condition": "유효 하드 스톱 14,102원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-0.4%",
-                    "targetPrice": "150,400원"
+                    "targetYield": "-4.0%",
+                    "targetPrice": "14,102원"
                   }
                 ],
                 "recommendedStage": {
                   "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 52건)",
-                  "hitRate": 0.6923,
-                  "ev": 0.392,
-                  "sampleCount": 52
+                  "reason": "EV=순수익 argmax (과거 14건)",
+                  "hitRate": 0.7857,
+                  "ev": 0.789,
+                  "sampleCount": 14
                 }
               },
               {
                 "profileKey": "balanced",
                 "label": "1차 저항 반영형",
                 "recommended": false,
-                "selectionBasis": "market_stock_heuristic",
-                "reasonSummary": "상단 매물대 1 / 상단 매물대 2 저항만 앞단 목표가에 반영합니다.",
-                "nearestResistancePrice": 152300,
-                "secondaryResistancePrice": 154900,
+                "selectionBasis": "fallback_same_as_aggressive",
+                "reasonSummary": "가까운 상단 매물대가 기존 목표보다 높아 기본 목표형과 동일합니다.",
+                "nearestResistancePrice": 15120,
+                "secondaryResistancePrice": 15790,
                 "tradePlanRows": [
                   {
                     "stage": "1차 익절",
                     "stageKey": "premarket",
-                    "condition": "상단 매물대 1 도달",
+                    "condition": "+1.0% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+0.9%",
-                    "targetPrice": "152,300원",
-                    "historicalHitRate": 0.6923,
+                    "targetYield": "+1.0%",
+                    "targetPrice": "14,837원",
+                    "historicalHitRate": 0.7857,
                     "recommended": true
                   },
                   {
                     "stage": "2차 익절",
                     "stageKey": "openPhase",
-                    "condition": "상단 매물대 2 도달",
+                    "condition": "+2.5% 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+2.6%",
-                    "targetPrice": "154,900원",
-                    "historicalHitRate": 0.2885,
+                    "targetYield": "+2.5%",
+                    "targetPrice": "15,057원",
+                    "historicalHitRate": 0.5714,
                     "recommended": false
                   },
                   {
@@ -6680,8 +7017,8 @@ window.JONGGA_DATA = {
                     "condition": "+5.5% 도달",
                     "quantity": "25% 익절",
                     "targetYield": "+5.5%",
-                    "targetPrice": "159,305원",
-                    "historicalHitRate": 0.2308,
+                    "targetPrice": "15,498원",
+                    "historicalHitRate": 0.2857,
                     "recommended": false
                   },
                   {
@@ -6690,8 +7027,8 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
                     "targetYield": "+8.0%",
-                    "targetPrice": "163,080원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "15,865원",
+                    "historicalHitRate": 0.0714,
                     "recommended": false
                   },
                   {
@@ -6700,26 +7037,26 @@ window.JONGGA_DATA = {
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
                     "targetYield": "+11.0%",
-                    "targetPrice": "167,610원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "16,306원",
+                    "historicalHitRate": 0.0,
                     "recommended": false
                   },
                   {
                     "stage": "손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 150,400원 종가 이탈",
+                    "condition": "유효 하드 스톱 14,102원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-0.4%",
-                    "targetPrice": "150,400원"
+                    "targetYield": "-4.0%",
+                    "targetPrice": "14,102원"
                   }
                 ],
                 "recommendedStage": {
                   "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 52건)",
-                  "hitRate": 0.6923,
-                  "ev": 0.392,
-                  "sampleCount": 52
+                  "reason": "EV=순수익 argmax (과거 14건)",
+                  "hitRate": 0.7857,
+                  "ev": 0.789,
+                  "sampleCount": 14
                 }
               },
               {
@@ -6727,18 +7064,18 @@ window.JONGGA_DATA = {
                 "label": "저항 우선형",
                 "recommended": true,
                 "selectionBasis": "historical_profile_ev",
-                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 52건)",
-                "nearestResistancePrice": 152300,
-                "secondaryResistancePrice": 154900,
+                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 10건)",
+                "nearestResistancePrice": 15120,
+                "secondaryResistancePrice": 15790,
                 "tradePlanRows": [
                   {
                     "stage": "1차 익절",
                     "stageKey": "premarket",
                     "condition": "상단 매물대 1 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+0.9%",
-                    "targetPrice": "152,300원",
-                    "historicalHitRate": 0.6923,
+                    "targetYield": "+2.9%",
+                    "targetPrice": "15,120원",
+                    "historicalHitRate": 0.7857,
                     "recommended": true
                   },
                   {
@@ -6746,9 +7083,9 @@ window.JONGGA_DATA = {
                     "stageKey": "openPhase",
                     "condition": "상단 매물대 2 도달",
                     "quantity": "20% 익절",
-                    "targetYield": "+2.6%",
-                    "targetPrice": "154,900원",
-                    "historicalHitRate": 0.2885,
+                    "targetYield": "+7.5%",
+                    "targetPrice": "15,790원",
+                    "historicalHitRate": 0.5714,
                     "recommended": false
                   },
                   {
@@ -6756,9 +7093,9 @@ window.JONGGA_DATA = {
                     "stageKey": "intraday1",
                     "condition": "+5.5% 도달",
                     "quantity": "25% 익절",
-                    "targetYield": "+5.5%",
-                    "targetPrice": "159,305원",
-                    "historicalHitRate": 0.2308,
+                    "targetYield": "+7.5%",
+                    "targetPrice": "15,790원",
+                    "historicalHitRate": 0.2857,
                     "recommended": false
                   },
                   {
@@ -6767,8 +7104,8 @@ window.JONGGA_DATA = {
                     "condition": "추세 유지 시",
                     "quantity": "20% 익절",
                     "targetYield": "+8.0%",
-                    "targetPrice": "163,080원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "15,865원",
+                    "historicalHitRate": 0.0714,
                     "recommended": false
                   },
                   {
@@ -6777,26 +7114,26 @@ window.JONGGA_DATA = {
                     "condition": "V 조건 충족 시",
                     "quantity": "15% 익절",
                     "targetYield": "+11.0%",
-                    "targetPrice": "167,610원",
-                    "historicalHitRate": 0.1154,
+                    "targetPrice": "16,306원",
+                    "historicalHitRate": 0.0,
                     "recommended": false
                   },
                   {
                     "stage": "손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 150,400원 종가 이탈",
+                    "condition": "유효 하드 스톱 14,102원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-0.4%",
-                    "targetPrice": "150,400원"
+                    "targetYield": "-4.0%",
+                    "targetPrice": "14,102원"
                   }
                 ],
                 "recommendedStage": {
                   "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 52건)",
-                  "hitRate": 0.6923,
-                  "ev": 0.392,
-                  "sampleCount": 52
+                  "reason": "EV=순수익 argmax (과거 14건)",
+                  "hitRate": 0.7857,
+                  "ev": 0.789,
+                  "sampleCount": 14
                 }
               }
             ],
@@ -6804,17 +7141,17 @@ window.JONGGA_DATA = {
               "profileKey": "conservative",
               "label": "저항 우선형",
               "selectionBasis": "historical_profile_ev",
-              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 52건)",
-              "sampleCount": 52,
-              "ev": -1.6765
+              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 10건)",
+              "sampleCount": 10,
+              "ev": -0.0309
             },
             "recommendedStage": {
               "stageKey": "premarket",
               "evBasis": "historical:netStageReturn",
-              "reason": "EV=순수익 argmax (과거 52건)",
-              "hitRate": 0.6923,
-              "ev": 0.392,
-              "sampleCount": 52
+              "reason": "EV=순수익 argmax (과거 14건)",
+              "hitRate": 0.7857,
+              "ev": 0.789,
+              "sampleCount": 14
             },
             "mixedExitPolicy": {
               "version": "mixed-exit-v1-balanced",
@@ -6842,54 +7179,52 @@ window.JONGGA_DATA = {
             "entryEligible": false,
             "entryWatch": false,
             "entryBlockers": [
-              "핵심 Gate 미충족: G1",
+              "핵심 Gate 미충족: G4",
               "핵심 Gate 미충족: Q1",
-              "매매금지(핵심 Gate 미충족: G1, Q1)",
-              "등급 C — 진입 최소 A, B, S"
+              "매매금지(핵심 Gate 미충족: G4, Q1)"
             ],
             "setupQuality": "setup_weak",
-            "statusReasonShort": "G1 미충족: 종가 151,000 / 60MA 184,717 · 외 1건",
-            "statusReason": "G1 미충족: 종가 151,000 / 60MA 184,717 / Q1 미충족: 외인 보유율 8.3% (≥25%) · 20일 수익률 -11.4% (≥0%) · 외인 매집 주체 약함, 20일 약세(낙하 칼날)",
+            "statusReasonShort": "G4 미충족: 당일 거래량 / 20일 평균 473% (필요 < 150%) · 외 1건",
+            "statusReason": "G4 미충족: 당일 거래량 / 20일 평균 473% (필요 < 150%) / Q1 미충족: 외인 보유율 3.8% (≥25%) · 20일 수익률 +47.9% (≥0%) · 외인 매집 주체 약함",
             "stockIndicators": {
               "snapshot": {
-                "currentPrice": 151000.0,
-                "vs52wHighPct": 53.16901408450704,
-                "vs52wLowPct": 466.60412757973734,
-                "dropFrom52wHighPct": 46.83098591549296,
-                "ma20GapPct": -1.5998175360854974,
-                "rsi14": 46.298252633121315,
-                "volumeRatio20d": 81.7619313985929,
-                "rs20Pct": -11.384976525821596,
-                "tradingValueRank": 34.0,
-                "marketCapRank": 84.0,
-                "marketCapTrillion": 7.0186,
-                "per": 255.5,
-                "pbr": 11.2,
-                "cnsPer": 0.0,
-                "foreignRate": 8.31,
-                "supplyTrendScore": 4.0,
-                "shortBalanceChangePct": -15.558679274649096
+                "currentPrice": 14690.0,
+                "vs52wHighPct": 57.948717948717956,
+                "vs52wLowPct": 142.40924092409242,
+                "dropFrom52wHighPct": 42.05128205128205,
+                "ma20GapPct": 24.317691363770997,
+                "rsi14": 65.6457069847517,
+                "volumeRatio20d": 472.8886324731626,
+                "rs20Pct": 47.93554884189326,
+                "tradingValueRank": 24.0,
+                "marketCapRank": 426.0,
+                "marketCapTrillion": 0.5369,
+                "per": 229.84,
+                "pbr": 5.05,
+                "cnsPer": 98.72,
+                "foreignRate": 3.76,
+                "supplyTrendScore": 4.0
               },
-              "evaluatedAt": "2026-12-10T17:33:42+09:00",
+              "evaluatedAt": "2026-12-11T15:04:07+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1730",
-            "analysisSessionLabel": "5시반 분석"
+            "analysisSession": "1500",
+            "analysisSessionLabel": "3시 분석"
           }
         ],
         "reversal": [
           {
             "rank": 1,
-            "name": "삼현",
-            "code": "437730",
-            "strictScore": 6.3,
-            "signalScore": 6.3,
-            "score": 6.3,
+            "name": "LG씨엔에스",
+            "code": "064400",
+            "strictScore": 5.3,
+            "signalScore": 5.3,
+            "score": 5.3,
             "scoreMax": 10.0,
             "effectiveScoreMax": 7.0,
-            "gradeScore": 9.0,
-            "grade": "S",
+            "gradeScore": 7.6,
+            "grade": "A",
             "overnightGapPenalty": 0.0,
             "scoreBreakdown": [
               {
@@ -6898,7 +7233,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 2.0,
                 "maxPoints": 2.0,
                 "evalStatus": "met",
-                "note": "외인 -76,967→12,900 / 기관 3,432→181,418 · 순매수 전환"
+                "note": "외인 -13,542→74,074 / 기관 301,993→349,683 · 순매수 전환"
               },
               {
                 "code": "S2",
@@ -6914,7 +7249,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.5,
                 "maxPoints": 1.5,
                 "evalStatus": "met",
-                "note": "종가 82,400 / 20MA 60,098 (137.1% · 필요 ≥ 98%) · 20MA 근접 회복"
+                "note": "종가 91,400 / 20MA 78,245 (116.8% · 필요 ≥ 98%) · 20MA 근접 회복"
               },
               {
                 "code": "P2",
@@ -6922,15 +7257,15 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.5,
                 "maxPoints": 1.5,
                 "evalStatus": "met",
-                "note": "당일 레인지 상단 85% (필요 ≥ 50%)"
+                "note": "당일 레인지 상단 55% (필요 ≥ 50%)"
               },
               {
                 "code": "C1",
-                "strictPoints": 1.0,
-                "signalPoints": 1.0,
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
                 "maxPoints": 1.0,
-                "evalStatus": "met",
-                "note": "당일 거래량 / 5일 평균 502% (필요 ≥ 200%) · 투매 클라이맥스"
+                "evalStatus": "not_met",
+                "note": "당일 거래량 / 5일 평균 36% (필요 ≥ 200%)"
               },
               {
                 "code": "C2",
@@ -6946,7 +7281,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 0.0,
                 "maxPoints": 1.0,
                 "evalStatus": "not_met",
-                "note": "직전 30분봉 종가 83300, 전봉 종가 83700 미달"
+                "note": "직전 30분봉 종가 91300, 전봉 종가 91500 미달"
               },
               {
                 "code": "V1",
@@ -6964,13 +7299,591 @@ window.JONGGA_DATA = {
               {
                 "code": "F1",
                 "status": "✅",
-                "note": "당일 거래대금 순위 19위 (필요 ≤ 100위)",
+                "note": "당일 거래대금 순위 29위 (필요 ≤ 100위)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "F2",
+                "status": "✅",
+                "note": "시총 8.9조 (필요 ≥ 5조)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "F3",
+                "status": "⛔",
+                "note": "KIND 최근공시 2026-11-27 기업설명회(IR) 개최(안내공시)",
+                "evalStatus": "not_met"
+              },
+              {
+                "code": "F4",
+                "status": "✅",
+                "note": "최근 진입 이력 1건 · 손절 없음 (최근: 2026-12-04) · 자동 확인",
+                "evalStatus": "met"
+              }
+            ],
+            "gates": [
+              {
+                "code": "G1",
+                "status": "✅",
+                "note": "1개월 수익률 +22.2% (필요 ≥ +15%)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G2",
+                "status": "✅",
+                "note": "20일 고점 대비 -7.4% (필요 -5%~-25%)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G3",
+                "status": "✅",
+                "note": "종가 91,400 / 60MA 73,975",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G4",
+                "status": "✅",
+                "note": "최근 5거래일 최저 -5.0% (필요 -3% 이하 급락 1회 이상)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "G5-a",
+                "status": "✅",
+                "note": "양봉 안정화 캔들",
+                "evalStatus": "met"
+              },
+              {
+                "code": "Q1",
+                "status": "✅",
+                "note": "20MA 이격 +16.8% (≤+22%) · RSI14 61 (≤72) · 과이격·과매수 반등 아님",
+                "evalStatus": "met"
+              }
+            ],
+            "matchedRules": [
+              {
+                "code": "S1",
+                "note": "외인 -13,542→74,074 / 기관 301,993→349,683 · 순매수 전환",
+                "evalStatus": "met"
+              },
+              {
+                "code": "P1",
+                "note": "종가 91,400 / 20MA 78,245 (116.8% · 필요 ≥ 98%) · 20MA 근접 회복",
+                "evalStatus": "met"
+              },
+              {
+                "code": "P2",
+                "note": "당일 레인지 상단 55% (필요 ≥ 50%)",
+                "evalStatus": "met"
+              }
+            ],
+            "unmatchedRules": [
+              {
+                "code": "S2",
+                "note": "토스 체결강도 데이터 없음 (수동 입력 필요)",
+                "evalStatus": "manual_required"
+              },
+              {
+                "code": "C1",
+                "note": "당일 거래량 / 5일 평균 36% (필요 ≥ 200%)",
+                "evalStatus": "not_met"
+              },
+              {
+                "code": "C2",
+                "note": "호가잔량 비율 미입력 (토스 호가창 수동 입력)",
+                "evalStatus": "manual_required"
+              },
+              {
+                "code": "C3",
+                "note": "직전 30분봉 종가 91300, 전봉 종가 91500 미달",
+                "evalStatus": "not_met"
+              }
+            ],
+            "currentPrice": 91400,
+            "previousClose": 96200,
+            "dailyChange": -4800,
+            "dailyChangePct": -4.99,
+            "dailyDirection": "down",
+            "entryPriceText": "91,400원 (당일 종가 기준)",
+            "entryPrice": 91400,
+            "entryMeta": "당일 종가 기준",
+            "marketCapTrillion": 8.8554,
+            "marketCapRank": 69,
+            "marketCapUniverseCount": 2553,
+            "keyPoint": "20일 고점 대비 -7.4% 조정 후 안정화 패턴 여부를 점검했습니다. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
+            "notes": [
+              "토스 체결강도 미반영",
+              "마지막 1시간 체결강도 미반영",
+              "호가잔량 미반영"
+            ],
+            "manualInput": {
+              "required": true,
+              "fields": [
+                {
+                  "fieldKey": "toss.avgStrength",
+                  "label": "당일 평균 체결강도 (%)",
+                  "sourceName": "토스증권 주문 화면",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A064400/order",
+                  "copyHint": "체결강도 평균 값을 그대로 복사해 붙여넣습니다.",
+                  "instructions": [
+                    "토스증권에서 LG씨엔에스 (064400) 주문 화면을 엽니다.",
+                    "체결강도 영역의 당일 평균 값을 확인합니다.",
+                    "예: 94.2 처럼 숫자만 붙여넣습니다."
+                  ]
+                },
+                {
+                  "fieldKey": "toss.lastHourAvgStrength",
+                  "label": "마지막 1시간 평균 체결강도 (%)",
+                  "sourceName": "토스증권 체결강도 분봉 화면",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A064400/chart",
+                  "copyHint": "마감 전 최근 1시간 평균 체결강도만 붙여넣습니다.",
+                  "instructions": [
+                    "토스증권에서 LG씨엔에스 (064400) 차트 화면을 엽니다.",
+                    "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
+                    "예: 101.0 처럼 숫자만 붙여넣습니다."
+                  ]
+                },
+                {
+                  "fieldKey": "orderbook.bidAskRatio",
+                  "label": "매수/매도 호가잔량 비율",
+                  "sourceName": "토스증권 호가창",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A064400/order",
+                  "copyHint": "매수 잔량 ÷ 매도 잔량 결과만 붙여넣습니다.",
+                  "instructions": [
+                    "토스증권에서 LG씨엔에스 (064400) 호가창을 엽니다.",
+                    "총 매수잔량과 총 매도잔량을 확인합니다.",
+                    "매수잔량을 매도잔량으로 나눈 비율만 입력합니다. 예: 1.08"
+                  ]
+                }
+              ],
+              "missingFieldCodes": [
+                "toss.avgStrength",
+                "toss.lastHourAvgStrength",
+                "orderbook.bidAskRatio"
+              ],
+              "summary": "수동 입력이 필요한 필드만 남겨둔 항목입니다.",
+              "source": "browser_manual_override"
+            },
+            "eventFilter": {
+              "blocked": true,
+              "earningsDays": null,
+              "corporateActionDays": null,
+              "note": "KIND 최근공시 2026-11-27 기업설명회(IR) 개최(안내공시)",
+              "source": "kind_playwright_recent_disclosure"
+            },
+            "intraday30m": {
+              "available": true,
+              "signal": false,
+              "interval": "30m",
+              "source": "yahoo_chart",
+              "note": "직전 30분봉 종가 91300, 전봉 종가 91500",
+              "latestOpen": 91500.0,
+              "latestClose": 91300.0,
+              "previousClose": 91500.0
+            },
+            "toss": {},
+            "orderbook": {},
+            "volatilityContext": {
+              "marketState": "volatile",
+              "stockState": "volatile",
+              "blendedState": "volatile",
+              "strategyFit": "favorable",
+              "scoreDelta": 1.0,
+              "summary": "유리 (고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다)",
+              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다. VKOSPI 49.49, ATR10 9.25%, 일간 표준편차 7.36%, 당일 레인지 5.30%.",
+              "metrics": {
+                "atrPct10": 9.25,
+                "returnStd20": 7.36,
+                "todayRangePct": 5.3,
+                "vkospi": 49.49
+              },
+              "strategyLabel": "낙주 매매"
+            },
+            "tradePlanRows": [
+              {
+                "stage": "🌅 프리마켓",
+                "stageKey": "premarket",
+                "condition": "상단 매물대 1 도달",
+                "quantity": "55% 익절",
+                "targetYield": "+1.2%",
+                "targetPrice": "92,500원",
+                "historicalHitRate": 0.6667,
+                "recommended": true
+              },
+              {
+                "stage": "🔔 장초반",
+                "stageKey": "openPhase",
+                "condition": "상단 매물대 2 도달",
+                "quantity": "45% 익절 (잔량 전량)",
+                "targetYield": "+2.5%",
+                "targetPrice": "93,700원",
+                "historicalHitRate": 0.4167,
+                "recommended": false
+              },
+              {
+                "stage": "🛑 손절",
+                "stageKey": "stop",
+                "condition": "유효 하드 스톱 88,841원 종가 이탈",
+                "quantity": "전량",
+                "targetYield": "-2.8%",
+                "targetPrice": "88,841원"
+              }
+            ],
+            "reversalStopPolicy": {
+              "version": "reversal-stop-v1",
+              "anchorSource": "entry_day_low",
+              "anchorLowPrice": 88600,
+              "fallbackStopPrice": 88841,
+              "effectiveHardStopPrice": 88841,
+              "stopExecutionMode": "close_only",
+              "hardStopRuleSummary": "진입 당일 저가 88,600원와 기존 % 손절 88,841원 중 더 높은 88,841원을 종가 손절가로 사용합니다.",
+              "reasonSummary": "반등 가정의 핵심 지지선은 진입 당일 저가 88,600원이며, 기존 % 손절 88,841원보다 느슨해지지 않게 88,841원으로 고정하고 종가 기준으로 확인합니다."
+            },
+            "reversalLiveExitPolicy": {
+              "version": "reversal-live-exit-v1",
+              "timeStopCutoff": "09:15",
+              "timeStopMinBouncePct": 1.0,
+              "breakevenActivationPct": 3.0,
+              "earlySpikeWindowEnd": "09:10",
+              "timeStopRuleSummary": "09:15까지 세션 고점이 +1.0% 미만이고 시가/진입가도 회복하지 못하면 조건형 시간손절을 실행합니다.",
+              "breakevenRuleSummary": "+3.0% 이상 반등이 나온 뒤 본전까지 밀리면 기술적 반등 실패로 보고 잔량 전량 정리합니다."
+            },
+            "rr": "1 : 0.6",
+            "source": "jongga-live",
+            "recommendedEntryBand": {
+              "low": 90029,
+              "high": 90943,
+              "anchor": 91400,
+              "label": "90,029~90,943원 (종가 ±, 분할매수)"
+            },
+            "reversalTakeProfitProfiles": [
+              {
+                "profileKey": "aggressive",
+                "label": "공격형",
+                "recommended": false,
+                "selectionBasis": "market_stock_heuristic",
+                "reasonSummary": "하락폭 33%·50% 되돌림과 최근 고점 재도전까지 열어둔 공격형입니다.",
+                "recentHighPrice": 98700,
+                "retrace33Price": 93809,
+                "retrace50Price": 95050,
+                "nearestResistancePrice": 92500,
+                "secondaryResistancePrice": 93700,
+                "tradePlanRows": [
+                  {
+                    "stage": "🌅 프리마켓",
+                    "stageKey": "premarket",
+                    "condition": "상단 매물대 1 도달",
+                    "quantity": "55% 익절",
+                    "targetYield": "+1.2%",
+                    "targetPrice": "92,500원",
+                    "historicalHitRate": 0.6667,
+                    "recommended": true
+                  },
+                  {
+                    "stage": "🔔 장초반",
+                    "stageKey": "openPhase",
+                    "condition": "상단 매물대 2 도달",
+                    "quantity": "30% 익절",
+                    "targetYield": "+2.5%",
+                    "targetPrice": "93,700원",
+                    "historicalHitRate": 0.4167,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "📈 장중 1차",
+                    "stageKey": "intraday1",
+                    "condition": "최근 고점 재도전",
+                    "quantity": "15% 익절 (잔량 전량)",
+                    "targetYield": "+8.0%",
+                    "targetPrice": "98,700원",
+                    "historicalHitRate": 0.3968,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "🛑 손절",
+                    "stageKey": "stop",
+                    "condition": "유효 하드 스톱 88,841원 종가 이탈",
+                    "quantity": "전량",
+                    "targetYield": "-2.8%",
+                    "targetPrice": "88,841원"
+                  }
+                ],
+                "recommendedStage": {
+                  "stageKey": "premarket",
+                  "evBasis": "historical:netStageReturn",
+                  "reason": "EV=순수익 argmax (과거 12건)",
+                  "hitRate": 0.6667,
+                  "ev": 1.578,
+                  "sampleCount": 12
+                }
+              },
+              {
+                "profileKey": "balanced",
+                "label": "중립형",
+                "recommended": false,
+                "selectionBasis": "market_stock_heuristic",
+                "reasonSummary": "하락폭 33%·50% 수학적 반등 구간을 우선 추적하는 중립형입니다.",
+                "recentHighPrice": 98700,
+                "retrace33Price": 93809,
+                "retrace50Price": 95050,
+                "nearestResistancePrice": 92500,
+                "secondaryResistancePrice": 93700,
+                "tradePlanRows": [
+                  {
+                    "stage": "🌅 프리마켓",
+                    "stageKey": "premarket",
+                    "condition": "상단 매물대 1 도달",
+                    "quantity": "55% 익절",
+                    "targetYield": "+1.2%",
+                    "targetPrice": "92,500원",
+                    "historicalHitRate": 0.6667,
+                    "recommended": true
+                  },
+                  {
+                    "stage": "🔔 장초반",
+                    "stageKey": "openPhase",
+                    "condition": "상단 매물대 2 도달",
+                    "quantity": "45% 익절 (잔량 전량)",
+                    "targetYield": "+2.5%",
+                    "targetPrice": "93,700원",
+                    "historicalHitRate": 0.4167,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "🛑 손절",
+                    "stageKey": "stop",
+                    "condition": "유효 하드 스톱 88,841원 종가 이탈",
+                    "quantity": "전량",
+                    "targetYield": "-2.8%",
+                    "targetPrice": "88,841원"
+                  }
+                ],
+                "recommendedStage": {
+                  "stageKey": "premarket",
+                  "evBasis": "historical:netStageReturn",
+                  "reason": "EV=순수익 argmax (과거 12건)",
+                  "hitRate": 0.6667,
+                  "ev": 1.578,
+                  "sampleCount": 12
+                }
+              },
+              {
+                "profileKey": "conservative",
+                "label": "보수형",
+                "recommended": true,
+                "selectionBasis": "historical_profile_ev",
+                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 9건)",
+                "recentHighPrice": 98700,
+                "retrace33Price": 93809,
+                "retrace50Price": 95050,
+                "nearestResistancePrice": 92500,
+                "secondaryResistancePrice": 93700,
+                "tradePlanRows": [
+                  {
+                    "stage": "🌅 프리마켓",
+                    "stageKey": "premarket",
+                    "condition": "상단 매물대 1 도달",
+                    "quantity": "55% 익절",
+                    "targetYield": "+1.2%",
+                    "targetPrice": "92,500원",
+                    "historicalHitRate": 0.6667,
+                    "recommended": true
+                  },
+                  {
+                    "stage": "🔔 장초반",
+                    "stageKey": "openPhase",
+                    "condition": "상단 매물대 2 도달",
+                    "quantity": "45% 익절 (잔량 전량)",
+                    "targetYield": "+2.5%",
+                    "targetPrice": "93,700원",
+                    "historicalHitRate": 0.4167,
+                    "recommended": false
+                  },
+                  {
+                    "stage": "🛑 손절",
+                    "stageKey": "stop",
+                    "condition": "유효 하드 스톱 88,841원 종가 이탈",
+                    "quantity": "전량",
+                    "targetYield": "-2.8%",
+                    "targetPrice": "88,841원"
+                  }
+                ],
+                "recommendedStage": {
+                  "stageKey": "premarket",
+                  "evBasis": "historical:netStageReturn",
+                  "reason": "EV=순수익 argmax (과거 12건)",
+                  "hitRate": 0.6667,
+                  "ev": 1.578,
+                  "sampleCount": 12
+                }
+              }
+            ],
+            "recommendedTakeProfitProfile": {
+              "profileKey": "conservative",
+              "label": "보수형",
+              "selectionBasis": "historical_profile_ev",
+              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 9건)",
+              "sampleCount": 9,
+              "ev": -1.55
+            },
+            "recommendedStage": {
+              "stageKey": "premarket",
+              "evBasis": "historical:netStageReturn",
+              "reason": "EV=순수익 argmax (과거 12건)",
+              "hitRate": 0.6667,
+              "ev": 1.578,
+              "sampleCount": 12
+            },
+            "mixedExitPolicy": {
+              "version": "mixed-exit-v1-balanced",
+              "policyKey": "observe-reversal",
+              "label": "관찰 전용",
+              "active": false,
+              "priority": null,
+              "strategyCase": "",
+              "recommendationCase": "",
+              "stopPct": null,
+              "stopExecution": "close",
+              "stopCondition": "",
+              "stopTiming": "자동 진입 제외",
+              "takeProfitStages": [],
+              "positionWeightHint": "observe",
+              "positionWeightMultiplier": 0.0,
+              "intradayRiskRule": {
+                "active": false
+              },
+              "volatilityOverlay": {
+                "active": false
+              },
+              "reason": "매매금지 또는 시장 차단 상태라 혼합 전략도 관찰 전용으로 둡니다."
+            },
+            "entryEligible": false,
+            "entryWatch": false,
+            "entryBlockers": [
+              "핵심 Gate 미충족: F3",
+              "매매금지"
+            ],
+            "setupQuality": "setup_weak",
+            "statusReasonShort": "F3 미충족: KIND 최근공시 2026-11-27 기업설명회(IR) 개최(안내공시)",
+            "statusReason": "F3 미충족: KIND 최근공시 2026-11-27 기업설명회(IR) 개최(안내공시)",
+            "stockIndicators": {
+              "snapshot": {
+                "currentPrice": 91400.0,
+                "vs52wHighPct": 59.62165688193085,
+                "vs52wLowPct": 64.98194945848375,
+                "dropFrom52wHighPct": 40.37834311806915,
+                "ma20GapPct": 16.81257588344303,
+                "rsi14": 61.41840501096266,
+                "volumeRatio20d": 74.98436091661664,
+                "rs20Pct": 15.258511979823455,
+                "tradingValueRank": 29.0,
+                "marketCapRank": 69.0,
+                "marketCapTrillion": 8.8554,
+                "per": 19.29,
+                "pbr": 2.93,
+                "cnsPer": 19.19,
+                "foreignRate": 6.08,
+                "supplyTrendScore": 2.0,
+                "shortBalanceChangePct": -33.85688958773868
+              },
+              "evaluatedAt": "2026-12-11T15:04:07+09:00",
+              "source": "jongga_analysis"
+            },
+            "stockExchangeName": "KOSPI",
+            "analysisSession": "1500",
+            "analysisSessionLabel": "3시 분석"
+          },
+          {
+            "rank": 2,
+            "name": "안랩",
+            "code": "053800",
+            "strictScore": 5.3,
+            "signalScore": 5.3,
+            "score": 5.3,
+            "scoreMax": 10.0,
+            "effectiveScoreMax": 7.0,
+            "gradeScore": 7.6,
+            "grade": "A",
+            "overnightGapPenalty": 0.0,
+            "scoreBreakdown": [
+              {
+                "code": "S1",
+                "strictPoints": 2.0,
+                "signalPoints": 2.0,
+                "maxPoints": 2.0,
+                "evalStatus": "met",
+                "note": "외인 -27,555→86,731 / 기관 1,362→-12,260 · 순매수 전환"
+              },
+              {
+                "code": "S2",
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
+                "maxPoints": 2.0,
+                "evalStatus": "manual_required",
+                "note": "토스 체결강도 데이터 없음 (수동 입력 필요)"
+              },
+              {
+                "code": "P1",
+                "strictPoints": 1.5,
+                "signalPoints": 1.5,
+                "maxPoints": 1.5,
+                "evalStatus": "met",
+                "note": "종가 222,000 / 20MA 158,060 (140.5% · 필요 ≥ 98%) · 20MA 근접 회복"
+              },
+              {
+                "code": "P2",
+                "strictPoints": 1.5,
+                "signalPoints": 1.5,
+                "maxPoints": 1.5,
+                "evalStatus": "met",
+                "note": "당일 레인지 상단 80% (필요 ≥ 50%)"
+              },
+              {
+                "code": "C1",
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
+                "maxPoints": 1.0,
+                "evalStatus": "not_met",
+                "note": "당일 거래량 / 5일 평균 54% (필요 ≥ 200%)"
+              },
+              {
+                "code": "C2",
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
+                "maxPoints": 1.0,
+                "evalStatus": "manual_required",
+                "note": "호가잔량 비율 미입력 (토스 호가창 수동 입력)"
+              },
+              {
+                "code": "C3",
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
+                "maxPoints": 1.0,
+                "evalStatus": "not_met",
+                "note": "직전 30분봉 종가 221500, 전봉 종가 223500 미달"
+              },
+              {
+                "code": "V1",
+                "strictPoints": 1.0,
+                "signalPoints": 1.0,
+                "maxPoints": 1.0,
+                "evalStatus": "met",
+                "note": "유리 (고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다)"
+              }
+            ],
+            "scoreScope": "reversal",
+            "statusLabel": "매매금지",
+            "strategy": "reversal",
+            "filters": [
+              {
+                "code": "F1",
+                "status": "✅",
+                "note": "당일 거래대금 순위 36위 (필요 ≤ 100위)",
                 "evalStatus": "met"
               },
               {
                 "code": "F2",
                 "status": "⛔",
-                "note": "시총 2.7조 (필요 ≥ 5조)",
+                "note": "시총 2.5조 (필요 ≥ 5조)",
                 "evalStatus": "not_met"
               },
               {
@@ -6982,7 +7895,7 @@ window.JONGGA_DATA = {
               {
                 "code": "F4",
                 "status": "✅",
-                "note": "최근 5거래일(2026-11-30~) 동일 종목 반등 진입 이력 없음 · 자동 확인",
+                "note": "최근 진입 이력 1건 · 손절 없음 (최근: 2026-12-04) · 자동 확인",
                 "evalStatus": "met"
               }
             ],
@@ -6990,7 +7903,7 @@ window.JONGGA_DATA = {
               {
                 "code": "G1",
                 "status": "✅",
-                "note": "1개월 수익률 +89.2% (필요 ≥ +15%)",
+                "note": "1개월 수익률 +88.0% (필요 ≥ +15%)",
                 "evalStatus": "met"
               },
               {
@@ -7002,14 +7915,14 @@ window.JONGGA_DATA = {
               {
                 "code": "G3",
                 "status": "✅",
-                "note": "종가 82,400 / 60MA 50,213",
+                "note": "종가 222,000 / 60MA 111,942",
                 "evalStatus": "met"
               },
               {
                 "code": "G4",
-                "status": "✅",
-                "note": "최근 5거래일 최저 -11.3% (필요 -3% 이하 급락 1회 이상)",
-                "evalStatus": "met"
+                "status": "⛔",
+                "note": "최근 5거래일 최저 -2.9% (필요 -3% 이하 급락 1회 이상)",
+                "evalStatus": "not_met"
               },
               {
                 "code": "G5-a",
@@ -7020,29 +7933,24 @@ window.JONGGA_DATA = {
               {
                 "code": "Q1",
                 "status": "⛔",
-                "note": "20MA 이격 +37.1% (≤+22%) · RSI14 74 (≤72) · 20MA 과이격(반등 소진), RSI 과매수",
+                "note": "20MA 이격 +40.5% (≤+22%) · RSI14 77 (≤72) · 20MA 과이격(반등 소진), RSI 과매수",
                 "evalStatus": "not_met"
               }
             ],
             "matchedRules": [
               {
                 "code": "S1",
-                "note": "외인 -76,967→12,900 / 기관 3,432→181,418 · 순매수 전환",
+                "note": "외인 -27,555→86,731 / 기관 1,362→-12,260 · 순매수 전환",
                 "evalStatus": "met"
               },
               {
                 "code": "P1",
-                "note": "종가 82,400 / 20MA 60,098 (137.1% · 필요 ≥ 98%) · 20MA 근접 회복",
+                "note": "종가 222,000 / 20MA 158,060 (140.5% · 필요 ≥ 98%) · 20MA 근접 회복",
                 "evalStatus": "met"
               },
               {
                 "code": "P2",
-                "note": "당일 레인지 상단 85% (필요 ≥ 50%)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "C1",
-                "note": "당일 거래량 / 5일 평균 502% (필요 ≥ 200%) · 투매 클라이맥스",
+                "note": "당일 레인지 상단 80% (필요 ≥ 50%)",
                 "evalStatus": "met"
               }
             ],
@@ -7053,26 +7961,31 @@ window.JONGGA_DATA = {
                 "evalStatus": "manual_required"
               },
               {
+                "code": "C1",
+                "note": "당일 거래량 / 5일 평균 54% (필요 ≥ 200%)",
+                "evalStatus": "not_met"
+              },
+              {
                 "code": "C2",
                 "note": "호가잔량 비율 미입력 (토스 호가창 수동 입력)",
                 "evalStatus": "manual_required"
               },
               {
                 "code": "C3",
-                "note": "직전 30분봉 종가 83300, 전봉 종가 83700 미달",
+                "note": "직전 30분봉 종가 221500, 전봉 종가 223500 미달",
                 "evalStatus": "not_met"
               }
             ],
-            "currentPrice": 82400,
-            "previousClose": 66900,
-            "dailyChange": 15500,
-            "dailyChangePct": 23.17,
+            "currentPrice": 222000,
+            "previousClose": 213500,
+            "dailyChange": 8500,
+            "dailyChangePct": 3.98,
             "dailyDirection": "up",
-            "entryPriceText": "82,400원 (당일 종가 기준)",
-            "entryPrice": 82400,
+            "entryPriceText": "222,000원 (당일 종가 기준)",
+            "entryPrice": 222000,
             "entryMeta": "당일 종가 기준",
-            "marketCapTrillion": 2.6662,
-            "marketCapRank": 148,
+            "marketCapTrillion": 2.4701,
+            "marketCapRank": 154,
             "marketCapUniverseCount": 2553,
             "keyPoint": "20일 고점 대비 -2.8% 조정 후 안정화 패턴 여부를 점검했습니다. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
             "notes": [
@@ -7087,10 +8000,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.avgStrength",
                   "label": "당일 평균 체결강도 (%)",
                   "sourceName": "토스증권 주문 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A437730/order",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A053800/order",
                   "copyHint": "체결강도 평균 값을 그대로 복사해 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 삼현 (437730) 주문 화면을 엽니다.",
+                    "토스증권에서 안랩 (053800) 주문 화면을 엽니다.",
                     "체결강도 영역의 당일 평균 값을 확인합니다.",
                     "예: 94.2 처럼 숫자만 붙여넣습니다."
                   ]
@@ -7099,10 +8012,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.lastHourAvgStrength",
                   "label": "마지막 1시간 평균 체결강도 (%)",
                   "sourceName": "토스증권 체결강도 분봉 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A437730/chart",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A053800/chart",
                   "copyHint": "마감 전 최근 1시간 평균 체결강도만 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 삼현 (437730) 차트 화면을 엽니다.",
+                    "토스증권에서 안랩 (053800) 차트 화면을 엽니다.",
                     "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
                     "예: 101.0 처럼 숫자만 붙여넣습니다."
                   ]
@@ -7111,10 +8024,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "orderbook.bidAskRatio",
                   "label": "매수/매도 호가잔량 비율",
                   "sourceName": "토스증권 호가창",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A437730/order",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A053800/order",
                   "copyHint": "매수 잔량 ÷ 매도 잔량 결과만 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 삼현 (437730) 호가창을 엽니다.",
+                    "토스증권에서 안랩 (053800) 호가창을 엽니다.",
                     "총 매수잔량과 총 매도잔량을 확인합니다.",
                     "매수잔량을 매도잔량으로 나눈 비율만 입력합니다. 예: 1.08"
                   ]
@@ -7140,10 +8053,10 @@ window.JONGGA_DATA = {
               "signal": false,
               "interval": "30m",
               "source": "yahoo_chart",
-              "note": "직전 30분봉 종가 83300, 전봉 종가 83700",
-              "latestOpen": 83300.0,
-              "latestClose": 83300.0,
-              "previousClose": 83700.0
+              "note": "직전 30분봉 종가 221500, 전봉 종가 223500",
+              "latestOpen": 224000.0,
+              "latestClose": 221500.0,
+              "previousClose": 223500.0
             },
             "toss": {},
             "orderbook": {},
@@ -7154,12 +8067,12 @@ window.JONGGA_DATA = {
               "strategyFit": "favorable",
               "scoreDelta": 1.0,
               "summary": "유리 (고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다)",
-              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다. VKOSPI 47.09, ATR10 11.42%, 일간 표준편차 7.85%, 당일 레인지 23.47%.",
+              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다. VKOSPI 49.49, ATR10 14.07%, 일간 표준편차 8.48%, 당일 레인지 12.88%.",
               "metrics": {
-                "atrPct10": 11.42,
-                "returnStd20": 7.85,
-                "todayRangePct": 23.47,
-                "vkospi": 47.09
+                "atrPct10": 14.07,
+                "returnStd20": 8.48,
+                "todayRangePct": 12.88,
+                "vkospi": 49.49
               },
               "strategyLabel": "낙주 매매"
             },
@@ -7167,41 +8080,41 @@ window.JONGGA_DATA = {
               {
                 "stage": "🌅 프리마켓",
                 "stageKey": "premarket",
-                "condition": "상단 매물대 1 도달",
+                "condition": "하락폭 33% 되돌림 도달",
                 "quantity": "55% 익절",
-                "targetYield": "+2.9%",
-                "targetPrice": "84,800원",
-                "historicalHitRate": 0.4375,
-                "recommended": false
+                "targetYield": "+1.0%",
+                "targetPrice": "224,145원",
+                "historicalHitRate": 0.6667,
+                "recommended": true
               },
               {
                 "stage": "🔔 장초반",
                 "stageKey": "openPhase",
                 "condition": "상단 매물대 1 도달",
                 "quantity": "45% 익절 (잔량 전량)",
-                "targetYield": "+2.9%",
-                "targetPrice": "84,800원",
-                "historicalHitRate": 0.3333,
-                "recommended": true
+                "targetYield": "+2.5%",
+                "targetPrice": "227,500원",
+                "historicalHitRate": 0.4167,
+                "recommended": false
               },
               {
                 "stage": "🛑 손절",
                 "stageKey": "stop",
-                "condition": "유효 하드 스톱 80,505원 종가 이탈",
+                "condition": "유효 하드 스톱 215,784원 종가 이탈",
                 "quantity": "전량",
-                "targetYield": "-2.3%",
-                "targetPrice": "80,505원"
+                "targetYield": "-2.8%",
+                "targetPrice": "215,784원"
               }
             ],
             "reversalStopPolicy": {
               "version": "reversal-stop-v1",
               "anchorSource": "entry_day_low",
-              "anchorLowPrice": 69100,
-              "fallbackStopPrice": 80505,
-              "effectiveHardStopPrice": 80505,
+              "anchorLowPrice": 200000,
+              "fallbackStopPrice": 215784,
+              "effectiveHardStopPrice": 215784,
               "stopExecutionMode": "close_only",
-              "hardStopRuleSummary": "진입 당일 저가 69,100원와 기존 % 손절 80,505원 중 더 높은 80,505원을 종가 손절가로 사용합니다.",
-              "reasonSummary": "반등 가정의 핵심 지지선은 진입 당일 저가 69,100원이며, 기존 % 손절 80,505원보다 느슨해지지 않게 80,505원으로 고정하고 종가 기준으로 확인합니다."
+              "hardStopRuleSummary": "진입 당일 저가 200,000원와 기존 % 손절 215,784원 중 더 높은 215,784원을 종가 손절가로 사용합니다.",
+              "reasonSummary": "반등 가정의 핵심 지지선은 진입 당일 저가 200,000원이며, 기존 % 손절 215,784원보다 느슨해지지 않게 215,784원으로 고정하고 종가 기준으로 확인합니다."
             },
             "reversalLiveExitPolicy": {
               "version": "reversal-live-exit-v1",
@@ -7212,13 +8125,13 @@ window.JONGGA_DATA = {
               "timeStopRuleSummary": "09:15까지 세션 고점이 +1.0% 미만이고 시가/진입가도 회복하지 못하면 조건형 시간손절을 실행합니다.",
               "breakevenRuleSummary": "+3.0% 이상 반등이 나온 뒤 본전까지 밀리면 기술적 반등 실패로 보고 잔량 전량 정리합니다."
             },
-            "rr": "1 : 1.3",
+            "rr": "1 : 0.6",
             "source": "jongga-live",
             "recommendedEntryBand": {
-              "low": 81370,
-              "high": 82194,
-              "anchor": 82400,
-              "label": "81,370~82,194원 (종가 ±, 분할매수)"
+              "low": 218670,
+              "high": 220890,
+              "anchor": 222000,
+              "label": "218,670~220,890원 (종가 ±, 분할매수)"
             },
             "reversalTakeProfitProfiles": [
               {
@@ -7227,21 +8140,21 @@ window.JONGGA_DATA = {
                 "recommended": false,
                 "selectionBasis": "market_stock_heuristic",
                 "reasonSummary": "하락폭 33%·50% 되돌림과 최근 고점 재도전까지 열어둔 공격형입니다.",
-                "recentHighPrice": 84800,
-                "retrace33Price": 83192,
-                "retrace50Price": 83600,
-                "nearestResistancePrice": 84800,
+                "recentHighPrice": 228500,
+                "retrace33Price": 224145,
+                "retrace50Price": 225250,
+                "nearestResistancePrice": 227500,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "상단 매물대 1 도달",
+                    "condition": "하락폭 33% 되돌림 도달",
                     "quantity": "55% 익절",
-                    "targetYield": "+2.9%",
-                    "targetPrice": "84,800원",
-                    "historicalHitRate": 0.4375,
-                    "recommended": false
+                    "targetYield": "+1.0%",
+                    "targetPrice": "224,145원",
+                    "historicalHitRate": 0.6667,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
@@ -7249,36 +8162,36 @@ window.JONGGA_DATA = {
                     "condition": "최근 고점 도달",
                     "quantity": "30% 익절",
                     "targetYield": "+2.9%",
-                    "targetPrice": "84,800원",
-                    "historicalHitRate": 0.3333,
-                    "recommended": true
+                    "targetPrice": "228,500원",
+                    "historicalHitRate": 0.4167,
+                    "recommended": false
                   },
                   {
                     "stage": "📈 장중 1차",
                     "stageKey": "intraday1",
                     "condition": "최근 고점 재도전",
                     "quantity": "15% 익절 (잔량 전량)",
-                    "targetYield": "+3.5%",
-                    "targetPrice": "85,284원",
+                    "targetYield": "+3.0%",
+                    "targetPrice": "228,660원",
                     "historicalHitRate": 0.3968,
                     "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 80,505원 종가 이탈",
+                    "condition": "유효 하드 스톱 215,784원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "80,505원"
+                    "targetYield": "-2.8%",
+                    "targetPrice": "215,784원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "openPhase",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 48건)",
-                  "hitRate": 0.3333,
-                  "ev": 0.285,
-                  "sampleCount": 48
+                  "reason": "EV=순수익 argmax (과거 12건)",
+                  "hitRate": 0.6667,
+                  "ev": 1.578,
+                  "sampleCount": 12
                 }
               },
               {
@@ -7287,48 +8200,48 @@ window.JONGGA_DATA = {
                 "recommended": false,
                 "selectionBasis": "market_stock_heuristic",
                 "reasonSummary": "하락폭 33%·50% 수학적 반등 구간을 우선 추적하는 중립형입니다.",
-                "recentHighPrice": 84800,
-                "retrace33Price": 83192,
-                "retrace50Price": 83600,
-                "nearestResistancePrice": 84800,
+                "recentHighPrice": 228500,
+                "retrace33Price": 224145,
+                "retrace50Price": 225250,
+                "nearestResistancePrice": 227500,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "상단 매물대 1 도달",
+                    "condition": "하락폭 33% 되돌림 도달",
                     "quantity": "55% 익절",
-                    "targetYield": "+2.9%",
-                    "targetPrice": "84,800원",
-                    "historicalHitRate": 0.4375,
-                    "recommended": false
+                    "targetYield": "+1.0%",
+                    "targetPrice": "224,145원",
+                    "historicalHitRate": 0.6667,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
+                    "condition": "+2.0% 도달",
                     "quantity": "45% 익절 (잔량 전량)",
-                    "targetYield": "+2.9%",
-                    "targetPrice": "84,800원",
-                    "historicalHitRate": 0.3333,
-                    "recommended": true
+                    "targetYield": "+2.0%",
+                    "targetPrice": "226,440원",
+                    "historicalHitRate": 0.4167,
+                    "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 80,505원 종가 이탈",
+                    "condition": "유효 하드 스톱 215,784원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "80,505원"
+                    "targetYield": "-2.8%",
+                    "targetPrice": "215,784원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "openPhase",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 48건)",
-                  "hitRate": 0.3333,
-                  "ev": 0.285,
-                  "sampleCount": 48
+                  "reason": "EV=순수익 argmax (과거 12건)",
+                  "hitRate": 0.6667,
+                  "ev": 1.578,
+                  "sampleCount": 12
                 }
               },
               {
@@ -7336,49 +8249,49 @@ window.JONGGA_DATA = {
                 "label": "보수형",
                 "recommended": true,
                 "selectionBasis": "historical_profile_ev",
-                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 48건)",
-                "recentHighPrice": 84800,
-                "retrace33Price": 83192,
-                "retrace50Price": 83600,
-                "nearestResistancePrice": 84800,
+                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 9건)",
+                "recentHighPrice": 228500,
+                "retrace33Price": 224145,
+                "retrace50Price": 225250,
+                "nearestResistancePrice": 227500,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "상단 매물대 1 도달",
+                    "condition": "하락폭 33% 되돌림 도달",
                     "quantity": "55% 익절",
-                    "targetYield": "+2.9%",
-                    "targetPrice": "84,800원",
-                    "historicalHitRate": 0.4375,
-                    "recommended": false
+                    "targetYield": "+1.0%",
+                    "targetPrice": "224,145원",
+                    "historicalHitRate": 0.6667,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
                     "condition": "상단 매물대 1 도달",
                     "quantity": "45% 익절 (잔량 전량)",
-                    "targetYield": "+2.9%",
-                    "targetPrice": "84,800원",
-                    "historicalHitRate": 0.3333,
-                    "recommended": true
+                    "targetYield": "+2.5%",
+                    "targetPrice": "227,500원",
+                    "historicalHitRate": 0.4167,
+                    "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 80,505원 종가 이탈",
+                    "condition": "유효 하드 스톱 215,784원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "80,505원"
+                    "targetYield": "-2.8%",
+                    "targetPrice": "215,784원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "openPhase",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 48건)",
-                  "hitRate": 0.3333,
-                  "ev": 0.285,
-                  "sampleCount": 48
+                  "reason": "EV=순수익 argmax (과거 12건)",
+                  "hitRate": 0.6667,
+                  "ev": 1.578,
+                  "sampleCount": 12
                 }
               }
             ],
@@ -7386,17 +8299,17 @@ window.JONGGA_DATA = {
               "profileKey": "conservative",
               "label": "보수형",
               "selectionBasis": "historical_profile_ev",
-              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 48건)",
-              "sampleCount": 48,
-              "ev": -0.672
+              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 9건)",
+              "sampleCount": 9,
+              "ev": -1.55
             },
             "recommendedStage": {
-              "stageKey": "openPhase",
+              "stageKey": "premarket",
               "evBasis": "historical:netStageReturn",
-              "reason": "EV=순수익 argmax (과거 48건)",
-              "hitRate": 0.3333,
-              "ev": 0.285,
-              "sampleCount": 48
+              "reason": "EV=순수익 argmax (과거 12건)",
+              "hitRate": 0.6667,
+              "ev": 1.578,
+              "sampleCount": 12
             },
             "mixedExitPolicy": {
               "version": "mixed-exit-v1-balanced",
@@ -7426,58 +8339,59 @@ window.JONGGA_DATA = {
             "entryBlockers": [
               "핵심 Gate 미충족: F2",
               "핵심 Gate 미충족: G2",
+              "핵심 Gate 미충족: G4",
               "핵심 Gate 미충족: Q1",
               "매매금지"
             ],
             "setupQuality": "setup_weak",
-            "statusReasonShort": "F2 미충족: 시총 2.7조 (필요 ≥ 5조) · 외 2건",
-            "statusReason": "F2 미충족: 시총 2.7조 (필요 ≥ 5조) / G2 미충족: 20일 고점 대비 -2.8% (필요 -5%~-25%) / Q1 미충족: 20MA 이격 +37.1% (≤+22%) · RSI14 74 (≤72) · 20MA 과이격(반등 소진), RSI 과매수",
+            "statusReasonShort": "F2 미충족: 시총 2.5조 (필요 ≥ 5조) · 외 3건",
+            "statusReason": "F2 미충족: 시총 2.5조 (필요 ≥ 5조) / G2 미충족: 20일 고점 대비 -2.8% (필요 -5%~-25%) / G4 미충족: 최근 5거래일 최저 -2.9% (필요 -3% 이하 급락 1회 이상) / 외 1건",
             "stockIndicators": {
               "snapshot": {
-                "currentPrice": 82400.0,
-                "vs52wHighPct": 96.4871194379391,
-                "vs52wLowPct": 218.14671814671814,
-                "dropFrom52wHighPct": 3.51288056206089,
-                "ma20GapPct": 37.11052872415658,
-                "rsi14": 73.96063399513315,
-                "volumeRatio20d": 490.7617742573043,
-                "rs20Pct": 90.08073817762399,
-                "tradingValueRank": 19.0,
-                "marketCapRank": 148.0,
-                "marketCapTrillion": 2.6662,
-                "per": 0.0,
-                "pbr": 22.72,
-                "cnsPer": -131.21,
-                "foreignRate": 2.94,
-                "supplyTrendScore": 2.0
+                "currentPrice": 222000.0,
+                "vs52wHighPct": 97.15536105032822,
+                "vs52wLowPct": 337.00787401574803,
+                "dropFrom52wHighPct": 2.8446389496717726,
+                "ma20GapPct": 40.45299253448057,
+                "rsi14": 76.77030591768576,
+                "volumeRatio20d": 60.69955631648788,
+                "rs20Pct": 99.2818671454219,
+                "tradingValueRank": 36.0,
+                "marketCapRank": 154.0,
+                "marketCapTrillion": 2.4701,
+                "per": 55.18,
+                "pbr": 5.22,
+                "cnsPer": 0.0,
+                "foreignRate": 29.9,
+                "supplyTrendScore": 0.0
               },
-              "evaluatedAt": "2026-12-10T17:33:42+09:00",
+              "evaluatedAt": "2026-12-11T15:04:07+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1730",
-            "analysisSessionLabel": "5시반 분석"
+            "analysisSession": "1500",
+            "analysisSessionLabel": "3시 분석"
           },
           {
-            "rank": 2,
-            "name": "한라캐스트",
-            "code": "125490",
-            "strictScore": 6.3,
-            "signalScore": 6.3,
-            "score": 6.3,
+            "rank": 3,
+            "name": "한국피아이엠",
+            "code": "448900",
+            "strictScore": 4.4,
+            "signalScore": 4.4,
+            "score": 4.4,
             "scoreMax": 10.0,
             "effectiveScoreMax": 7.0,
-            "gradeScore": 9.0,
-            "grade": "S",
+            "gradeScore": 6.3,
+            "grade": "B",
             "overnightGapPenalty": 0.0,
             "scoreBreakdown": [
               {
                 "code": "S1",
-                "strictPoints": 2.0,
-                "signalPoints": 2.0,
+                "strictPoints": 0.0,
+                "signalPoints": 0.0,
                 "maxPoints": 2.0,
-                "evalStatus": "met",
-                "note": "외인 -66,609→25,512 / 기관 -169,628→27,685 · 순매수 전환"
+                "evalStatus": "not_met",
+                "note": "외인 2,026→-18,554 / 기관 6,370→-37,218 · 순매수 전환 없음"
               },
               {
                 "code": "S2",
@@ -7493,7 +8407,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.5,
                 "maxPoints": 1.5,
                 "evalStatus": "met",
-                "note": "종가 14,870 / 20MA 11,569 (128.5% · 필요 ≥ 98%) · 20MA 근접 회복"
+                "note": "종가 83,800 / 20MA 54,722 (153.1% · 필요 ≥ 98%) · 20MA 근접 회복"
               },
               {
                 "code": "P2",
@@ -7501,7 +8415,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.5,
                 "maxPoints": 1.5,
                 "evalStatus": "met",
-                "note": "당일 레인지 상단 92% (필요 ≥ 50%)"
+                "note": "당일 레인지 상단 67% (필요 ≥ 50%)"
               },
               {
                 "code": "C1",
@@ -7509,7 +8423,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 1.0,
                 "maxPoints": 1.0,
                 "evalStatus": "met",
-                "note": "당일 거래량 / 5일 평균 865% (필요 ≥ 200%) · 투매 클라이맥스"
+                "note": "당일 거래량 / 5일 평균 422% (필요 ≥ 200%) · 투매 클라이맥스"
               },
               {
                 "code": "C2",
@@ -7525,7 +8439,7 @@ window.JONGGA_DATA = {
                 "signalPoints": 0.0,
                 "maxPoints": 1.0,
                 "evalStatus": "not_met",
-                "note": "직전 30분봉 종가 14500, 전봉 종가 14530 미달"
+                "note": "직전 30분봉 종가 85000, 전봉 종가 86000 미달"
               },
               {
                 "code": "V1",
@@ -7543,7 +8457,7 @@ window.JONGGA_DATA = {
               {
                 "code": "F1",
                 "status": "✅",
-                "note": "당일 거래대금 순위 35위 (필요 ≤ 100위)",
+                "note": "당일 거래대금 순위 30위 (필요 ≤ 100위)",
                 "evalStatus": "met"
               },
               {
@@ -7555,592 +8469,13 @@ window.JONGGA_DATA = {
               {
                 "code": "F3",
                 "status": "✅",
-                "note": "KIND 최근공시 2026-11-25까지 위험 공시 없음",
-                "evalStatus": "met"
-              },
-              {
-                "code": "F4",
-                "status": "✅",
-                "note": "최근 5거래일(2026-11-30~) 동일 종목 반등 진입 이력 없음 · 자동 확인",
-                "evalStatus": "met"
-              }
-            ],
-            "gates": [
-              {
-                "code": "G1",
-                "status": "✅",
-                "note": "1개월 수익률 +62.7% (필요 ≥ +15%)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "G2",
-                "status": "⛔",
-                "note": "20일 고점 대비 -1.3% (필요 -5%~-25%)",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "G3",
-                "status": "✅",
-                "note": "종가 14,870 / 60MA 11,008",
-                "evalStatus": "met"
-              },
-              {
-                "code": "G4",
-                "status": "✅",
-                "note": "최근 5거래일 최저 -11.5% (필요 -3% 이하 급락 1회 이상)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "G5-a",
-                "status": "✅",
-                "note": "양봉 안정화 캔들",
-                "evalStatus": "met"
-              },
-              {
-                "code": "Q1",
-                "status": "⛔",
-                "note": "20MA 이격 +28.5% (≤+22%) · RSI14 68 (≤72) · 20MA 과이격(반등 소진)",
-                "evalStatus": "not_met"
-              }
-            ],
-            "matchedRules": [
-              {
-                "code": "S1",
-                "note": "외인 -66,609→25,512 / 기관 -169,628→27,685 · 순매수 전환",
-                "evalStatus": "met"
-              },
-              {
-                "code": "P1",
-                "note": "종가 14,870 / 20MA 11,569 (128.5% · 필요 ≥ 98%) · 20MA 근접 회복",
-                "evalStatus": "met"
-              },
-              {
-                "code": "P2",
-                "note": "당일 레인지 상단 92% (필요 ≥ 50%)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "C1",
-                "note": "당일 거래량 / 5일 평균 865% (필요 ≥ 200%) · 투매 클라이맥스",
-                "evalStatus": "met"
-              }
-            ],
-            "unmatchedRules": [
-              {
-                "code": "S2",
-                "note": "토스 체결강도 데이터 없음 (수동 입력 필요)",
-                "evalStatus": "manual_required"
-              },
-              {
-                "code": "C2",
-                "note": "호가잔량 비율 미입력 (토스 호가창 수동 입력)",
-                "evalStatus": "manual_required"
-              },
-              {
-                "code": "C3",
-                "note": "직전 30분봉 종가 14500, 전봉 종가 14530 미달",
-                "evalStatus": "not_met"
-              }
-            ],
-            "currentPrice": 14870,
-            "previousClose": 12200,
-            "dailyChange": 2670,
-            "dailyChangePct": 21.89,
-            "dailyDirection": "up",
-            "entryPriceText": "14,870원 (당일 종가 기준)",
-            "entryPrice": 14870,
-            "entryMeta": "당일 종가 기준",
-            "marketCapTrillion": 0.5428,
-            "marketCapRank": 428,
-            "marketCapUniverseCount": 2553,
-            "keyPoint": "20일 고점 대비 -1.3% 조정 후 안정화 패턴 여부를 점검했습니다. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
-            "notes": [
-              "토스 체결강도 미반영",
-              "마지막 1시간 체결강도 미반영",
-              "호가잔량 미반영"
-            ],
-            "manualInput": {
-              "required": true,
-              "fields": [
-                {
-                  "fieldKey": "toss.avgStrength",
-                  "label": "당일 평균 체결강도 (%)",
-                  "sourceName": "토스증권 주문 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A125490/order",
-                  "copyHint": "체결강도 평균 값을 그대로 복사해 붙여넣습니다.",
-                  "instructions": [
-                    "토스증권에서 한라캐스트 (125490) 주문 화면을 엽니다.",
-                    "체결강도 영역의 당일 평균 값을 확인합니다.",
-                    "예: 94.2 처럼 숫자만 붙여넣습니다."
-                  ]
-                },
-                {
-                  "fieldKey": "toss.lastHourAvgStrength",
-                  "label": "마지막 1시간 평균 체결강도 (%)",
-                  "sourceName": "토스증권 체결강도 분봉 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A125490/chart",
-                  "copyHint": "마감 전 최근 1시간 평균 체결강도만 붙여넣습니다.",
-                  "instructions": [
-                    "토스증권에서 한라캐스트 (125490) 차트 화면을 엽니다.",
-                    "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
-                    "예: 101.0 처럼 숫자만 붙여넣습니다."
-                  ]
-                },
-                {
-                  "fieldKey": "orderbook.bidAskRatio",
-                  "label": "매수/매도 호가잔량 비율",
-                  "sourceName": "토스증권 호가창",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A125490/order",
-                  "copyHint": "매수 잔량 ÷ 매도 잔량 결과만 붙여넣습니다.",
-                  "instructions": [
-                    "토스증권에서 한라캐스트 (125490) 호가창을 엽니다.",
-                    "총 매수잔량과 총 매도잔량을 확인합니다.",
-                    "매수잔량을 매도잔량으로 나눈 비율만 입력합니다. 예: 1.08"
-                  ]
-                }
-              ],
-              "missingFieldCodes": [
-                "toss.avgStrength",
-                "toss.lastHourAvgStrength",
-                "orderbook.bidAskRatio"
-              ],
-              "summary": "수동 입력이 필요한 필드만 남겨둔 항목입니다.",
-              "source": "browser_manual_override"
-            },
-            "eventFilter": {
-              "blocked": false,
-              "earningsDays": null,
-              "corporateActionDays": null,
-              "note": "KIND 최근공시 2026-11-25까지 위험 공시 없음",
-              "source": "kind_playwright_recent_disclosure"
-            },
-            "intraday30m": {
-              "available": true,
-              "signal": false,
-              "interval": "30m",
-              "source": "yahoo_chart",
-              "note": "직전 30분봉 종가 14500, 전봉 종가 14530",
-              "latestOpen": 14500.0,
-              "latestClose": 14500.0,
-              "previousClose": 14530.0
-            },
-            "toss": {},
-            "orderbook": {},
-            "volatilityContext": {
-              "marketState": "volatile",
-              "stockState": "volatile",
-              "blendedState": "volatile",
-              "strategyFit": "favorable",
-              "scoreDelta": 1.0,
-              "summary": "유리 (고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다)",
-              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다. VKOSPI 47.09, ATR10 9.62%, 일간 표준편차 7.50%, 당일 레인지 20.57%.",
-              "metrics": {
-                "atrPct10": 9.62,
-                "returnStd20": 7.5,
-                "todayRangePct": 20.57,
-                "vkospi": 47.09
-              },
-              "strategyLabel": "낙주 매매"
-            },
-            "tradePlanRows": [
-              {
-                "stage": "🌅 프리마켓",
-                "stageKey": "premarket",
-                "condition": "+3% 조기 반등 도달",
-                "quantity": "55% 익절",
-                "targetYield": "+3.0%",
-                "targetPrice": "15,316원",
-                "historicalHitRate": 0.4375,
-                "recommended": false
-              },
-              {
-                "stage": "🔔 장초반",
-                "stageKey": "openPhase",
-                "condition": "+5% 조기 회수 도달",
-                "quantity": "45% 익절 (잔량 전량)",
-                "targetYield": "+5.0%",
-                "targetPrice": "15,614원",
-                "historicalHitRate": 0.3333,
-                "recommended": true
-              },
-              {
-                "stage": "🛑 손절",
-                "stageKey": "stop",
-                "condition": "유효 하드 스톱 14,528원 종가 이탈",
-                "quantity": "전량",
-                "targetYield": "-2.3%",
-                "targetPrice": "14,528원"
-              }
-            ],
-            "reversalStopPolicy": {
-              "version": "reversal-stop-v1",
-              "anchorSource": "entry_day_low",
-              "anchorLowPrice": 12550,
-              "fallbackStopPrice": 14528,
-              "effectiveHardStopPrice": 14528,
-              "stopExecutionMode": "close_only",
-              "hardStopRuleSummary": "진입 당일 저가 12,550원와 기존 % 손절 14,528원 중 더 높은 14,528원을 종가 손절가로 사용합니다.",
-              "reasonSummary": "반등 가정의 핵심 지지선은 진입 당일 저가 12,550원이며, 기존 % 손절 14,528원보다 느슨해지지 않게 14,528원으로 고정하고 종가 기준으로 확인합니다."
-            },
-            "reversalLiveExitPolicy": {
-              "version": "reversal-live-exit-v1",
-              "timeStopCutoff": "09:15",
-              "timeStopMinBouncePct": 1.0,
-              "breakevenActivationPct": 3.0,
-              "earlySpikeWindowEnd": "09:10",
-              "timeStopRuleSummary": "09:15까지 세션 고점이 +1.0% 미만이고 시가/진입가도 회복하지 못하면 조건형 시간손절을 실행합니다.",
-              "breakevenRuleSummary": "+3.0% 이상 반등이 나온 뒤 본전까지 밀리면 기술적 반등 실패로 보고 잔량 전량 정리합니다."
-            },
-            "rr": "1 : 1.7",
-            "source": "jongga-live",
-            "recommendedEntryBand": {
-              "low": 14684,
-              "high": 14833,
-              "anchor": 14870,
-              "label": "14,684~14,833원 (종가 ±, 분할매수)"
-            },
-            "reversalTakeProfitProfiles": [
-              {
-                "profileKey": "aggressive",
-                "label": "공격형",
-                "recommended": false,
-                "selectionBasis": "market_stock_heuristic",
-                "reasonSummary": "하락폭 33%·50% 되돌림과 최근 고점 재도전까지 열어둔 공격형입니다.",
-                "recentHighPrice": 15060,
-                "retrace33Price": 14933,
-                "retrace50Price": 14965,
-                "nearestResistancePrice": 15060,
-                "secondaryResistancePrice": null,
-                "tradePlanRows": [
-                  {
-                    "stage": "🌅 프리마켓",
-                    "stageKey": "premarket",
-                    "condition": "+1.3% 도달",
-                    "quantity": "55% 익절",
-                    "targetYield": "+1.3%",
-                    "targetPrice": "15,063원",
-                    "historicalHitRate": 0.4375,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "🔔 장초반",
-                    "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
-                    "quantity": "30% 익절",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "15,242원",
-                    "historicalHitRate": 0.3333,
-                    "recommended": true
-                  },
-                  {
-                    "stage": "📈 장중 1차",
-                    "stageKey": "intraday1",
-                    "condition": "최근 고점 재도전",
-                    "quantity": "15% 익절 (잔량 전량)",
-                    "targetYield": "+3.5%",
-                    "targetPrice": "15,390원",
-                    "historicalHitRate": 0.3968,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "🛑 손절",
-                    "stageKey": "stop",
-                    "condition": "유효 하드 스톱 14,528원 종가 이탈",
-                    "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "14,528원"
-                  }
-                ],
-                "recommendedStage": {
-                  "stageKey": "openPhase",
-                  "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 48건)",
-                  "hitRate": 0.3333,
-                  "ev": 0.285,
-                  "sampleCount": 48
-                }
-              },
-              {
-                "profileKey": "balanced",
-                "label": "중립형",
-                "recommended": false,
-                "selectionBasis": "market_stock_heuristic",
-                "reasonSummary": "하락폭 33%·50% 수학적 반등 구간을 우선 추적하는 중립형입니다.",
-                "recentHighPrice": 15060,
-                "retrace33Price": 14933,
-                "retrace50Price": 14965,
-                "nearestResistancePrice": 15060,
-                "secondaryResistancePrice": null,
-                "tradePlanRows": [
-                  {
-                    "stage": "🌅 프리마켓",
-                    "stageKey": "premarket",
-                    "condition": "+1.3% 도달",
-                    "quantity": "55% 익절",
-                    "targetYield": "+1.3%",
-                    "targetPrice": "15,063원",
-                    "historicalHitRate": 0.4375,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "🔔 장초반",
-                    "stageKey": "openPhase",
-                    "condition": "+2.5% 도달",
-                    "quantity": "45% 익절 (잔량 전량)",
-                    "targetYield": "+2.5%",
-                    "targetPrice": "15,242원",
-                    "historicalHitRate": 0.3333,
-                    "recommended": true
-                  },
-                  {
-                    "stage": "🛑 손절",
-                    "stageKey": "stop",
-                    "condition": "유효 하드 스톱 14,528원 종가 이탈",
-                    "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "14,528원"
-                  }
-                ],
-                "recommendedStage": {
-                  "stageKey": "openPhase",
-                  "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 48건)",
-                  "hitRate": 0.3333,
-                  "ev": 0.285,
-                  "sampleCount": 48
-                }
-              },
-              {
-                "profileKey": "conservative",
-                "label": "보수형",
-                "recommended": true,
-                "selectionBasis": "historical_profile_ev",
-                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 48건)",
-                "recentHighPrice": 15060,
-                "retrace33Price": 14933,
-                "retrace50Price": 14965,
-                "nearestResistancePrice": 15060,
-                "secondaryResistancePrice": null,
-                "tradePlanRows": [
-                  {
-                    "stage": "🌅 프리마켓",
-                    "stageKey": "premarket",
-                    "condition": "+3% 조기 반등 도달",
-                    "quantity": "55% 익절",
-                    "targetYield": "+3.0%",
-                    "targetPrice": "15,316원",
-                    "historicalHitRate": 0.4375,
-                    "recommended": false
-                  },
-                  {
-                    "stage": "🔔 장초반",
-                    "stageKey": "openPhase",
-                    "condition": "+5% 조기 회수 도달",
-                    "quantity": "45% 익절 (잔량 전량)",
-                    "targetYield": "+5.0%",
-                    "targetPrice": "15,614원",
-                    "historicalHitRate": 0.3333,
-                    "recommended": true
-                  },
-                  {
-                    "stage": "🛑 손절",
-                    "stageKey": "stop",
-                    "condition": "유효 하드 스톱 14,528원 종가 이탈",
-                    "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "14,528원"
-                  }
-                ],
-                "recommendedStage": {
-                  "stageKey": "openPhase",
-                  "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 48건)",
-                  "hitRate": 0.3333,
-                  "ev": 0.285,
-                  "sampleCount": 48
-                }
-              }
-            ],
-            "recommendedTakeProfitProfile": {
-              "profileKey": "conservative",
-              "label": "보수형",
-              "selectionBasis": "historical_profile_ev",
-              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 48건)",
-              "sampleCount": 48,
-              "ev": -0.672
-            },
-            "recommendedStage": {
-              "stageKey": "openPhase",
-              "evBasis": "historical:netStageReturn",
-              "reason": "EV=순수익 argmax (과거 48건)",
-              "hitRate": 0.3333,
-              "ev": 0.285,
-              "sampleCount": 48
-            },
-            "mixedExitPolicy": {
-              "version": "mixed-exit-v1-balanced",
-              "policyKey": "observe-reversal",
-              "label": "관찰 전용",
-              "active": false,
-              "priority": null,
-              "strategyCase": "",
-              "recommendationCase": "",
-              "stopPct": null,
-              "stopExecution": "close",
-              "stopCondition": "",
-              "stopTiming": "자동 진입 제외",
-              "takeProfitStages": [],
-              "positionWeightHint": "observe",
-              "positionWeightMultiplier": 0.0,
-              "intradayRiskRule": {
-                "active": false
-              },
-              "volatilityOverlay": {
-                "active": false
-              },
-              "reason": "매매금지 또는 시장 차단 상태라 혼합 전략도 관찰 전용으로 둡니다."
-            },
-            "entryEligible": false,
-            "entryWatch": false,
-            "entryBlockers": [
-              "핵심 Gate 미충족: F2",
-              "핵심 Gate 미충족: G2",
-              "핵심 Gate 미충족: Q1",
-              "매매금지"
-            ],
-            "setupQuality": "setup_weak",
-            "statusReasonShort": "F2 미충족: 시총 0.5조 (필요 ≥ 5조) · 외 2건",
-            "statusReason": "F2 미충족: 시총 0.5조 (필요 ≥ 5조) / G2 미충족: 20일 고점 대비 -1.3% (필요 -5%~-25%) / Q1 미충족: 20MA 이격 +28.5% (≤+22%) · RSI14 68 (≤72) · 20MA 과이격(반등 소진)",
-            "stockIndicators": {
-              "snapshot": {
-                "currentPrice": 14870.0,
-                "vs52wHighPct": 58.658777120315584,
-                "vs52wLowPct": 145.3795379537954,
-                "dropFrom52wHighPct": 41.341222879684416,
-                "ma20GapPct": 28.533148932492004,
-                "rsi14": 67.62085877899723,
-                "volumeRatio20d": 776.9734403545624,
-                "rs20Pct": 53.93374741200828,
-                "tradingValueRank": 35.0,
-                "marketCapRank": 428.0,
-                "marketCapTrillion": 0.5428,
-                "per": 232.34,
-                "pbr": 5.1,
-                "cnsPer": 99.8,
-                "foreignRate": 2.45,
-                "supplyTrendScore": 0.0
-              },
-              "evaluatedAt": "2026-12-10T17:33:42+09:00",
-              "source": "jongga_analysis"
-            },
-            "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1730",
-            "analysisSessionLabel": "5시반 분석"
-          },
-          {
-            "rank": 3,
-            "name": "지니언스",
-            "code": "263860",
-            "strictScore": 5.4,
-            "signalScore": 5.4,
-            "score": 5.4,
-            "scoreMax": 10.0,
-            "effectiveScoreMax": 7.0,
-            "gradeScore": 7.7,
-            "grade": "A",
-            "overnightGapPenalty": 0.0,
-            "scoreBreakdown": [
-              {
-                "code": "S1",
-                "strictPoints": 2.0,
-                "signalPoints": 2.0,
-                "maxPoints": 2.0,
-                "evalStatus": "met",
-                "note": "외인 -239,725→137,338 / 기관 21,674→5,376 · 순매수 전환"
-              },
-              {
-                "code": "S2",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
-                "maxPoints": 2.0,
-                "evalStatus": "manual_required",
-                "note": "토스 체결강도 데이터 없음 (수동 입력 필요)"
-              },
-              {
-                "code": "P1",
-                "strictPoints": 1.5,
-                "signalPoints": 1.5,
-                "maxPoints": 1.5,
-                "evalStatus": "met",
-                "note": "종가 72,500 / 20MA 46,675 (155.3% · 필요 ≥ 98%) · 20MA 근접 회복"
-              },
-              {
-                "code": "P2",
-                "strictPoints": 1.5,
-                "signalPoints": 1.5,
-                "maxPoints": 1.5,
-                "evalStatus": "met",
-                "note": "당일 레인지 상단 68% (필요 ≥ 50%)"
-              },
-              {
-                "code": "C1",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
-                "maxPoints": 1.0,
-                "evalStatus": "not_met",
-                "note": "당일 거래량 / 5일 평균 115% (필요 ≥ 200%)"
-              },
-              {
-                "code": "C2",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
-                "maxPoints": 1.0,
-                "evalStatus": "manual_required",
-                "note": "호가잔량 비율 미입력 (토스 호가창 수동 입력)"
-              },
-              {
-                "code": "C3",
-                "strictPoints": 0.0,
-                "signalPoints": 0.0,
-                "maxPoints": 1.0,
-                "evalStatus": "not_met",
-                "note": "직전 30분봉 종가 72100, 전봉 종가 71800 미달"
-              },
-              {
-                "code": "V1",
-                "strictPoints": 1.0,
-                "signalPoints": 1.0,
-                "maxPoints": 1.0,
-                "evalStatus": "met",
-                "note": "유리 (고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다)"
-              }
-            ],
-            "scoreScope": "reversal",
-            "statusLabel": "매매금지",
-            "strategy": "reversal",
-            "filters": [
-              {
-                "code": "F1",
-                "status": "✅",
-                "note": "당일 거래대금 순위 17위 (필요 ≤ 100위)",
-                "evalStatus": "met"
-              },
-              {
-                "code": "F2",
-                "status": "⛔",
-                "note": "시총 0.7조 (필요 ≥ 5조)",
-                "evalStatus": "not_met"
-              },
-              {
-                "code": "F3",
-                "status": "✅",
                 "note": "KIND 최근공시 2026-12-07까지 위험 공시 없음",
                 "evalStatus": "manual_required"
               },
               {
                 "code": "F4",
                 "status": "✅",
-                "note": "최근 5거래일(2026-11-30~) 동일 종목 반등 진입 이력 없음 · 자동 확인",
+                "note": "최근 5거래일(2026-12-01~) 동일 종목 반등 진입 이력 없음 · 자동 확인",
                 "evalStatus": "met"
               }
             ],
@@ -8148,26 +8483,26 @@ window.JONGGA_DATA = {
               {
                 "code": "G1",
                 "status": "✅",
-                "note": "1개월 수익률 +181.0% (필요 ≥ +15%)",
+                "note": "1개월 수익률 +118.8% (필요 ≥ +15%)",
                 "evalStatus": "met"
               },
               {
                 "code": "G2",
                 "status": "✅",
-                "note": "20일 고점 대비 -5.4% (필요 -5%~-25%)",
+                "note": "20일 고점 대비 -8.9% (필요 -5%~-25%)",
                 "evalStatus": "met"
               },
               {
                 "code": "G3",
                 "status": "✅",
-                "note": "종가 72,500 / 60MA 30,385",
+                "note": "종가 83,800 / 60MA 49,672",
                 "evalStatus": "met"
               },
               {
                 "code": "G4",
-                "status": "✅",
-                "note": "최근 5거래일 최저 -4.5% (필요 -3% 이하 급락 1회 이상)",
-                "evalStatus": "met"
+                "status": "⛔",
+                "note": "최근 5거래일 최저 +1.8% (필요 -3% 이하 급락 1회 이상)",
+                "evalStatus": "not_met"
               },
               {
                 "code": "G5-a",
@@ -8178,37 +8513,37 @@ window.JONGGA_DATA = {
               {
                 "code": "Q1",
                 "status": "⛔",
-                "note": "20MA 이격 +55.3% (≤+22%) · RSI14 80 (≤72) · 20MA 과이격(반등 소진), RSI 과매수",
+                "note": "20MA 이격 +53.1% (≤+22%) · RSI14 77 (≤72) · 20MA 과이격(반등 소진), RSI 과매수",
                 "evalStatus": "not_met"
               }
             ],
             "matchedRules": [
               {
-                "code": "S1",
-                "note": "외인 -239,725→137,338 / 기관 21,674→5,376 · 순매수 전환",
-                "evalStatus": "met"
-              },
-              {
                 "code": "P1",
-                "note": "종가 72,500 / 20MA 46,675 (155.3% · 필요 ≥ 98%) · 20MA 근접 회복",
+                "note": "종가 83,800 / 20MA 54,722 (153.1% · 필요 ≥ 98%) · 20MA 근접 회복",
                 "evalStatus": "met"
               },
               {
                 "code": "P2",
-                "note": "당일 레인지 상단 68% (필요 ≥ 50%)",
+                "note": "당일 레인지 상단 67% (필요 ≥ 50%)",
+                "evalStatus": "met"
+              },
+              {
+                "code": "C1",
+                "note": "당일 거래량 / 5일 평균 422% (필요 ≥ 200%) · 투매 클라이맥스",
                 "evalStatus": "met"
               }
             ],
             "unmatchedRules": [
               {
+                "code": "S1",
+                "note": "외인 2,026→-18,554 / 기관 6,370→-37,218 · 순매수 전환 없음",
+                "evalStatus": "not_met"
+              },
+              {
                 "code": "S2",
                 "note": "토스 체결강도 데이터 없음 (수동 입력 필요)",
                 "evalStatus": "manual_required"
-              },
-              {
-                "code": "C1",
-                "note": "당일 거래량 / 5일 평균 115% (필요 ≥ 200%)",
-                "evalStatus": "not_met"
               },
               {
                 "code": "C2",
@@ -8217,22 +8552,22 @@ window.JONGGA_DATA = {
               },
               {
                 "code": "C3",
-                "note": "직전 30분봉 종가 72100, 전봉 종가 71800 미달",
+                "note": "직전 30분봉 종가 85000, 전봉 종가 86000 미달",
                 "evalStatus": "not_met"
               }
             ],
-            "currentPrice": 72500,
-            "previousClose": 66000,
-            "dailyChange": 6500,
-            "dailyChangePct": 9.85,
+            "currentPrice": 83800,
+            "previousClose": 69800,
+            "dailyChange": 14000,
+            "dailyChangePct": 20.06,
             "dailyDirection": "up",
-            "entryPriceText": "72,500원 (당일 종가 기준)",
-            "entryPrice": 72500,
+            "entryPriceText": "83,800원 (당일 종가 기준)",
+            "entryPrice": 83800,
             "entryMeta": "당일 종가 기준",
-            "marketCapTrillion": 0.6583,
-            "marketCapRank": 380,
+            "marketCapTrillion": 0.509,
+            "marketCapRank": 442,
             "marketCapUniverseCount": 2553,
-            "keyPoint": "20일 고점 대비 -5.4% 조정 후 안정화 패턴 여부를 점검했습니다. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
+            "keyPoint": "20일 고점 대비 -8.9% 조정 후 안정화 패턴 여부를 점검했습니다. 고변동성 장세라 현재 전략이 상대적으로 유리합니다.",
             "notes": [
               "토스 체결강도 미반영",
               "마지막 1시간 체결강도 미반영",
@@ -8245,10 +8580,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.avgStrength",
                   "label": "당일 평균 체결강도 (%)",
                   "sourceName": "토스증권 주문 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A263860/order",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A448900/order",
                   "copyHint": "체결강도 평균 값을 그대로 복사해 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 지니언스 (263860) 주문 화면을 엽니다.",
+                    "토스증권에서 한국피아이엠 (448900) 주문 화면을 엽니다.",
                     "체결강도 영역의 당일 평균 값을 확인합니다.",
                     "예: 94.2 처럼 숫자만 붙여넣습니다."
                   ]
@@ -8257,10 +8592,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "toss.lastHourAvgStrength",
                   "label": "마지막 1시간 평균 체결강도 (%)",
                   "sourceName": "토스증권 체결강도 분봉 화면",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A263860/chart",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A448900/chart",
                   "copyHint": "마감 전 최근 1시간 평균 체결강도만 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 지니언스 (263860) 차트 화면을 엽니다.",
+                    "토스증권에서 한국피아이엠 (448900) 차트 화면을 엽니다.",
                     "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
                     "예: 101.0 처럼 숫자만 붙여넣습니다."
                   ]
@@ -8269,10 +8604,10 @@ window.JONGGA_DATA = {
                   "fieldKey": "orderbook.bidAskRatio",
                   "label": "매수/매도 호가잔량 비율",
                   "sourceName": "토스증권 호가창",
-                  "sourceUrl": "https://www.tossinvest.com/stocks/A263860/order",
+                  "sourceUrl": "https://www.tossinvest.com/stocks/A448900/order",
                   "copyHint": "매수 잔량 ÷ 매도 잔량 결과만 붙여넣습니다.",
                   "instructions": [
-                    "토스증권에서 지니언스 (263860) 호가창을 엽니다.",
+                    "토스증권에서 한국피아이엠 (448900) 호가창을 엽니다.",
                     "총 매수잔량과 총 매도잔량을 확인합니다.",
                     "매수잔량을 매도잔량으로 나눈 비율만 입력합니다. 예: 1.08"
                   ]
@@ -8298,10 +8633,10 @@ window.JONGGA_DATA = {
               "signal": false,
               "interval": "30m",
               "source": "yahoo_chart",
-              "note": "직전 30분봉 종가 72100, 전봉 종가 71800",
-              "latestOpen": 72100.0,
-              "latestClose": 72100.0,
-              "previousClose": 71800.0
+              "note": "직전 30분봉 종가 85000, 전봉 종가 86000",
+              "latestOpen": 85900.0,
+              "latestClose": 85000.0,
+              "previousClose": 86000.0
             },
             "toss": {},
             "orderbook": {},
@@ -8312,12 +8647,12 @@ window.JONGGA_DATA = {
               "strategyFit": "favorable",
               "scoreDelta": 1.0,
               "summary": "유리 (고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다)",
-              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다. VKOSPI 47.09, ATR10 16.01%, 일간 표준편차 9.38%, 당일 레인지 19.55%.",
+              "reason": "시장 고변동성 / 종목 고변동성 → 혼합 고변동성. 고변동성 장세에서는 낙주 매매 기회가 늘어 유리합니다. VKOSPI 49.49, ATR10 12.63%, 일간 표준편차 8.70%, 당일 레인지 35.10%.",
               "metrics": {
-                "atrPct10": 16.01,
-                "returnStd20": 9.38,
-                "todayRangePct": 19.55,
-                "vkospi": 47.09
+                "atrPct10": 12.63,
+                "returnStd20": 8.7,
+                "todayRangePct": 35.1,
+                "vkospi": 49.49
               },
               "strategyLabel": "낙주 매매"
             },
@@ -8325,41 +8660,41 @@ window.JONGGA_DATA = {
               {
                 "stage": "🌅 프리마켓",
                 "stageKey": "premarket",
-                "condition": "하락폭 33% 되돌림 도달",
+                "condition": "+3% 조기 반등 도달",
                 "quantity": "55% 익절",
-                "targetYield": "+1.9%",
-                "targetPrice": "73,853원",
-                "historicalHitRate": 0.4375,
-                "recommended": false
+                "targetYield": "+3.0%",
+                "targetPrice": "86,314원",
+                "historicalHitRate": 0.6667,
+                "recommended": true
               },
               {
                 "stage": "🔔 장초반",
                 "stageKey": "openPhase",
                 "condition": "하락폭 50% 되돌림 도달",
                 "quantity": "45% 익절 (잔량 전량)",
-                "targetYield": "+2.8%",
-                "targetPrice": "74,550원",
-                "historicalHitRate": 0.3333,
-                "recommended": true
+                "targetYield": "+4.9%",
+                "targetPrice": "87,900원",
+                "historicalHitRate": 0.4167,
+                "recommended": false
               },
               {
                 "stage": "🛑 손절",
                 "stageKey": "stop",
-                "condition": "유효 하드 스톱 70,832원 종가 이탈",
+                "condition": "유효 하드 스톱 81,454원 종가 이탈",
                 "quantity": "전량",
-                "targetYield": "-2.3%",
-                "targetPrice": "70,832원"
+                "targetYield": "-2.8%",
+                "targetPrice": "81,454원"
               }
             ],
             "reversalStopPolicy": {
               "version": "reversal-stop-v1",
               "anchorSource": "entry_day_low",
-              "anchorLowPrice": 63700,
-              "fallbackStopPrice": 70832,
-              "effectiveHardStopPrice": 70832,
+              "anchorLowPrice": 67500,
+              "fallbackStopPrice": 81454,
+              "effectiveHardStopPrice": 81454,
               "stopExecutionMode": "close_only",
-              "hardStopRuleSummary": "진입 당일 저가 63,700원와 기존 % 손절 70,832원 중 더 높은 70,832원을 종가 손절가로 사용합니다.",
-              "reasonSummary": "반등 가정의 핵심 지지선은 진입 당일 저가 63,700원이며, 기존 % 손절 70,832원보다 느슨해지지 않게 70,832원으로 고정하고 종가 기준으로 확인합니다."
+              "hardStopRuleSummary": "진입 당일 저가 67,500원와 기존 % 손절 81,454원 중 더 높은 81,454원을 종가 손절가로 사용합니다.",
+              "reasonSummary": "반등 가정의 핵심 지지선은 진입 당일 저가 67,500원이며, 기존 % 손절 81,454원보다 느슨해지지 않게 81,454원으로 고정하고 종가 기준으로 확인합니다."
             },
             "reversalLiveExitPolicy": {
               "version": "reversal-live-exit-v1",
@@ -8370,13 +8705,13 @@ window.JONGGA_DATA = {
               "timeStopRuleSummary": "09:15까지 세션 고점이 +1.0% 미만이고 시가/진입가도 회복하지 못하면 조건형 시간손절을 실행합니다.",
               "breakevenRuleSummary": "+3.0% 이상 반등이 나온 뒤 본전까지 밀리면 기술적 반등 실패로 보고 잔량 전량 정리합니다."
             },
-            "rr": "1 : 1.0",
+            "rr": "1 : 1.4",
             "source": "jongga-live",
             "recommendedEntryBand": {
-              "low": 71594,
-              "high": 72319,
-              "anchor": 72500,
-              "label": "71,594~72,319원 (종가 ±, 분할매수)"
+              "low": 82543,
+              "high": 83381,
+              "anchor": 83800,
+              "label": "82,543~83,381원 (종가 ±, 분할매수)"
             },
             "reversalTakeProfitProfiles": [
               {
@@ -8385,10 +8720,10 @@ window.JONGGA_DATA = {
                 "recommended": false,
                 "selectionBasis": "market_stock_heuristic",
                 "reasonSummary": "하락폭 33%·50% 되돌림과 최근 고점 재도전까지 열어둔 공격형입니다.",
-                "recentHighPrice": 76600,
-                "retrace33Price": 73853,
-                "retrace50Price": 74550,
-                "nearestResistancePrice": 76600,
+                "recentHighPrice": 92000,
+                "retrace33Price": 86506,
+                "retrace50Price": 87900,
+                "nearestResistancePrice": 92000,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
@@ -8396,47 +8731,47 @@ window.JONGGA_DATA = {
                     "stageKey": "premarket",
                     "condition": "하락폭 33% 되돌림 도달",
                     "quantity": "55% 익절",
-                    "targetYield": "+1.9%",
-                    "targetPrice": "73,853원",
-                    "historicalHitRate": 0.4375,
-                    "recommended": false
+                    "targetYield": "+3.2%",
+                    "targetPrice": "86,506원",
+                    "historicalHitRate": 0.6667,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
                     "condition": "하락폭 50% 되돌림 도달",
                     "quantity": "30% 익절",
-                    "targetYield": "+2.8%",
-                    "targetPrice": "74,550원",
-                    "historicalHitRate": 0.3333,
-                    "recommended": true
+                    "targetYield": "+4.9%",
+                    "targetPrice": "87,900원",
+                    "historicalHitRate": 0.4167,
+                    "recommended": false
                   },
                   {
                     "stage": "📈 장중 1차",
                     "stageKey": "intraday1",
                     "condition": "최근 고점 재도전",
                     "quantity": "15% 익절 (잔량 전량)",
-                    "targetYield": "+5.7%",
-                    "targetPrice": "76,600원",
+                    "targetYield": "+9.8%",
+                    "targetPrice": "92,000원",
                     "historicalHitRate": 0.3968,
                     "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 70,832원 종가 이탈",
+                    "condition": "유효 하드 스톱 81,454원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "70,832원"
+                    "targetYield": "-2.8%",
+                    "targetPrice": "81,454원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "openPhase",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 48건)",
-                  "hitRate": 0.3333,
-                  "ev": 0.285,
-                  "sampleCount": 48
+                  "reason": "EV=순수익 argmax (과거 12건)",
+                  "hitRate": 0.6667,
+                  "ev": 1.578,
+                  "sampleCount": 12
                 }
               },
               {
@@ -8445,10 +8780,10 @@ window.JONGGA_DATA = {
                 "recommended": false,
                 "selectionBasis": "market_stock_heuristic",
                 "reasonSummary": "하락폭 33%·50% 수학적 반등 구간을 우선 추적하는 중립형입니다.",
-                "recentHighPrice": 76600,
-                "retrace33Price": 73853,
-                "retrace50Price": 74550,
-                "nearestResistancePrice": 76600,
+                "recentHighPrice": 92000,
+                "retrace33Price": 86506,
+                "retrace50Price": 87900,
+                "nearestResistancePrice": 92000,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
@@ -8456,37 +8791,37 @@ window.JONGGA_DATA = {
                     "stageKey": "premarket",
                     "condition": "하락폭 33% 되돌림 도달",
                     "quantity": "55% 익절",
-                    "targetYield": "+1.9%",
-                    "targetPrice": "73,853원",
-                    "historicalHitRate": 0.4375,
-                    "recommended": false
+                    "targetYield": "+3.2%",
+                    "targetPrice": "86,506원",
+                    "historicalHitRate": 0.6667,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
                     "condition": "하락폭 50% 되돌림 도달",
                     "quantity": "45% 익절 (잔량 전량)",
-                    "targetYield": "+2.8%",
-                    "targetPrice": "74,550원",
-                    "historicalHitRate": 0.3333,
-                    "recommended": true
+                    "targetYield": "+4.9%",
+                    "targetPrice": "87,900원",
+                    "historicalHitRate": 0.4167,
+                    "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 70,832원 종가 이탈",
+                    "condition": "유효 하드 스톱 81,454원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "70,832원"
+                    "targetYield": "-2.8%",
+                    "targetPrice": "81,454원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "openPhase",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 48건)",
-                  "hitRate": 0.3333,
-                  "ev": 0.285,
-                  "sampleCount": 48
+                  "reason": "EV=순수익 argmax (과거 12건)",
+                  "hitRate": 0.6667,
+                  "ev": 1.578,
+                  "sampleCount": 12
                 }
               },
               {
@@ -8494,49 +8829,49 @@ window.JONGGA_DATA = {
                 "label": "보수형",
                 "recommended": true,
                 "selectionBasis": "historical_profile_ev",
-                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 48건)",
-                "recentHighPrice": 76600,
-                "retrace33Price": 73853,
-                "retrace50Price": 74550,
-                "nearestResistancePrice": 76600,
+                "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 9건)",
+                "recentHighPrice": 92000,
+                "retrace33Price": 86506,
+                "retrace50Price": 87900,
+                "nearestResistancePrice": 92000,
                 "secondaryResistancePrice": null,
                 "tradePlanRows": [
                   {
                     "stage": "🌅 프리마켓",
                     "stageKey": "premarket",
-                    "condition": "하락폭 33% 되돌림 도달",
+                    "condition": "+3% 조기 반등 도달",
                     "quantity": "55% 익절",
-                    "targetYield": "+1.9%",
-                    "targetPrice": "73,853원",
-                    "historicalHitRate": 0.4375,
-                    "recommended": false
+                    "targetYield": "+3.0%",
+                    "targetPrice": "86,314원",
+                    "historicalHitRate": 0.6667,
+                    "recommended": true
                   },
                   {
                     "stage": "🔔 장초반",
                     "stageKey": "openPhase",
                     "condition": "하락폭 50% 되돌림 도달",
                     "quantity": "45% 익절 (잔량 전량)",
-                    "targetYield": "+2.8%",
-                    "targetPrice": "74,550원",
-                    "historicalHitRate": 0.3333,
-                    "recommended": true
+                    "targetYield": "+4.9%",
+                    "targetPrice": "87,900원",
+                    "historicalHitRate": 0.4167,
+                    "recommended": false
                   },
                   {
                     "stage": "🛑 손절",
                     "stageKey": "stop",
-                    "condition": "유효 하드 스톱 70,832원 종가 이탈",
+                    "condition": "유효 하드 스톱 81,454원 종가 이탈",
                     "quantity": "전량",
-                    "targetYield": "-2.3%",
-                    "targetPrice": "70,832원"
+                    "targetYield": "-2.8%",
+                    "targetPrice": "81,454원"
                   }
                 ],
                 "recommendedStage": {
-                  "stageKey": "openPhase",
+                  "stageKey": "premarket",
                   "evBasis": "historical:netStageReturn",
-                  "reason": "EV=순수익 argmax (과거 48건)",
-                  "hitRate": 0.3333,
-                  "ev": 0.285,
-                  "sampleCount": 48
+                  "reason": "EV=순수익 argmax (과거 12건)",
+                  "hitRate": 0.6667,
+                  "ev": 1.578,
+                  "sampleCount": 12
                 }
               }
             ],
@@ -8544,17 +8879,17 @@ window.JONGGA_DATA = {
               "profileKey": "conservative",
               "label": "보수형",
               "selectionBasis": "historical_profile_ev",
-              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 48건)",
-              "sampleCount": 48,
-              "ev": -0.672
+              "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 9건)",
+              "sampleCount": 9,
+              "ev": -1.55
             },
             "recommendedStage": {
-              "stageKey": "openPhase",
+              "stageKey": "premarket",
               "evBasis": "historical:netStageReturn",
-              "reason": "EV=순수익 argmax (과거 48건)",
-              "hitRate": 0.3333,
-              "ev": 0.285,
-              "sampleCount": 48
+              "reason": "EV=순수익 argmax (과거 12건)",
+              "hitRate": 0.6667,
+              "ev": 1.578,
+              "sampleCount": 12
             },
             "mixedExitPolicy": {
               "version": "mixed-exit-v1-balanced",
@@ -8583,37 +8918,38 @@ window.JONGGA_DATA = {
             "entryWatch": false,
             "entryBlockers": [
               "핵심 Gate 미충족: F2",
+              "핵심 Gate 미충족: G4",
               "핵심 Gate 미충족: Q1",
               "매매금지"
             ],
             "setupQuality": "setup_weak",
-            "statusReasonShort": "F2 미충족: 시총 0.7조 (필요 ≥ 5조) · 외 1건",
-            "statusReason": "F2 미충족: 시총 0.7조 (필요 ≥ 5조) / Q1 미충족: 20MA 이격 +55.3% (≤+22%) · RSI14 80 (≤72) · 20MA 과이격(반등 소진), RSI 과매수",
+            "statusReasonShort": "F2 미충족: 시총 0.5조 (필요 ≥ 5조) · 외 2건",
+            "statusReason": "F2 미충족: 시총 0.5조 (필요 ≥ 5조) / G4 미충족: 최근 5거래일 최저 +1.8% (필요 -3% 이하 급락 1회 이상) / Q1 미충족: 20MA 이격 +53.1% (≤+22%) · RSI14 77 (≤72) · 20MA 과이격(반등 소진), RSI 과매수",
             "stockIndicators": {
               "snapshot": {
-                "currentPrice": 72500.0,
-                "vs52wHighPct": 94.64751958224544,
-                "vs52wLowPct": 559.0909090909091,
-                "dropFrom52wHighPct": 5.352480417754569,
-                "ma20GapPct": 55.329405463310124,
-                "rsi14": 80.19705437852524,
-                "volumeRatio20d": 135.18902453122485,
-                "rs20Pct": 117.7177177177177,
-                "tradingValueRank": 17.0,
-                "marketCapRank": 380.0,
-                "marketCapTrillion": 0.6583,
-                "per": 54.92,
-                "pbr": 9.34,
+                "currentPrice": 83800.0,
+                "vs52wHighPct": 46.97309417040359,
+                "vs52wLowPct": 157.05521472392638,
+                "dropFrom52wHighPct": 53.026905829596416,
+                "ma20GapPct": 53.13627849604824,
+                "rsi14": 76.79172045547682,
+                "volumeRatio20d": 776.5365190469026,
+                "rs20Pct": 92.64367816091954,
+                "tradingValueRank": 30.0,
+                "marketCapRank": 442.0,
+                "marketCapTrillion": 0.509,
+                "per": 0.0,
+                "pbr": 9.2,
                 "cnsPer": 0.0,
-                "foreignRate": 10.07,
-                "supplyTrendScore": 2.0
+                "foreignRate": 3.04,
+                "supplyTrendScore": 0.0
               },
-              "evaluatedAt": "2026-12-10T17:33:42+09:00",
+              "evaluatedAt": "2026-12-11T15:04:07+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1730",
-            "analysisSessionLabel": "5시반 분석"
+            "analysisSession": "1500",
+            "analysisSessionLabel": "3시 분석"
           }
         ],
         "swing": []
@@ -8628,13 +8964,13 @@ window.JONGGA_DATA = {
       }
     }
   ],
-  "analysisDate": "2026-12-10",
+  "analysisDate": "2026-12-11",
   "pointInTime": true,
   "pointInTimeStatus": "confirmed",
-  "analysisSession": "1730",
-  "analysisSessionLabel": "5시반 분석",
+  "analysisSession": "1500",
+  "analysisSessionLabel": "3시 분석",
   "sessionSources": [
-    "1730"
+    "1500"
   ],
   "rescoreMeta": {
     "rescoredRules": {
@@ -8650,9 +8986,8 @@ window.JONGGA_DATA = {
     },
     "shortBalanceCodes": [
       "018260",
-      "036930",
-      "055550",
-      "402340"
+      "064400",
+      "108490"
     ],
     "changedEntries": [
       {
@@ -8667,28 +9002,28 @@ window.JONGGA_DATA = {
           "grade"
         ],
         "before": {
-          "strictScore": 10.1,
-          "signalScore": 10.1,
-          "score": 10.1,
+          "strictScore": 8.6,
+          "signalScore": 8.6,
+          "score": 8.6,
           "scoreMax": 13.0,
           "effectiveScoreMax": 12.5,
-          "gradeScore": 8.1,
-          "grade": "A"
+          "gradeScore": 6.9,
+          "grade": "B"
         },
         "after": {
-          "strictScore": 11.4,
-          "signalScore": 11.4,
-          "score": 11.4,
+          "strictScore": 9.9,
+          "signalScore": 9.9,
+          "score": 9.9,
           "scoreMax": 13.0,
           "effectiveScoreMax": 12.5,
-          "gradeScore": 9.1,
-          "grade": "S"
+          "gradeScore": 7.9,
+          "grade": "A"
         }
       },
       {
-        "strategy": "accumulation",
-        "code": "402340",
-        "name": "SK스퀘어",
+        "strategy": "pullback",
+        "code": "108490",
+        "name": "로보티즈",
         "changedFields": [
           "strictScore",
           "signalScore",
@@ -8696,28 +9031,28 @@ window.JONGGA_DATA = {
           "gradeScore"
         ],
         "before": {
-          "strictScore": 6.6,
-          "signalScore": 6.6,
-          "score": 6.6,
-          "scoreMax": 14.0,
-          "effectiveScoreMax": 12.0,
-          "gradeScore": 5.5,
+          "strictScore": 7.1,
+          "signalScore": 7.1,
+          "score": 7.1,
+          "scoreMax": 13.0,
+          "effectiveScoreMax": 12.5,
+          "gradeScore": 5.7,
           "grade": "B"
         },
         "after": {
-          "strictScore": 7.3,
-          "signalScore": 7.3,
-          "score": 7.3,
-          "scoreMax": 14.0,
-          "effectiveScoreMax": 12.0,
-          "gradeScore": 6.1,
+          "strictScore": 8.5,
+          "signalScore": 8.5,
+          "score": 8.5,
+          "scoreMax": 13.0,
+          "effectiveScoreMax": 12.5,
+          "gradeScore": 6.8,
           "grade": "B"
         }
       },
       {
         "strategy": "accumulation",
-        "code": "036930",
-        "name": "주성엔지니어링",
+        "code": "064400",
+        "name": "LG씨엔에스",
         "changedFields": [
           "strictScore",
           "signalScore",
@@ -8726,28 +9061,28 @@ window.JONGGA_DATA = {
           "grade"
         ],
         "before": {
-          "strictScore": 6.4,
-          "signalScore": 6.4,
-          "score": 6.4,
+          "strictScore": 7.9,
+          "signalScore": 7.9,
+          "score": 7.9,
           "scoreMax": 14.0,
           "effectiveScoreMax": 12.0,
-          "gradeScore": 5.3,
-          "grade": "C"
+          "gradeScore": 6.6,
+          "grade": "B"
         },
         "after": {
-          "strictScore": 7.3,
-          "signalScore": 7.3,
-          "score": 7.3,
+          "strictScore": 8.7,
+          "signalScore": 8.7,
+          "score": 8.7,
           "scoreMax": 14.0,
           "effectiveScoreMax": 12.0,
-          "gradeScore": 6.1,
-          "grade": "B"
+          "gradeScore": 7.2,
+          "grade": "A"
         }
       }
     ],
     "providerHealth": {
       "krx_pykrx_short_balance": {
-        "ok": 4
+        "ok": 3
       }
     },
     "sourcePointInTimeStatus": "confirmed"
