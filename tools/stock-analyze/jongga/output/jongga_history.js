@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-11T06:05:08+00:00",
+    "generatedAt": "2026-12-11T08:35:03+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 12,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -28,7 +28,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.9,
         "statusLabel": "진입 가능(B·조건부)",
         "entryEligible": true,
-        "currentPrice": 279000
+        "currentPrice": 274000
       },
       {
         "strategy": "pullback",
@@ -43,7 +43,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 6.8,
         "statusLabel": "진입 가능(B·조건부)",
         "entryEligible": true,
-        "currentPrice": 291000
+        "currentPrice": 289000
       },
       {
         "strategy": "accumulation",
@@ -58,7 +58,37 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.2,
         "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
         "entryEligible": false,
-        "currentPrice": 91400
+        "currentPrice": 90300
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "삼현",
+        "code": "437730",
+        "score": 7.9,
+        "signalScore": 7.9,
+        "strictScore": 7.9,
+        "scoreMax": 14.0,
+        "grade": "A",
+        "gradeScore": 7.2,
+        "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
+        "entryEligible": false,
+        "currentPrice": 81400
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "SK스퀘어",
+        "code": "402340",
+        "score": 6.6,
+        "signalScore": 6.6,
+        "strictScore": 6.6,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 5.5,
+        "statusLabel": "관심후보",
+        "entryEligible": false,
+        "currentPrice": 681000
       },
       {
         "strategy": "reversal",
@@ -74,6 +104,21 @@ window.JONGGA_HISTORY_INDEX = [
         "statusLabel": "매매금지",
         "entryEligible": false,
         "currentPrice": 91400
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "SK하이닉스",
+        "code": "000660",
+        "score": 4.0,
+        "signalScore": 4.0,
+        "strictScore": 4.0,
+        "scoreMax": 10.0,
+        "grade": "B",
+        "gradeScore": 5.7,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 1167000
       }
     ],
     "blacklist": [
@@ -82,18 +127,6 @@ window.JONGGA_HISTORY_INDEX = [
         "name": "한라캐스트",
         "reasons": [
           "투자 주의"
-        ],
-        "sources": [
-          "kind"
-        ],
-        "status": "confirmed"
-      },
-      {
-        "code": "437730",
-        "name": "삼현",
-        "reasons": [
-          "투자 주의",
-          "공매도 과열"
         ],
         "sources": [
           "kind"
