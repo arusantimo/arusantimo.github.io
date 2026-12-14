@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-14T06:05:41+00:00",
+    "generatedAt": "2026-12-14T08:34:54+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 12,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -28,22 +28,37 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.9,
         "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
         "entryEligible": false,
-        "currentPrice": 91600
+        "currentPrice": 92400
       },
       {
         "strategy": "pullback",
         "scoreScope": "pullback",
         "name": "셀트리온",
         "code": "068270",
+        "score": 9.9,
+        "signalScore": 9.9,
+        "strictScore": 9.9,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 7.9,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G4)",
+        "entryEligible": false,
+        "currentPrice": 225500
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "삼성에스디에스",
+        "code": "018260",
         "score": 9.2,
         "signalScore": 9.2,
         "strictScore": 9.2,
         "scoreMax": 13.0,
         "grade": "A",
         "gradeScore": 7.4,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G4)",
-        "entryEligible": false,
-        "currentPrice": 226000
+        "statusLabel": "진입 가능(B·조건부)",
+        "entryEligible": true,
+        "currentPrice": 276500
       },
       {
         "strategy": "accumulation",
@@ -58,7 +73,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 5.5,
         "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 687000
+        "currentPrice": 691000
       },
       {
         "strategy": "accumulation",
@@ -73,7 +88,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 4.3,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1)",
         "entryEligible": false,
-        "currentPrice": 1189000
+        "currentPrice": 1194000
       },
       {
         "strategy": "reversal",
@@ -88,16 +103,30 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.6,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 12550
+        "currentPrice": 12380
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "지니언스",
+        "code": "263860",
+        "score": 4.5,
+        "signalScore": 4.5,
+        "strictScore": 4.5,
+        "scoreMax": 10.0,
+        "grade": "B",
+        "gradeScore": 6.4,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 73700
       }
     ],
     "blacklist": [
       {
-        "code": "356680",
-        "name": "엑스게이트",
+        "code": "041460",
+        "name": "한국전자인증",
         "reasons": [
-          "투자 주의",
-          "공매도 과열"
+          "투자 주의"
         ],
         "sources": [
           "kind"
@@ -105,10 +134,11 @@ window.JONGGA_HISTORY_INDEX = [
         "status": "confirmed"
       },
       {
-        "code": "041460",
-        "name": "한국전자인증",
+        "code": "356680",
+        "name": "엑스게이트",
         "reasons": [
-          "투자 주의"
+          "투자 주의",
+          "공매도 과열"
         ],
         "sources": [
           "kind"
@@ -128,13 +158,15 @@ window.JONGGA_HISTORY_INDEX = [
         "status": "confirmed"
       },
       {
-        "code": "263860",
-        "name": "지니언스",
+        "code": "126640",
+        "name": "화신정공",
         "reasons": [
+          "공매도 과열",
           "투자 주의"
         ],
         "sources": [
-          "kind"
+          "kind",
+          "entry"
         ],
         "status": "confirmed"
       }
