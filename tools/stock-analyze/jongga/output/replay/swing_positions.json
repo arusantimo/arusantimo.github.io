@@ -24,30 +24,6 @@
     "sourceEntryKey": "20261207|stable|accumulation|006400"
   },
   {
-    "runId": "replay-20261209-060537-07e09f86",
-    "entryDate": "2026-12-08",
-    "code": "005930",
-    "name": "삼성전자",
-    "strategy": "accumulation",
-    "entryPrice": 186886.7,
-    "swingTargetPrice": 207237.0,
-    "stopPrice": 179232.0,
-    "qtyPct": 100.0,
-    "sourceEntryKey": "20261208|stable|accumulation|005930"
-  },
-  {
-    "runId": "replay-20261209-060537-07e09f86",
-    "entryDate": "2026-12-08",
-    "code": "036930",
-    "name": "주성엔지니어링",
-    "strategy": "accumulation",
-    "entryPrice": 153253.1,
-    "swingTargetPrice": 169941.0,
-    "stopPrice": 146976.0,
-    "qtyPct": 80.0,
-    "sourceEntryKey": "20261208|stable|accumulation|036930"
-  },
-  {
     "runId": "replay-20261211-060522-7d7e7b4f",
     "entryDate": "2026-12-09",
     "code": "018260",
@@ -94,5 +70,29 @@
     "stopPrice": 267500.0,
     "qtyPct": 35.0,
     "sourceEntryKey": "20261209|stable|breakout|018260"
+  },
+  {
+    "runId": "replay-20261214-060551-67aae1a0",
+    "entryDate": "2026-12-11",
+    "code": "402340",
+    "name": "SK스퀘어",
+    "strategy": "accumulation",
+    "entryPrice": 681681.0,
+    "swingTargetPrice": 755910.0,
+    "stopPrice": 653760.0,
+    "qtyPct": 60.0,
+    "sourceEntryKey": "20261211|stable|accumulation|402340"
+  },
+  {
+    "runId": "replay-20261214-060551-67aae1a0",
+    "entryDate": "2026-12-11",
+    "code": "437730",
+    "name": "삼현",
+    "strategy": "accumulation",
+    "entryPrice": 81481.4,
+    "swingTargetPrice": 90354.0,
+    "stopPrice": 78144.0,
+    "qtyPct": 100.0,
+    "sourceEntryKey": "20261211|stable|accumulation|437730"
   }
 ]
