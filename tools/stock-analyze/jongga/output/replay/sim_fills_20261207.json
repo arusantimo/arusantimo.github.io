@@ -922,5 +922,26 @@
     "barLow": 10310.0,
     "barClose": 11030.0,
     "fillRule": "stop_touch"
+  },
+  {
+    "orderId": "20261207|stable|accumulation|006400-swing_touch",
+    "sourceEntryKey": "20261207|stable|accumulation|006400",
+    "strategy": "accumulation",
+    "code": "006400",
+    "name": "삼성SDI",
+    "side": "SELL",
+    "stageKey": "swing",
+    "reason": "스윙 목표가 도달",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-14T15:00:00+09:00",
+    "fillPrice": 492840.0,
+    "filledQuantityPct": 35.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-14T15:00:00+09:00",
+    "barOpen": 461000.0,
+    "barHigh": 493000.0,
+    "barLow": 459000.0,
+    "barClose": 483000.0,
+    "fillRule": "swing_touch"
   }
 ]

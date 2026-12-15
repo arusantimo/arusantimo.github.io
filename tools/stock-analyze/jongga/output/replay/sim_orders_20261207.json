@@ -1678,5 +1678,25 @@
     "finalStatus": "filled",
     "activeFrom": "2026-12-08T15:00:00+09:00",
     "activeUntil": "2026-12-08T15:00:00+09:00"
+  },
+  {
+    "orderId": "20261207|stable|accumulation|006400-swing_touch",
+    "runId": "replay-20261208-060509-37e3e67b",
+    "date": "2026-12-07",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "006400",
+    "name": "삼성SDI",
+    "side": "SELL",
+    "orderType": "LIMIT",
+    "requestedAt": "2026-12-14T15:00:00+09:00",
+    "requestedPrice": 492840.0,
+    "quantityPct": 35.0,
+    "reason": "스윙 목표가 도달",
+    "sourceEntryKey": "20261207|stable|accumulation|006400",
+    "stageKey": "swing",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-14T15:00:00+09:00",
+    "activeUntil": "2026-12-14T15:00:00+09:00"
   }
 ]
