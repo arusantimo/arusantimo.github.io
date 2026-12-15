@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-15T06:05:18+00:00",
+    "generatedAt": "2026-12-15T08:35:17+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 12,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -28,7 +28,22 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.6,
         "statusLabel": "매매금지(핵심 Gate 미충족: G0, G4)",
         "entryEligible": false,
-        "currentPrice": 214500
+        "currentPrice": 215000
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "삼성SDI",
+        "code": "006400",
+        "score": 9.2,
+        "signalScore": 9.2,
+        "strictScore": 9.2,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 7.4,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G2, G3)",
+        "entryEligible": false,
+        "currentPrice": 476000
       },
       {
         "strategy": "pullback",
@@ -58,7 +73,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 6.9,
         "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 214500
+        "currentPrice": 215000
       },
       {
         "strategy": "accumulation",
@@ -73,7 +88,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 6.6,
         "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
         "entryEligible": false,
-        "currentPrice": 94000
+        "currentPrice": 93600
       },
       {
         "strategy": "accumulation",
@@ -88,13 +103,13 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 6.6,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1)",
         "entryEligible": false,
-        "currentPrice": 474500
+        "currentPrice": 476000
       },
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
-        "name": "LG씨엔에스",
-        "code": "064400",
+        "name": "안랩",
+        "code": "053800",
         "score": 6.3,
         "signalScore": 6.3,
         "strictScore": 6.3,
@@ -103,7 +118,37 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 9.0,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 94000
+        "currentPrice": 277500
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 5.4,
+        "signalScore": 5.4,
+        "strictScore": 5.4,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 7.7,
+        "statusLabel": "진입 가능",
+        "entryEligible": true,
+        "currentPrice": 93600
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "삼성전기",
+        "code": "009150",
+        "score": 5.4,
+        "signalScore": 5.4,
+        "strictScore": 5.4,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 7.7,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 909000
       }
     ],
     "blacklist": [
@@ -128,18 +173,6 @@ window.JONGGA_HISTORY_INDEX = [
         "sources": [
           "kind",
           "entry"
-        ],
-        "status": "confirmed"
-      },
-      {
-        "code": "053800",
-        "name": "안랩",
-        "reasons": [
-          "투자 주의",
-          "공매도 과열"
-        ],
-        "sources": [
-          "kind"
         ],
         "status": "confirmed"
       }

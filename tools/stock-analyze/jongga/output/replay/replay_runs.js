@@ -1,10 +1,9 @@
 window.JONGGA_REPLAY_RUNS = {
-  "generatedAt": "2026-12-15T06:05:39",
+  "generatedAt": "2026-12-15T08:35:34",
   "latestAttempt": {
-    "status": "complete",
-    "message": "",
-    "generatedAt": "2026-12-15T06:05:39",
-    "runId": "replay-20261215-060539-f273f93a",
+    "status": "skipped",
+    "message": "17:30 세션에서는 자동 replay를 생략합니다.",
+    "generatedAt": "2026-12-15T08:35:33",
     "variant": "stable",
     "thresholdProfile": "current"
   },
