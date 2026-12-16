@@ -481,5 +481,26 @@
     "barLow": 89300.0,
     "barClose": 91900.0,
     "fillRule": "third_day_cutoff_market"
+  },
+  {
+    "orderId": "20261211|stable|accumulation|402340-stop_touch",
+    "sourceEntryKey": "20261211|stable|accumulation|402340",
+    "strategy": "accumulation",
+    "code": "402340",
+    "name": "SK스퀘어",
+    "side": "SELL",
+    "stageKey": "stop",
+    "reason": "스윙 손절가 이탈",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-15T15:00:00+09:00",
+    "fillPrice": 653760.0,
+    "filledQuantityPct": 60.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-15T15:00:00+09:00",
+    "barOpen": 690000.0,
+    "barHigh": 690000.0,
+    "barLow": 648000.0,
+    "barClose": 673000.0,
+    "fillRule": "stop_touch"
   }
 ]

@@ -1,17 +1,5 @@
 [
   {
-    "runId": "replay-20261208-060509-37e3e67b",
-    "entryDate": "2026-12-07",
-    "code": "034730",
-    "name": "SK",
-    "strategy": "accumulation",
-    "entryPrice": 592592.0,
-    "swingTargetPrice": 657120.0,
-    "stopPrice": 569000.0,
-    "qtyPct": 60.0,
-    "sourceEntryKey": "20261207|stable|accumulation|034730"
-  },
-  {
     "runId": "replay-20261211-060522-7d7e7b4f",
     "entryDate": "2026-12-09",
     "code": "018260",
@@ -62,18 +50,6 @@
   {
     "runId": "replay-20261214-060551-67aae1a0",
     "entryDate": "2026-12-11",
-    "code": "402340",
-    "name": "SK스퀘어",
-    "strategy": "accumulation",
-    "entryPrice": 681681.0,
-    "swingTargetPrice": 755910.0,
-    "stopPrice": 653760.0,
-    "qtyPct": 60.0,
-    "sourceEntryKey": "20261211|stable|accumulation|402340"
-  },
-  {
-    "runId": "replay-20261214-060551-67aae1a0",
-    "entryDate": "2026-12-11",
     "code": "437730",
     "name": "삼현",
     "strategy": "accumulation",
@@ -84,15 +60,27 @@
     "sourceEntryKey": "20261211|stable|accumulation|437730"
   },
   {
-    "runId": "replay-20261215-060539-f273f93a",
-    "entryDate": "2026-12-14",
-    "code": "402340",
-    "name": "SK스퀘어",
+    "runId": "replay-20261216-060506-79e408d1",
+    "entryDate": "2026-12-15",
+    "code": "064400",
+    "name": "LG씨엔에스",
     "strategy": "accumulation",
-    "entryPrice": 691691.0,
-    "swingTargetPrice": 767010.0,
-    "stopPrice": 663360.0,
+    "entryPrice": 93693.6,
+    "swingTargetPrice": 103896.0,
+    "stopPrice": 91200.0,
     "qtyPct": 100.0,
-    "sourceEntryKey": "20261214|stable|accumulation|402340"
+    "sourceEntryKey": "20261215|stable|accumulation|064400"
+  },
+  {
+    "runId": "replay-20261216-060506-79e408d1",
+    "entryDate": "2026-12-15",
+    "code": "006400",
+    "name": "삼성SDI",
+    "strategy": "accumulation",
+    "entryPrice": 476476.0,
+    "swingTargetPrice": 528360.0,
+    "stopPrice": 461720.0,
+    "qtyPct": 80.0,
+    "sourceEntryKey": "20261215|stable|accumulation|006400"
   }
 ]

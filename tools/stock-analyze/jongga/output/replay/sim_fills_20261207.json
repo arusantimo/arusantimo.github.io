@@ -943,5 +943,26 @@
     "barLow": 459000.0,
     "barClose": 483000.0,
     "fillRule": "swing_touch"
+  },
+  {
+    "orderId": "20261207|stable|accumulation|034730-stop_touch",
+    "sourceEntryKey": "20261207|stable|accumulation|034730",
+    "strategy": "accumulation",
+    "code": "034730",
+    "name": "SK",
+    "side": "SELL",
+    "stageKey": "stop",
+    "reason": "스윙 손절가 이탈",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-15T15:00:00+09:00",
+    "fillPrice": 569000.0,
+    "filledQuantityPct": 60.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-15T15:00:00+09:00",
+    "barOpen": 582000.0,
+    "barHigh": 582000.0,
+    "barLow": 538000.0,
+    "barClose": 555000.0,
+    "fillRule": "stop_touch"
   }
 ]

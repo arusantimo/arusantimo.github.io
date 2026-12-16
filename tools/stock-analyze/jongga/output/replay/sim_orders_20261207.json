@@ -1698,5 +1698,25 @@
     "finalStatus": "filled",
     "activeFrom": "2026-12-14T15:00:00+09:00",
     "activeUntil": "2026-12-14T15:00:00+09:00"
+  },
+  {
+    "orderId": "20261207|stable|accumulation|034730-stop_touch",
+    "runId": "replay-20261208-060509-37e3e67b",
+    "date": "2026-12-07",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "034730",
+    "name": "SK",
+    "side": "SELL",
+    "orderType": "STOP",
+    "requestedAt": "2026-12-15T15:00:00+09:00",
+    "requestedPrice": 569000.0,
+    "quantityPct": 60.0,
+    "reason": "스윙 손절가 이탈",
+    "sourceEntryKey": "20261207|stable|accumulation|034730",
+    "stageKey": "stop",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-15T15:00:00+09:00",
+    "activeUntil": "2026-12-15T15:00:00+09:00"
   }
 ]

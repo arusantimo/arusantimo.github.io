@@ -1,5 +1,153 @@
 window.JONGGA_HISTORY_INDEX = [
   {
+    "date": "2026-12-16",
+    "variant": "stable",
+    "variantLabel": "현재 버전",
+    "jsFile": "jongga/output/202612/jongga_data_20261216.js",
+    "jsonFile": "jongga/output/202612/latest_20261216.json",
+    "inputArchiveFile": "jongga/output/archive/202612/inputs_20261216.json",
+    "inputArchiveVersion": "jongga_inputs.v1",
+    "payloadSourceMode": "live",
+    "rebuildable": true,
+    "generatedAt": "2026-12-16T06:04:54+00:00",
+    "pointInTime": true,
+    "pointInTimeStatus": "confirmed",
+    "status": "partial",
+    "buyCount": 10,
+    "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "삼성SDI",
+        "code": "006400",
+        "score": 9.9,
+        "signalScore": 9.9,
+        "strictScore": 9.9,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 7.9,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G2, G3, Q1)",
+        "entryEligible": false,
+        "currentPrice": 483000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "주성엔지니어링",
+        "code": "036930",
+        "score": 7.1,
+        "signalScore": 7.1,
+        "strictScore": 7.1,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 5.9,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
+        "entryEligible": false,
+        "currentPrice": 148400
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "SK스퀘어",
+        "code": "402340",
+        "score": 6.6,
+        "signalScore": 6.6,
+        "strictScore": 6.6,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 5.5,
+        "statusLabel": "관심후보",
+        "entryEligible": false,
+        "currentPrice": 700000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "NAVER",
+        "code": "035420",
+        "score": 1.8,
+        "signalScore": 1.8,
+        "strictScore": 1.8,
+        "scoreMax": 14.0,
+        "grade": "C",
+        "gradeScore": 1.5,
+        "statusLabel": "관심후보",
+        "entryEligible": false,
+        "currentPrice": 147100
+      },
+      {
+        "strategy": "breakout",
+        "scoreScope": "breakout",
+        "name": "웹케시",
+        "code": "053580",
+        "score": 3.1,
+        "signalScore": 3.1,
+        "strictScore": 3.1,
+        "scoreMax": 12.5,
+        "grade": "C",
+        "gradeScore": 3.6,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G6)",
+        "entryEligible": false,
+        "currentPrice": 10030
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "SFA반도체",
+        "code": "036540",
+        "score": 6.1,
+        "signalScore": 6.1,
+        "strictScore": 6.1,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 8.7,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 9540
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "웹케시",
+        "code": "053580",
+        "score": 5.3,
+        "signalScore": 5.3,
+        "strictScore": 5.3,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 7.6,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 10030
+      }
+    ],
+    "blacklist": [
+      {
+        "code": "277810",
+        "name": "레인보우로보틱스",
+        "reasons": [
+          "공매도 과열"
+        ],
+        "sources": [
+          "kind",
+          "entry"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "100790",
+        "name": "미래에셋벤처투자",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "variant": "stable",
     "variantLabel": "현재 버전",

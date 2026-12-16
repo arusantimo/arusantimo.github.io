@@ -958,5 +958,25 @@
     "activeFrom": "2026-12-14T15:00:00+09:00",
     "activeUntil": "2026-12-14T15:00:00+09:00",
     "finalStatus": "filled"
+  },
+  {
+    "orderId": "20261211|stable|accumulation|402340-stop_touch",
+    "runId": "replay-20261214-060551-67aae1a0",
+    "date": "2026-12-11",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "402340",
+    "name": "SK스퀘어",
+    "side": "SELL",
+    "orderType": "STOP",
+    "requestedAt": "2026-12-15T15:00:00+09:00",
+    "requestedPrice": 653760.0,
+    "quantityPct": 60.0,
+    "reason": "스윙 손절가 이탈",
+    "sourceEntryKey": "20261211|stable|accumulation|402340",
+    "stageKey": "stop",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-15T15:00:00+09:00",
+    "activeUntil": "2026-12-15T15:00:00+09:00"
   }
 ]
