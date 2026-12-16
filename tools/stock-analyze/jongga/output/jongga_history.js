@@ -9,26 +9,26 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-16T06:04:54+00:00",
+    "generatedAt": "2026-12-16T08:34:48+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 12,
     "topRecommendations": [
       {
         "strategy": "pullback",
         "scoreScope": "pullback",
         "name": "삼성SDI",
         "code": "006400",
-        "score": 9.9,
-        "signalScore": 9.9,
-        "strictScore": 9.9,
+        "score": 10.7,
+        "signalScore": 10.7,
+        "strictScore": 10.7,
         "scoreMax": 13.0,
-        "grade": "A",
-        "gradeScore": 7.9,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G2, G3, Q1)",
+        "grade": "S",
+        "gradeScore": 8.6,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G2, G3)",
         "entryEligible": false,
-        "currentPrice": 483000
+        "currentPrice": 484000
       },
       {
         "strategy": "accumulation",
@@ -58,7 +58,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 5.5,
         "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 700000
+        "currentPrice": 704000
       },
       {
         "strategy": "accumulation",
@@ -73,22 +73,22 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 1.5,
         "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 147100
+        "currentPrice": 148100
       },
       {
         "strategy": "breakout",
         "scoreScope": "breakout",
-        "name": "웹케시",
-        "code": "053580",
-        "score": 3.1,
-        "signalScore": 3.1,
-        "strictScore": 3.1,
+        "name": "SFA반도체",
+        "code": "036540",
+        "score": 2.6,
+        "signalScore": 2.6,
+        "strictScore": 2.6,
         "scoreMax": 12.5,
         "grade": "C",
-        "gradeScore": 3.6,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G6)",
+        "gradeScore": 3.1,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G2, G6)",
         "entryEligible": false,
-        "currentPrice": 10030
+        "currentPrice": 9720
       },
       {
         "strategy": "reversal",
@@ -103,7 +103,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 8.7,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 9540
+        "currentPrice": 9720
       },
       {
         "strategy": "reversal",
@@ -123,6 +123,17 @@ window.JONGGA_HISTORY_INDEX = [
     ],
     "blacklist": [
       {
+        "code": "100790",
+        "name": "미래에셋벤처투자",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
         "code": "277810",
         "name": "레인보우로보틱스",
         "reasons": [
@@ -135,10 +146,11 @@ window.JONGGA_HISTORY_INDEX = [
         "status": "confirmed"
       },
       {
-        "code": "100790",
-        "name": "미래에셋벤처투자",
+        "code": "053800",
+        "name": "안랩",
         "reasons": [
-          "투자 주의"
+          "투자 주의",
+          "공매도 과열"
         ],
         "sources": [
           "kind"
