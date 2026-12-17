@@ -9,7 +9,7 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-17T06:04:47+00:00",
+    "generatedAt": "2026-12-17T08:34:32+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
@@ -28,7 +28,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.9,
         "statusLabel": "진입 가능(B·조건부)",
         "entryEligible": true,
-        "currentPrice": 292500
+        "currentPrice": 292000
       },
       {
         "strategy": "pullback",
@@ -43,7 +43,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.2,
         "statusLabel": "매수추천",
         "entryEligible": true,
-        "currentPrice": 98500
+        "currentPrice": 98400
       },
       {
         "strategy": "pullback",
@@ -58,7 +58,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 8.2,
         "statusLabel": "매매금지(핵심 Gate 미충족: G6, G8)",
         "entryEligible": false,
-        "currentPrice": 11890
+        "currentPrice": 11730
       },
       {
         "strategy": "accumulation",
@@ -73,7 +73,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.9,
         "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 148800
+        "currentPrice": 148700
       },
       {
         "strategy": "accumulation",
@@ -88,7 +88,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 5.9,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1)",
         "entryEligible": false,
-        "currentPrice": 978000
+        "currentPrice": 982000
       },
       {
         "strategy": "accumulation",
@@ -103,7 +103,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 5.5,
         "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 721000
+        "currentPrice": 724000
       },
       {
         "strategy": "breakout",
@@ -118,37 +118,37 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 4.6,
         "statusLabel": "매매금지(핵심 Gate 미충족: G6)",
         "entryEligible": false,
-        "currentPrice": 23800
-      },
-      {
-        "strategy": "reversal",
-        "scoreScope": "reversal",
-        "name": "LG씨엔에스",
-        "code": "064400",
-        "score": 6.2,
-        "signalScore": 6.2,
-        "strictScore": 6.2,
-        "scoreMax": 10.0,
-        "grade": "S",
-        "gradeScore": 8.9,
-        "statusLabel": "매매금지",
-        "entryEligible": false,
-        "currentPrice": 98500
+        "currentPrice": 24250
       },
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
         "name": "삼성전기",
         "code": "009150",
-        "score": 4.9,
-        "signalScore": 4.9,
-        "strictScore": 4.9,
+        "score": 5.4,
+        "signalScore": 5.4,
+        "strictScore": 5.4,
         "scoreMax": 10.0,
         "grade": "A",
-        "gradeScore": 7.0,
+        "gradeScore": 7.7,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 978000
+        "currentPrice": 982000
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 5.4,
+        "signalScore": 5.4,
+        "strictScore": 5.4,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 7.7,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 98400
       }
     ],
     "blacklist": [
