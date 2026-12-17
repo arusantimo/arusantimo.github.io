@@ -36,51 +36,51 @@
     "sourceEntryKey": "20261209|stable|accumulation|064400"
   },
   {
-    "runId": "replay-20261211-060522-7d7e7b4f",
-    "entryDate": "2026-12-09",
-    "code": "018260",
-    "name": "삼성에스디에스",
-    "strategy": "breakout",
-    "entryPrice": 275275.0,
-    "swingTargetPrice": 310750.0,
-    "stopPrice": 267500.0,
-    "qtyPct": 35.0,
-    "sourceEntryKey": "20261209|stable|breakout|018260"
-  },
-  {
-    "runId": "replay-20261214-060551-67aae1a0",
-    "entryDate": "2026-12-11",
-    "code": "437730",
-    "name": "삼현",
+    "runId": "replay-20261217-060459-2c8183ca",
+    "entryDate": "2026-12-16",
+    "code": "402340",
+    "name": "SK스퀘어",
     "strategy": "accumulation",
-    "entryPrice": 81481.4,
-    "swingTargetPrice": 90354.0,
-    "stopPrice": 78144.0,
-    "qtyPct": 100.0,
-    "sourceEntryKey": "20261211|stable|accumulation|437730"
-  },
-  {
-    "runId": "replay-20261216-060506-79e408d1",
-    "entryDate": "2026-12-15",
-    "code": "064400",
-    "name": "LG씨엔에스",
-    "strategy": "accumulation",
-    "entryPrice": 93693.6,
-    "swingTargetPrice": 103896.0,
-    "stopPrice": 91200.0,
-    "qtyPct": 100.0,
-    "sourceEntryKey": "20261215|stable|accumulation|064400"
-  },
-  {
-    "runId": "replay-20261216-060506-79e408d1",
-    "entryDate": "2026-12-15",
-    "code": "006400",
-    "name": "삼성SDI",
-    "strategy": "accumulation",
-    "entryPrice": 476476.0,
-    "swingTargetPrice": 528360.0,
-    "stopPrice": 461720.0,
+    "entryPrice": 704704.0,
+    "swingTargetPrice": 781440.0,
+    "stopPrice": 675840.0,
     "qtyPct": 80.0,
-    "sourceEntryKey": "20261215|stable|accumulation|006400"
+    "sourceEntryKey": "20261216|stable|accumulation|402340"
+  },
+  {
+    "runId": "replay-20261217-060459-2c8183ca",
+    "entryDate": "2026-12-16",
+    "code": "035420",
+    "name": "NAVER",
+    "strategy": "accumulation",
+    "entryPrice": 148248.1,
+    "swingTargetPrice": 164391.0,
+    "stopPrice": 142176.0,
+    "qtyPct": 100.0,
+    "sourceEntryKey": "20261216|stable|accumulation|035420"
+  },
+  {
+    "runId": "replay-20261217-060459-2c8183ca",
+    "entryDate": "2026-12-16",
+    "code": "036930",
+    "name": "주성엔지니어링",
+    "strategy": "accumulation",
+    "entryPrice": 148548.4,
+    "swingTargetPrice": 164724.0,
+    "stopPrice": 142464.0,
+    "qtyPct": 60.0,
+    "sourceEntryKey": "20261216|stable|accumulation|036930"
+  },
+  {
+    "runId": "replay-20261217-060459-2c8183ca",
+    "entryDate": "2026-12-16",
+    "code": "036540",
+    "name": "SFA반도체",
+    "strategy": "breakout",
+    "entryPrice": 9729.72,
+    "swingTargetPrice": 10984.0,
+    "stopPrice": 9690.0,
+    "qtyPct": 80.0,
+    "sourceEntryKey": "20261216|stable|breakout|036540"
   }
 ]

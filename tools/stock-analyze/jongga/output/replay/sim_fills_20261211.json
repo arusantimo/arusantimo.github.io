@@ -502,5 +502,26 @@
     "barLow": 648000.0,
     "barClose": 673000.0,
     "fillRule": "stop_touch"
+  },
+  {
+    "orderId": "20261211|stable|accumulation|437730-swing_touch",
+    "sourceEntryKey": "20261211|stable|accumulation|437730",
+    "strategy": "accumulation",
+    "code": "437730",
+    "name": "삼현",
+    "side": "SELL",
+    "stageKey": "swing",
+    "reason": "스윙 목표가 도달",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-16T15:00:00+09:00",
+    "fillPrice": 90354.0,
+    "filledQuantityPct": 100.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-16T15:00:00+09:00",
+    "barOpen": 87900.0,
+    "barHigh": 91500.0,
+    "barLow": 79100.0,
+    "barClose": 79700.0,
+    "fillRule": "swing_touch"
   }
 ]

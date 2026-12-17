@@ -978,5 +978,25 @@
     "finalStatus": "filled",
     "activeFrom": "2026-12-15T15:00:00+09:00",
     "activeUntil": "2026-12-15T15:00:00+09:00"
+  },
+  {
+    "orderId": "20261211|stable|accumulation|437730-swing_touch",
+    "runId": "replay-20261214-060551-67aae1a0",
+    "date": "2026-12-11",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "437730",
+    "name": "삼현",
+    "side": "SELL",
+    "orderType": "LIMIT",
+    "requestedAt": "2026-12-16T15:00:00+09:00",
+    "requestedPrice": 90354.0,
+    "quantityPct": 100.0,
+    "reason": "스윙 목표가 도달",
+    "sourceEntryKey": "20261211|stable|accumulation|437730",
+    "stageKey": "swing",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-16T15:00:00+09:00",
+    "activeUntil": "2026-12-16T15:00:00+09:00"
   }
 ]
