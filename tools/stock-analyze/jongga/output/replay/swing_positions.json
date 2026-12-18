@@ -2,18 +2,6 @@
   {
     "runId": "replay-20261211-060522-7d7e7b4f",
     "entryDate": "2026-12-09",
-    "code": "018260",
-    "name": "삼성에스디에스",
-    "strategy": "accumulation",
-    "entryPrice": 275275.0,
-    "swingTargetPrice": 305250.0,
-    "stopPrice": 264000.0,
-    "qtyPct": 15.0,
-    "sourceEntryKey": "20261209|stable|accumulation|018260"
-  },
-  {
-    "runId": "replay-20261211-060522-7d7e7b4f",
-    "entryDate": "2026-12-09",
     "code": "006400",
     "name": "삼성SDI",
     "strategy": "accumulation",
@@ -72,15 +60,51 @@
     "sourceEntryKey": "20261216|stable|accumulation|036930"
   },
   {
-    "runId": "replay-20261217-060459-2c8183ca",
-    "entryDate": "2026-12-16",
-    "code": "036540",
-    "name": "SFA반도체",
-    "strategy": "breakout",
-    "entryPrice": 9729.72,
-    "swingTargetPrice": 10984.0,
-    "stopPrice": 9690.0,
+    "runId": "replay-20261218-060517-d5bf77d7",
+    "entryDate": "2026-12-17",
+    "code": "009150",
+    "name": "삼성전기",
+    "strategy": "accumulation",
+    "entryPrice": 982982.0,
+    "swingTargetPrice": 1090020.0,
+    "stopPrice": 952540.0,
+    "qtyPct": 60.0,
+    "sourceEntryKey": "20261217|stable|accumulation|009150"
+  },
+  {
+    "runId": "replay-20261218-060517-d5bf77d7",
+    "entryDate": "2026-12-17",
+    "code": "402340",
+    "name": "SK스퀘어",
+    "strategy": "accumulation",
+    "entryPrice": 724724.0,
+    "swingTargetPrice": 803640.0,
+    "stopPrice": 702280.0,
     "qtyPct": 80.0,
-    "sourceEntryKey": "20261216|stable|breakout|036540"
+    "sourceEntryKey": "20261217|stable|accumulation|402340"
+  },
+  {
+    "runId": "replay-20261218-060517-d5bf77d7",
+    "entryDate": "2026-12-17",
+    "code": "035420",
+    "name": "NAVER",
+    "strategy": "accumulation",
+    "entryPrice": 148848.7,
+    "swingTargetPrice": 165057.0,
+    "stopPrice": 144239.0,
+    "qtyPct": 80.0,
+    "sourceEntryKey": "20261217|stable|accumulation|035420"
+  },
+  {
+    "runId": "replay-20261218-060517-d5bf77d7",
+    "entryDate": "2026-12-17",
+    "code": "136540",
+    "name": "윈스테크넷",
+    "strategy": "breakout",
+    "entryPrice": 24274.25,
+    "swingTargetPrice": 27645.0,
+    "stopPrice": 23280.0,
+    "qtyPct": 15.0,
+    "sourceEntryKey": "20261217|stable|breakout|136540"
   }
 ]

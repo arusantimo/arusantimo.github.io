@@ -1,5 +1,169 @@
 window.JONGGA_HISTORY_INDEX = [
   {
+    "date": "2026-12-18",
+    "variant": "stable",
+    "variantLabel": "현재 버전",
+    "jsFile": "jongga/output/202612/jongga_data_20261218.js",
+    "jsonFile": "jongga/output/202612/latest_20261218.json",
+    "inputArchiveFile": "jongga/output/archive/202612/inputs_20261218.json",
+    "inputArchiveVersion": "jongga_inputs.v1",
+    "payloadSourceMode": "live",
+    "rebuildable": true,
+    "generatedAt": "2026-12-18T06:05:04+00:00",
+    "pointInTime": true,
+    "pointInTimeStatus": "confirmed",
+    "status": "partial",
+    "buyCount": 10,
+    "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "삼성에스디에스",
+        "code": "018260",
+        "score": 10.0,
+        "signalScore": 10.0,
+        "strictScore": 10.0,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 8.0,
+        "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
+        "entryEligible": false,
+        "currentPrice": 283500
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "현대모비스",
+        "code": "012330",
+        "score": 9.1,
+        "signalScore": 9.1,
+        "strictScore": 9.1,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 7.3,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G3, G13)",
+        "entryEligible": false,
+        "currentPrice": 411500
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 8.3,
+        "signalScore": 8.3,
+        "strictScore": 8.3,
+        "scoreMax": 13.0,
+        "grade": "B",
+        "gradeScore": 6.6,
+        "statusLabel": "진입 가능(B·조건부)",
+        "entryEligible": true,
+        "currentPrice": 97500
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "삼성에스디에스",
+        "code": "018260",
+        "score": 8.3,
+        "signalScore": 8.3,
+        "strictScore": 8.3,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.9,
+        "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
+        "entryEligible": false,
+        "currentPrice": 283500
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "현대모비스",
+        "code": "012330",
+        "score": 7.2,
+        "signalScore": 7.2,
+        "strictScore": 7.2,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.0,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G4)",
+        "entryEligible": false,
+        "currentPrice": 411500
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "주성엔지니어링",
+        "code": "036930",
+        "score": 7.2,
+        "signalScore": 7.2,
+        "strictScore": 7.2,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.0,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
+        "entryEligible": false,
+        "currentPrice": 150100
+      },
+      {
+        "strategy": "breakout",
+        "scoreScope": "breakout",
+        "name": "현대모비스",
+        "code": "012330",
+        "score": 4.6,
+        "signalScore": 4.6,
+        "strictScore": 4.6,
+        "scoreMax": 12.5,
+        "grade": "C",
+        "gradeScore": 4.8,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G2)",
+        "entryEligible": false,
+        "currentPrice": 411500
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "현대모비스",
+        "code": "012330",
+        "score": 5.5,
+        "signalScore": 5.5,
+        "strictScore": 5.5,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 7.9,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 411500
+      }
+    ],
+    "blacklist": [
+      {
+        "code": "471800",
+        "name": "에이엘로봇",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "053800",
+        "name": "안랩",
+        "reasons": [
+          "투자 주의",
+          "공매도 과열"
+        ],
+        "sources": [
+          "kind",
+          "toss"
+        ],
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "variant": "stable",
     "variantLabel": "현재 버전",

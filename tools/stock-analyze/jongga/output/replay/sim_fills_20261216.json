@@ -334,5 +334,26 @@
     "barLow": 9190.0,
     "barClose": 9520.0,
     "fillRule": "time_stop_0915_market"
+  },
+  {
+    "orderId": "20261216|stable|breakout|036540-stop_touch",
+    "sourceEntryKey": "20261216|stable|breakout|036540",
+    "strategy": "breakout",
+    "code": "036540",
+    "name": "SFA반도체",
+    "side": "SELL",
+    "stageKey": "stop",
+    "reason": "스윙 손절가 이탈",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-17T15:00:00+09:00",
+    "fillPrice": 9690.0,
+    "filledQuantityPct": 80.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-17T15:00:00+09:00",
+    "barOpen": 10010.0,
+    "barHigh": 10020.0,
+    "barLow": 9420.0,
+    "barClose": 10000.0,
+    "fillRule": "stop_touch"
   }
 ]

@@ -859,5 +859,26 @@
     "barLow": 267000.0,
     "barClose": 271500.0,
     "fillRule": "stop_touch"
+  },
+  {
+    "orderId": "20261209|stable|accumulation|018260-stop_touch",
+    "sourceEntryKey": "20261209|stable|accumulation|018260",
+    "strategy": "accumulation",
+    "code": "018260",
+    "name": "삼성에스디에스",
+    "side": "SELL",
+    "stageKey": "stop",
+    "reason": "스윙 손절가 이탈",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-17T15:00:00+09:00",
+    "fillPrice": 264000.0,
+    "filledQuantityPct": 15.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-17T15:00:00+09:00",
+    "barOpen": 270000.0,
+    "barHigh": 295000.0,
+    "barLow": 264000.0,
+    "barClose": 293500.0,
+    "fillRule": "stop_touch"
   }
 ]

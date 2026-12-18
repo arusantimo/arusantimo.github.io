@@ -978,5 +978,25 @@
     "activeFrom": "2026-12-17T15:00:00+09:00",
     "activeUntil": "2026-12-17T15:00:00+09:00",
     "finalStatus": "filled"
+  },
+  {
+    "orderId": "20261216|stable|breakout|036540-stop_touch",
+    "runId": "replay-20261217-060459-2c8183ca",
+    "date": "2026-12-16",
+    "variant": "stable",
+    "strategy": "breakout",
+    "code": "036540",
+    "name": "SFA반도체",
+    "side": "SELL",
+    "orderType": "STOP",
+    "requestedAt": "2026-12-17T15:00:00+09:00",
+    "requestedPrice": 9690.0,
+    "quantityPct": 80.0,
+    "reason": "스윙 손절가 이탈",
+    "sourceEntryKey": "20261216|stable|breakout|036540",
+    "stageKey": "stop",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-17T15:00:00+09:00",
+    "activeUntil": "2026-12-17T15:00:00+09:00"
   }
 ]
