@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-18T06:05:04+00:00",
+    "generatedAt": "2026-12-18T08:35:04+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 15,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -43,7 +43,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.3,
         "statusLabel": "매매금지(핵심 Gate 미충족: G3, G13)",
         "entryEligible": false,
-        "currentPrice": 411500
+        "currentPrice": 413000
       },
       {
         "strategy": "pullback",
@@ -58,7 +58,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 6.6,
         "statusLabel": "진입 가능(B·조건부)",
         "entryEligible": true,
-        "currentPrice": 97500
+        "currentPrice": 97100
       },
       {
         "strategy": "accumulation",
@@ -78,6 +78,21 @@ window.JONGGA_HISTORY_INDEX = [
       {
         "strategy": "accumulation",
         "scoreScope": "accumulation",
+        "name": "주성엔지니어링",
+        "code": "036930",
+        "score": 7.2,
+        "signalScore": 7.2,
+        "strictScore": 7.2,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.0,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
+        "entryEligible": false,
+        "currentPrice": 151800
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
         "name": "현대모비스",
         "code": "012330",
         "score": 7.2,
@@ -91,55 +106,70 @@ window.JONGGA_HISTORY_INDEX = [
         "currentPrice": 411500
       },
       {
-        "strategy": "accumulation",
-        "scoreScope": "accumulation",
-        "name": "주성엔지니어링",
-        "code": "036930",
-        "score": 7.2,
-        "signalScore": 7.2,
-        "strictScore": 7.2,
-        "scoreMax": 14.0,
-        "grade": "B",
-        "gradeScore": 6.0,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
-        "entryEligible": false,
-        "currentPrice": 150100
-      },
-      {
         "strategy": "breakout",
         "scoreScope": "breakout",
         "name": "현대모비스",
         "code": "012330",
-        "score": 4.6,
-        "signalScore": 4.6,
-        "strictScore": 4.6,
+        "score": 6.0,
+        "signalScore": 6.0,
+        "strictScore": 6.0,
         "scoreMax": 12.5,
-        "grade": "C",
-        "gradeScore": 4.8,
+        "grade": "B",
+        "gradeScore": 6.3,
         "statusLabel": "매매금지(핵심 Gate 미충족: G2)",
         "entryEligible": false,
-        "currentPrice": 411500
+        "currentPrice": 413000
       },
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
-        "name": "현대모비스",
-        "code": "012330",
-        "score": 5.5,
-        "signalScore": 5.5,
-        "strictScore": 5.5,
+        "name": "삼성E&A",
+        "code": "028050",
+        "score": 6.4,
+        "signalScore": 6.4,
+        "strictScore": 6.4,
         "scoreMax": 10.0,
-        "grade": "A",
-        "gradeScore": 7.9,
+        "grade": "S",
+        "gradeScore": 9.1,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 411500
+        "currentPrice": 72300
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "SK텔레콤",
+        "code": "017670",
+        "score": 6.4,
+        "signalScore": 6.4,
+        "strictScore": 6.4,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 9.1,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 72100
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "에이엘로봇",
+        "code": "471800",
+        "score": 6.4,
+        "signalScore": 6.4,
+        "strictScore": 6.4,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 9.1,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 25100
       }
     ],
     "blacklist": [
       {
-        "code": "471800",
-        "name": "에이엘로봇",
+        "code": "086790",
+        "name": "하나금융지주",
         "reasons": [
           "투자 주의"
         ],
