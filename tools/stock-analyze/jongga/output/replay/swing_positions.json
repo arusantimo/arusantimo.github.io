@@ -106,5 +106,65 @@
     "stopPrice": 23280.0,
     "qtyPct": 15.0,
     "sourceEntryKey": "20261217|stable|breakout|136540"
+  },
+  {
+    "runId": "replay-20261221-060607-71e5ae7c",
+    "entryDate": "2026-12-18",
+    "code": "036930",
+    "name": "주성엔지니어링",
+    "strategy": "accumulation",
+    "entryPrice": 151951.8,
+    "swingTargetPrice": 168498.0,
+    "stopPrice": 155000.0,
+    "qtyPct": 60.0,
+    "sourceEntryKey": "20261218|stable|accumulation|036930"
+  },
+  {
+    "runId": "replay-20261221-060607-71e5ae7c",
+    "entryDate": "2026-12-18",
+    "code": "402340",
+    "name": "SK스퀘어",
+    "strategy": "accumulation",
+    "entryPrice": 716716.0,
+    "swingTargetPrice": 794760.0,
+    "stopPrice": 690940.0,
+    "qtyPct": 60.0,
+    "sourceEntryKey": "20261218|stable|accumulation|402340"
+  },
+  {
+    "runId": "replay-20261221-060607-71e5ae7c",
+    "entryDate": "2026-12-18",
+    "code": "018260",
+    "name": "삼성에스디에스",
+    "strategy": "accumulation",
+    "entryPrice": 283783.5,
+    "swingTargetPrice": 314685.0,
+    "stopPrice": 273578.0,
+    "qtyPct": 15.0,
+    "sourceEntryKey": "20261218|stable|accumulation|018260"
+  },
+  {
+    "runId": "replay-20261221-060607-71e5ae7c",
+    "entryDate": "2026-12-18",
+    "code": "012330",
+    "name": "현대모비스",
+    "strategy": "accumulation",
+    "entryPrice": 411911.5,
+    "swingTargetPrice": 456765.0,
+    "stopPrice": 397098.0,
+    "qtyPct": 15.0,
+    "sourceEntryKey": "20261218|stable|accumulation|012330"
+  },
+  {
+    "runId": "replay-20261221-060607-71e5ae7c",
+    "entryDate": "2026-12-18",
+    "code": "012330",
+    "name": "현대모비스",
+    "strategy": "breakout",
+    "entryPrice": 413413.0,
+    "swingTargetPrice": 468755.0,
+    "stopPrice": 401500.0,
+    "qtyPct": 35.0,
+    "sourceEntryKey": "20261218|stable|breakout|012330"
   }
 ]
