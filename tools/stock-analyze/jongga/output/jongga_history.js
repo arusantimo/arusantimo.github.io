@@ -9,12 +9,27 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-21T06:05:54+00:00",
+    "generatedAt": "2026-12-21T08:35:22+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 11,
     "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "삼성에스디에스",
+        "code": "018260",
+        "score": 11.7,
+        "signalScore": 11.7,
+        "strictScore": 11.7,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 9.4,
+        "statusLabel": "매수추천",
+        "entryEligible": true,
+        "currentPrice": 289500
+      },
       {
         "strategy": "pullback",
         "scoreScope": "pullback",
@@ -28,22 +43,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 9.4,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, G3)",
         "entryEligible": false,
-        "currentPrice": 168800
-      },
-      {
-        "strategy": "pullback",
-        "scoreScope": "pullback",
-        "name": "삼성에스디에스",
-        "code": "018260",
-        "score": 10.9,
-        "signalScore": 10.9,
-        "strictScore": 10.9,
-        "scoreMax": 13.0,
-        "grade": "S",
-        "gradeScore": 8.7,
-        "statusLabel": "매수추천",
-        "entryEligible": true,
-        "currentPrice": 285500
+        "currentPrice": 169400
       },
       {
         "strategy": "pullback",
@@ -58,22 +58,37 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.4,
         "statusLabel": "매수추천",
         "entryEligible": true,
-        "currentPrice": 98000
+        "currentPrice": 98500
       },
       {
         "strategy": "accumulation",
         "scoreScope": "accumulation",
         "name": "삼성E&A",
         "code": "028050",
-        "score": 9.8,
-        "signalScore": 9.8,
-        "strictScore": 9.8,
+        "score": 9.0,
+        "signalScore": 9.0,
+        "strictScore": 9.0,
         "scoreMax": 14.0,
         "grade": "A",
-        "gradeScore": 8.2,
-        "statusLabel": "매수추천",
-        "entryEligible": true,
+        "gradeScore": 7.5,
+        "statusLabel": "관심후보",
+        "entryEligible": false,
         "currentPrice": 72200
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "NAVER",
+        "code": "035420",
+        "score": 7.5,
+        "signalScore": 7.5,
+        "strictScore": 7.5,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.2,
+        "statusLabel": "관심후보",
+        "entryEligible": false,
+        "currentPrice": 156900
       },
       {
         "strategy": "accumulation",
@@ -88,22 +103,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 5.8,
         "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 738000
-      },
-      {
-        "strategy": "accumulation",
-        "scoreScope": "accumulation",
-        "name": "SK하이닉스",
-        "code": "000660",
-        "score": 6.6,
-        "signalScore": 6.6,
-        "strictScore": 6.6,
-        "scoreMax": 14.0,
-        "grade": "B",
-        "gradeScore": 5.5,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G1)",
-        "entryEligible": false,
-        "currentPrice": 1250000
+        "currentPrice": 734000
       },
       {
         "strategy": "breakout",
@@ -118,37 +118,37 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 6.4,
         "statusLabel": "매매금지(핵심 Gate 미충족: G2, G6)",
         "entryEligible": false,
-        "currentPrice": 313000
+        "currentPrice": 317000
       },
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
         "name": "현대차",
         "code": "005380",
-        "score": 7.5,
-        "signalScore": 7.5,
-        "strictScore": 7.5,
+        "score": 6.6,
+        "signalScore": 6.6,
+        "strictScore": 6.6,
         "scoreMax": 10.0,
         "grade": "S",
-        "gradeScore": 10.0,
+        "gradeScore": 9.4,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 313000
+        "currentPrice": 317000
       },
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
         "name": "현대오토에버",
         "code": "307950",
-        "score": 7.5,
-        "signalScore": 7.5,
-        "strictScore": 7.5,
+        "score": 6.6,
+        "signalScore": 6.6,
+        "strictScore": 6.6,
         "scoreMax": 10.0,
         "grade": "S",
-        "gradeScore": 10.0,
+        "gradeScore": 9.4,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 473000
+        "currentPrice": 476000
       }
     ],
     "blacklist": [
