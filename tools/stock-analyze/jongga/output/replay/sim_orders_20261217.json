@@ -1258,5 +1258,25 @@
     "activeFrom": "2026-12-18T15:00:00+09:00",
     "activeUntil": "2026-12-18T15:00:00+09:00",
     "finalStatus": "filled"
+  },
+  {
+    "orderId": "20261217|stable|breakout|136540-swing_touch",
+    "runId": "replay-20261218-060517-d5bf77d7",
+    "date": "2026-12-17",
+    "variant": "stable",
+    "strategy": "breakout",
+    "code": "136540",
+    "name": "윈스테크넷",
+    "side": "SELL",
+    "orderType": "LIMIT",
+    "requestedAt": "2026-12-21T15:00:00+09:00",
+    "requestedPrice": 27645.0,
+    "quantityPct": 15.0,
+    "reason": "스윙 목표가 도달",
+    "sourceEntryKey": "20261217|stable|breakout|136540",
+    "stageKey": "swing",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-21T15:00:00+09:00",
+    "activeUntil": "2026-12-21T15:00:00+09:00"
   }
 ]

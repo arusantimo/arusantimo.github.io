@@ -523,5 +523,26 @@
     "barLow": 95200.0,
     "barClose": 97600.0,
     "fillRule": "third_day_cutoff_market"
+  },
+  {
+    "orderId": "20261217|stable|breakout|136540-swing_touch",
+    "sourceEntryKey": "20261217|stable|breakout|136540",
+    "strategy": "breakout",
+    "code": "136540",
+    "name": "윈스테크넷",
+    "side": "SELL",
+    "stageKey": "swing",
+    "reason": "스윙 목표가 도달",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-21T15:00:00+09:00",
+    "fillPrice": 27645.0,
+    "filledQuantityPct": 15.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-21T15:00:00+09:00",
+    "barOpen": 25600.0,
+    "barHigh": 29900.0,
+    "barLow": 25300.0,
+    "barClose": 27350.0,
+    "fillRule": "swing_touch"
   }
 ]

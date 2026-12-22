@@ -1418,5 +1418,25 @@
     "finalStatus": "filled",
     "activeFrom": "2026-12-17T15:00:00+09:00",
     "activeUntil": "2026-12-17T15:00:00+09:00"
+  },
+  {
+    "orderId": "20261209|stable|accumulation|064400-swing_touch",
+    "runId": "replay-20261211-060522-7d7e7b4f",
+    "date": "2026-12-09",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "064400",
+    "name": "LG씨엔에스",
+    "side": "SELL",
+    "orderType": "LIMIT",
+    "requestedAt": "2026-12-21T15:00:00+09:00",
+    "requestedPrice": 101232.0,
+    "quantityPct": 35.0,
+    "reason": "스윙 목표가 도달",
+    "sourceEntryKey": "20261209|stable|accumulation|064400",
+    "stageKey": "swing",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-21T15:00:00+09:00",
+    "activeUntil": "2026-12-21T15:00:00+09:00"
   }
 ]

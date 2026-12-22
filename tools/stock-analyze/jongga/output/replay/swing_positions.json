@@ -12,18 +12,6 @@
     "sourceEntryKey": "20261209|stable|accumulation|006400"
   },
   {
-    "runId": "replay-20261211-060522-7d7e7b4f",
-    "entryDate": "2026-12-09",
-    "code": "064400",
-    "name": "LG씨엔에스",
-    "strategy": "accumulation",
-    "entryPrice": 91291.2,
-    "swingTargetPrice": 101232.0,
-    "stopPrice": 87552.0,
-    "qtyPct": 35.0,
-    "sourceEntryKey": "20261209|stable|accumulation|064400"
-  },
-  {
     "runId": "replay-20261217-060459-2c8183ca",
     "entryDate": "2026-12-16",
     "code": "402340",
@@ -96,30 +84,6 @@
     "sourceEntryKey": "20261217|stable|accumulation|035420"
   },
   {
-    "runId": "replay-20261218-060517-d5bf77d7",
-    "entryDate": "2026-12-17",
-    "code": "136540",
-    "name": "윈스테크넷",
-    "strategy": "breakout",
-    "entryPrice": 24274.25,
-    "swingTargetPrice": 27645.0,
-    "stopPrice": 23280.0,
-    "qtyPct": 15.0,
-    "sourceEntryKey": "20261217|stable|breakout|136540"
-  },
-  {
-    "runId": "replay-20261221-060607-71e5ae7c",
-    "entryDate": "2026-12-18",
-    "code": "036930",
-    "name": "주성엔지니어링",
-    "strategy": "accumulation",
-    "entryPrice": 151951.8,
-    "swingTargetPrice": 168498.0,
-    "stopPrice": 155000.0,
-    "qtyPct": 60.0,
-    "sourceEntryKey": "20261218|stable|accumulation|036930"
-  },
-  {
     "runId": "replay-20261221-060607-71e5ae7c",
     "entryDate": "2026-12-18",
     "code": "402340",
@@ -166,5 +130,29 @@
     "stopPrice": 401500.0,
     "qtyPct": 35.0,
     "sourceEntryKey": "20261218|stable|breakout|012330"
+  },
+  {
+    "runId": "replay-20261222-061336-2f8f8375",
+    "entryDate": "2026-12-21",
+    "code": "028050",
+    "name": "삼성E&A",
+    "strategy": "accumulation",
+    "entryPrice": 72272.2,
+    "swingTargetPrice": 80142.0,
+    "stopPrice": 70034.0,
+    "qtyPct": 80.0,
+    "sourceEntryKey": "20261221|stable|accumulation|028050"
+  },
+  {
+    "runId": "replay-20261222-061336-2f8f8375",
+    "entryDate": "2026-12-21",
+    "code": "035420",
+    "name": "NAVER",
+    "strategy": "accumulation",
+    "entryPrice": 157056.9,
+    "swingTargetPrice": 174159.0,
+    "stopPrice": 152300.0,
+    "qtyPct": 80.0,
+    "sourceEntryKey": "20261221|stable|accumulation|035420"
   }
 ]

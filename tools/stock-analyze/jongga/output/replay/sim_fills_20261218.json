@@ -964,5 +964,26 @@
     "barLow": 411500.0,
     "barClose": 412500.0,
     "fillRule": "premarket_touch"
+  },
+  {
+    "orderId": "20261218|stable|accumulation|036930-stop_touch",
+    "sourceEntryKey": "20261218|stable|accumulation|036930",
+    "strategy": "accumulation",
+    "code": "036930",
+    "name": "주성엔지니어링",
+    "side": "SELL",
+    "stageKey": "stop",
+    "reason": "스윙 손절가 이탈",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-21T15:00:00+09:00",
+    "fillPrice": 155000.0,
+    "filledQuantityPct": 60.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-21T15:00:00+09:00",
+    "barOpen": 153800.0,
+    "barHigh": 157500.0,
+    "barLow": 150200.0,
+    "barClose": 156900.0,
+    "fillRule": "stop_touch"
   }
 ]
