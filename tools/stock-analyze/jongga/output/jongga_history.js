@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-22T06:13:24+00:00",
+    "generatedAt": "2026-12-22T08:35:08+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 13,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -28,7 +28,22 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 9.4,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, G2, G3)",
         "entryEligible": false,
-        "currentPrice": 427500
+        "currentPrice": 429500
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "삼성에스디에스",
+        "code": "018260",
+        "score": 10.4,
+        "signalScore": 10.4,
+        "strictScore": 10.4,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 8.3,
+        "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
+        "entryEligible": false,
+        "currentPrice": 291000
       },
       {
         "strategy": "pullback",
@@ -46,21 +61,6 @@ window.JONGGA_HISTORY_INDEX = [
         "currentPrice": 315500
       },
       {
-        "strategy": "pullback",
-        "scoreScope": "pullback",
-        "name": "AP위성",
-        "code": "211270",
-        "score": 9.3,
-        "signalScore": 9.3,
-        "strictScore": 9.3,
-        "scoreMax": 13.0,
-        "grade": "S",
-        "gradeScore": 8.5,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G6, G8)",
-        "entryEligible": false,
-        "currentPrice": 13530
-      },
-      {
         "strategy": "accumulation",
         "scoreScope": "accumulation",
         "name": "삼성에스디에스",
@@ -73,7 +73,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.9,
         "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
         "entryEligible": false,
-        "currentPrice": 292000
+        "currentPrice": 291000
       },
       {
         "strategy": "accumulation",
@@ -88,7 +88,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.6,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, G4)",
         "entryEligible": false,
-        "currentPrice": 427500
+        "currentPrice": 429500
       },
       {
         "strategy": "accumulation",
@@ -103,22 +103,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 6.5,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1)",
         "entryEligible": false,
-        "currentPrice": 946000
-      },
-      {
-        "strategy": "breakout",
-        "scoreScope": "breakout",
-        "name": "AP위성",
-        "code": "211270",
-        "score": 4.1,
-        "signalScore": 4.1,
-        "strictScore": 4.1,
-        "scoreMax": 12.5,
-        "grade": "C",
-        "gradeScore": 4.8,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G2, G6)",
-        "entryEligible": false,
-        "currentPrice": 13530
+        "currentPrice": 937000
       },
       {
         "strategy": "reversal",
@@ -163,10 +148,22 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 8.1,
         "statusLabel": "진입 가능",
         "entryEligible": true,
-        "currentPrice": 292000
+        "currentPrice": 291000
       }
     ],
-    "blacklist": []
+    "blacklist": [
+      {
+        "code": "211270",
+        "name": "AP위성",
+        "reasons": [
+          "공매도 과열"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      }
+    ]
   },
   {
     "date": "2026-12-21",
