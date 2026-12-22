@@ -1,7 +1,7 @@
 {
-  "latestDate": "20261221",
-  "latestFile": "store/results/result-20261221.js",
-  "generatedAt": "2026-12-21T05:07:26+00:00",
+  "latestDate": "20261222",
+  "latestFile": "store/results/result-20261222.js",
+  "generatedAt": "2026-12-22T05:06:44+00:00",
   "availableDates": [
     "20260523",
     "20260524",
@@ -153,7 +153,8 @@
     "20261216",
     "20261217",
     "20261218",
-    "20261221"
+    "20261221",
+    "20261222"
   ],
   "schemaVersion": "1.2.2"
 }
