@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-23T06:05:29+00:00",
+    "generatedAt": "2026-12-23T08:34:57+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 11,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -28,7 +28,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.4,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, G3)",
         "entryEligible": false,
-        "currentPrice": 316500
+        "currentPrice": 316000
       },
       {
         "strategy": "accumulation",
@@ -43,7 +43,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.2,
         "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
         "entryEligible": false,
-        "currentPrice": 290000
+        "currentPrice": 289500
       },
       {
         "strategy": "accumulation",
@@ -65,15 +65,15 @@ window.JONGGA_HISTORY_INDEX = [
         "scoreScope": "breakout",
         "name": "LG씨엔에스",
         "code": "064400",
-        "score": 5.3,
-        "signalScore": 5.3,
-        "strictScore": 5.3,
+        "score": 4.3,
+        "signalScore": 4.3,
+        "strictScore": 4.3,
         "scoreMax": 12.5,
-        "grade": "B",
-        "gradeScore": 5.6,
+        "grade": "C",
+        "gradeScore": 4.5,
         "statusLabel": "매매금지(핵심 Gate 미충족: G2, G4)",
         "entryEligible": false,
-        "currentPrice": 98100
+        "currentPrice": 97600
       },
       {
         "strategy": "reversal",
