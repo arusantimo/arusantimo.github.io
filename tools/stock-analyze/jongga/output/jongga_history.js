@@ -1,5 +1,134 @@
 window.JONGGA_HISTORY_INDEX = [
   {
+    "date": "2026-12-23",
+    "variant": "stable",
+    "variantLabel": "현재 버전",
+    "jsFile": "jongga/output/202612/jongga_data_20261223.js",
+    "jsonFile": "jongga/output/202612/latest_20261223.json",
+    "inputArchiveFile": "jongga/output/archive/202612/inputs_20261223.json",
+    "inputArchiveVersion": "jongga_inputs.v1",
+    "payloadSourceMode": "live",
+    "rebuildable": true,
+    "generatedAt": "2026-12-23T06:05:29+00:00",
+    "pointInTime": true,
+    "pointInTimeStatus": "confirmed",
+    "status": "partial",
+    "buyCount": 10,
+    "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "현대차",
+        "code": "005380",
+        "score": 9.3,
+        "signalScore": 9.3,
+        "strictScore": 9.3,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 7.4,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, G3)",
+        "entryEligible": false,
+        "currentPrice": 316500
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "삼성에스디에스",
+        "code": "018260",
+        "score": 8.7,
+        "signalScore": 8.7,
+        "strictScore": 8.7,
+        "scoreMax": 14.0,
+        "grade": "A",
+        "gradeScore": 7.2,
+        "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
+        "entryEligible": false,
+        "currentPrice": 290000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "현대모비스",
+        "code": "012330",
+        "score": 8.1,
+        "signalScore": 8.1,
+        "strictScore": 8.1,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.8,
+        "statusLabel": "관심후보",
+        "entryEligible": false,
+        "currentPrice": 444500
+      },
+      {
+        "strategy": "breakout",
+        "scoreScope": "breakout",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 5.3,
+        "signalScore": 5.3,
+        "strictScore": 5.3,
+        "scoreMax": 12.5,
+        "grade": "B",
+        "gradeScore": 5.6,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G2, G4)",
+        "entryEligible": false,
+        "currentPrice": 98100
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "두산에너빌리티",
+        "code": "034020",
+        "score": 5.7,
+        "signalScore": 5.7,
+        "strictScore": 5.7,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 8.1,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 56100
+      }
+    ],
+    "blacklist": [
+      {
+        "code": "356680",
+        "name": "엑스게이트",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "211270",
+        "name": "AP위성",
+        "reasons": [
+          "공매도 과열"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "053800",
+        "name": "안랩",
+        "reasons": [
+          "투자 주의",
+          "공매도 과열"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "variant": "stable",
     "variantLabel": "현재 버전",
