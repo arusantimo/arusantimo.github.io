@@ -1006,5 +1006,26 @@
     "barLow": 684000.0,
     "barClose": 685000.0,
     "fillRule": "stop_touch"
+  },
+  {
+    "orderId": "20261218|stable|accumulation|012330-swing_touch",
+    "sourceEntryKey": "20261218|stable|accumulation|012330",
+    "strategy": "accumulation",
+    "code": "012330",
+    "name": "현대모비스",
+    "side": "SELL",
+    "stageKey": "swing",
+    "reason": "스윙 목표가 도달",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-23T15:00:00+09:00",
+    "fillPrice": 456765.0,
+    "filledQuantityPct": 15.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-23T15:00:00+09:00",
+    "barOpen": 449500.0,
+    "barHigh": 457500.0,
+    "barLow": 439500.0,
+    "barClose": 445000.0,
+    "fillRule": "swing_touch"
   }
 ]
