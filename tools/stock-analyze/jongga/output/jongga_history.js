@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-24T06:13:43+00:00",
+    "generatedAt": "2026-12-24T08:35:23+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 12,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -28,7 +28,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 9.4,
         "statusLabel": "매수추천",
         "entryEligible": true,
-        "currentPrice": 305000
+        "currentPrice": 305500
       },
       {
         "strategy": "pullback",
@@ -58,7 +58,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.5,
         "statusLabel": "매수추천",
         "entryEligible": true,
-        "currentPrice": 104800
+        "currentPrice": 104900
       },
       {
         "strategy": "accumulation",
@@ -73,7 +73,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 7.6,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1)",
         "entryEligible": false,
-        "currentPrice": 184300
+        "currentPrice": 183800
       },
       {
         "strategy": "accumulation",
@@ -88,7 +88,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 5.5,
         "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 717000
+        "currentPrice": 712000
       },
       {
         "strategy": "accumulation",
@@ -103,37 +103,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 5.5,
         "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
         "entryEligible": false,
-        "currentPrice": 55100
-      },
-      {
-        "strategy": "breakout",
-        "scoreScope": "breakout",
-        "name": "아주IB투자",
-        "code": "027360",
-        "score": 4.1,
-        "signalScore": 4.1,
-        "strictScore": 4.1,
-        "scoreMax": 12.5,
-        "grade": "C",
-        "gradeScore": 4.8,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G2, G6)",
-        "entryEligible": false,
-        "currentPrice": 5280
-      },
-      {
-        "strategy": "reversal",
-        "scoreScope": "reversal",
-        "name": "아주IB투자",
-        "code": "027360",
-        "score": 7.6,
-        "signalScore": 7.6,
-        "strictScore": 7.6,
-        "scoreMax": 10.0,
-        "grade": "S",
-        "gradeScore": 10.0,
-        "statusLabel": "매매금지",
-        "entryEligible": false,
-        "currentPrice": 5280
+        "currentPrice": 55000
       },
       {
         "strategy": "reversal",
@@ -153,20 +123,56 @@ window.JONGGA_HISTORY_INDEX = [
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
-        "name": "화신정공",
-        "code": "126640",
-        "score": 6.6,
-        "signalScore": 6.6,
-        "strictScore": 6.6,
+        "name": "삼성전자",
+        "code": "005930",
+        "score": 5.7,
+        "signalScore": 5.7,
+        "strictScore": 5.7,
         "scoreMax": 10.0,
-        "grade": "S",
-        "gradeScore": 9.4,
+        "grade": "A",
+        "gradeScore": 8.1,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 4270
+        "currentPrice": 183800
       }
     ],
-    "blacklist": []
+    "blacklist": [
+      {
+        "code": "100790",
+        "name": "미래에셋벤처투자",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "027360",
+        "name": "아주IB투자",
+        "reasons": [
+          "공매도 과열",
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "126640",
+        "name": "화신정공",
+        "reasons": [
+          "투자 주의",
+          "공매도 과열"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      }
+    ]
   },
   {
     "date": "2026-12-23",
