@@ -1,7 +1,7 @@
 window.__MARKET_ANALYZE_MANIFEST__ = {
-  "latestDate": "20261224",
-  "latestFile": "store/results/result-20261224.js",
-  "generatedAt": "2026-12-24T05:07:30+00:00",
+  "latestDate": "20261225",
+  "latestFile": "store/results/result-20261225.js",
+  "generatedAt": "2026-12-25T05:14:23+00:00",
   "availableDates": [
     "20260523",
     "20260524",
@@ -156,7 +156,8 @@ window.__MARKET_ANALYZE_MANIFEST__ = {
     "20261221",
     "20261222",
     "20261223",
-    "20261224"
+    "20261224",
+    "20261225"
   ],
   "schemaVersion": "1.2.2"
 };
