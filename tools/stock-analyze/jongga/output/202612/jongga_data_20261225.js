@@ -1,7 +1,7 @@
 window.JONGGA_DAILY_DATA = window.JONGGA_DAILY_DATA || {};
 window.JONGGA_DAILY_DATA["2026-12-25"] = {
   "schemaVersion": "jongga_result.v1",
-  "generatedAt": "2026-12-25T06:12:17+00:00",
+  "generatedAt": "2026-12-25T08:42:37+00:00",
   "variant": "stable",
   "payloadSourceMode": "live",
   "rebuildable": true,
@@ -26,58 +26,58 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
       "failed": 0,
       "stale": 0,
       "manual": 12,
-      "fallback": 0,
+      "fallback": 1,
       "slots": 1
     },
     "failedKeys": [
-      "toss 005380: HTTP Error 400: Bad Request",
-      "toss 480200: HTTP Error 400: Bad Request",
-      "toss 027360: HTTP Error 400: Bad Request",
-      "toss 018260: HTTP Error 400: Bad Request",
-      "toss 005930: HTTP Error 400: Bad Request",
-      "toss 000660: HTTP Error 400: Bad Request",
-      "toss 009150: HTTP Error 400: Bad Request",
       "toss 064400: HTTP Error 400: Bad Request",
-      "toss 012330: HTTP Error 400: Bad Request",
-      "toss 053800: HTTP Error 400: Bad Request",
-      "toss 402340: HTTP Error 400: Bad Request",
-      "toss 066570: HTTP Error 400: Bad Request",
-      "toss 006400: HTTP Error 400: Bad Request",
-      "toss 273940: HTTP Error 400: Bad Request",
+      "toss 000660: HTTP Error 400: Bad Request",
+      "toss 005930: HTTP Error 400: Bad Request",
+      "toss 480200: HTTP Error 400: Bad Request",
+      "toss 005380: HTTP Error 400: Bad Request",
+      "toss 018260: HTTP Error 400: Bad Request",
+      "toss 009150: HTTP Error 400: Bad Request",
+      "toss 027360: HTTP Error 400: Bad Request",
       "toss 263860: HTTP Error 400: Bad Request",
+      "toss 402340: HTTP Error 400: Bad Request",
       "toss 100790: HTTP Error 400: Bad Request",
-      "toss 000270: HTTP Error 400: Bad Request",
-      "toss 307950: HTTP Error 400: Bad Request",
+      "toss 273940: HTTP Error 400: Bad Request",
+      "toss 053800: HTTP Error 400: Bad Request",
+      "toss 066570: HTTP Error 400: Bad Request",
+      "toss 012330: HTTP Error 400: Bad Request",
+      "toss 006400: HTTP Error 400: Bad Request",
       "toss 090460: HTTP Error 400: Bad Request",
-      "toss 356680: HTTP Error 400: Bad Request",
       "toss 036930: HTTP Error 400: Bad Request",
-      "toss 034020: HTTP Error 400: Bad Request",
+      "toss 307950: HTTP Error 400: Bad Request",
       "toss 126640: HTTP Error 400: Bad Request",
-      "kind 005930: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "kind 005380: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "kind 027360: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "kind 064400: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "kind 018260: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "kind 100790: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "kind 066570: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "kind 307950: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "kind 126640: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "kind 027360: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "kind 100790: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "kind 064400: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
-      "blacklist kind 064400: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://kind.krx.co.kr/disclosureSimpleSearch.do?method=disclosureSimpleSearchMain\", waiting until \"domcontentloaded\"\n",
+      "toss 034020: HTTP Error 400: Bad Request",
+      "toss 356680: HTTP Error 400: Bad Request",
+      "toss 000270: HTTP Error 400: Bad Request",
+      "kind 005930: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 005380: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 027360: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 064400: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 018260: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 100790: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 066570: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 307950: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 126640: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 027360: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 100790: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 064400: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "blacklist kind 064400: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
       "blacklist kind 100790: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
       "blacklist kind 307950: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
       "blacklist kind 027360: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
       "blacklist kind 053800: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
-      "news 064400: HTTP Error 410: 410",
+      "news 027360: HTTP Error 410: 410",
       "news 005380: HTTP Error 410: 410",
       "news 005930: HTTP Error 410: 410",
-      "news 027360: HTTP Error 410: 410",
+      "news 064400: HTTP Error 410: 410",
       "news 100790: HTTP Error 410: 410",
+      "news 018260: HTTP Error 410: 410",
       "news 066570: HTTP Error 410: 410",
       "news 307950: HTTP Error 410: 410",
-      "news 018260: HTTP Error 410: 410",
       "news 126640: HTTP Error 410: 410"
     ],
     "staleKeys": [],
@@ -85,7 +85,9 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
       "toss_metrics",
       "event_filters"
     ],
-    "fallbackKeys": [],
+    "fallbackKeys": [
+      "overtime_price"
+    ],
     "providerHealth": {
       "naver_mobile": {
         "ok": 23
@@ -121,17 +123,29 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
       "cnbc_quote": {
         "ok": 1
       },
+      "naver_overtime_board": {
+        "fallback": 1
+      },
       "krx_pykrx_short_balance": {
         "ok": 14
       }
     },
-    "fallbackUsage": [],
+    "fallbackUsage": [
+      {
+        "key": "overtime_price",
+        "provider": "naver_overtime_board",
+        "layer": "session_close",
+        "fallbackLevel": 1,
+        "confidence": 0.4,
+        "stale": false
+      }
+    ],
     "collectionLog": [
       {
         "step": "vkospi_quote",
         "label": "VKOSPI 수집",
         "status": "ok",
-        "durationMs": 973.8,
+        "durationMs": 1266.0,
         "detail": "VKOSPI",
         "count": 1
       },
@@ -139,7 +153,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
         "step": "macro_quotes",
         "label": "글로벌 매크로 지표 수집",
         "status": "ok",
-        "durationMs": 502.3,
+        "durationMs": 592.8,
         "detail": "Yahoo chart 5종",
         "count": 5
       },
@@ -147,35 +161,43 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
         "step": "gap_score",
         "label": "갭 스코어 계산",
         "status": "ok",
-        "durationMs": 0.1,
+        "durationMs": 0.0,
         "detail": "G-C 🟡"
       },
       {
         "step": "kospi_history",
         "label": "KOSPI 히스토리 수집",
         "status": "ok",
-        "durationMs": 1649.9,
+        "durationMs": 1308.1,
         "count": 90
       },
       {
         "step": "market_context",
         "label": "시장 레짐 계산",
         "status": "ok",
-        "durationMs": 665.4,
+        "durationMs": 778.2,
         "detail": "박스권 ⚠️ (거시 완충)"
       },
       {
         "step": "top_trading",
         "label": "거래대금 상위 종목 수집",
         "status": "ok",
-        "durationMs": 48056.8,
+        "durationMs": 45107.6,
         "count": 23
+      },
+      {
+        "step": "overtime_price",
+        "label": "시간외 단일가 종가 보강",
+        "status": "fallback",
+        "durationMs": 805.6,
+        "detail": "정규장 종가로 대체",
+        "count": 0
       },
       {
         "step": "short_balance_trend",
         "label": "대차잔고(공매도) 추이 보강 (대형주)",
         "status": "ok",
-        "durationMs": 36134.5,
+        "durationMs": 29103.3,
         "detail": "후보 14종목 중 14건 수집",
         "count": 14
       },
@@ -183,7 +205,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
         "step": "stock_snapshots",
         "label": "종목 상세 스냅샷 수집",
         "status": "ok",
-        "durationMs": 8199.3,
+        "durationMs": 6489.2,
         "detail": "성공 23 / 실패 0",
         "count": 23
       },
@@ -191,7 +213,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
         "step": "http_enrichment",
         "label": "토스 API 보강 수집",
         "status": "partial",
-        "durationMs": 7334.6,
+        "durationMs": 5612.4,
         "detail": "direct-http · 체결강도 0 / 호가 0 / 틱프록시 0",
         "count": 23
       },
@@ -199,7 +221,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
         "step": "entry_scoring",
         "label": "전략별 후보 계산",
         "status": "ok",
-        "durationMs": 272907.1,
+        "durationMs": 272895.3,
         "detail": "pullback 3, breakout 1, accumulation 3, reversal 3",
         "count": 10
       },
@@ -207,7 +229,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
         "step": "browser_enrichment",
         "label": "KIND 브라우저 보강",
         "status": "partial",
-        "durationMs": 90446.4,
+        "durationMs": 90540.9,
         "detail": "playwright-chromium · KIND 0",
         "count": 3
       },
@@ -223,7 +245,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
         "step": "blacklist_check",
         "label": "공매도 과열·투자 주의 검증",
         "status": "partial",
-        "durationMs": 168251.6,
+        "durationMs": 160694.5,
         "detail": "확정 1 · 미확인 0",
         "count": 10
       }
@@ -278,7 +300,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
           },
           {
             "item": "갭 스코어",
-            "value": "G-C 🟡 (+0.0점)"
+            "value": "G-C 🟡 (-1.5점)"
           },
           {
             "item": "갭 조정",
@@ -374,11 +396,11 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
           },
           {
             "indicator": "원달러 환율 변화",
-            "actualValue": "-9.13원",
-            "baseScore": "+1점",
+            "actualValue": "-4.39원",
+            "baseScore": "+0점",
             "weight": "×1.5",
-            "formula": "+1 × 1.5 = +1.5점",
-            "weightedScore": "+1.5점"
+            "formula": "+0 × 1.5 = +0.0점",
+            "weightedScore": "+0.0점"
           },
           {
             "indicator": "SOX 전일 변화율",
@@ -389,7 +411,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
             "weightedScore": "-2.0점"
           }
         ],
-        "totalScore": "+0.0점",
+        "totalScore": "-1.5점",
         "grade": "G-C 🟡",
         "code": "G-C",
         "entryAdjustment": "✅ 70% 진입 / ⚠️ 50% 진입",
@@ -1680,12 +1702,12 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
                 "supplyTrendScore": 2.0,
                 "shortBalanceChangePct": 13.663605886817914
               },
-              "evaluatedAt": "2026-12-25T15:07:58+09:00",
+              "evaluatedAt": "2026-12-25T17:38:26+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 2,
@@ -3060,12 +3082,12 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
                 "foreignRate": 0.77,
                 "supplyTrendScore": 2.0
               },
-              "evaluatedAt": "2026-12-25T15:07:58+09:00",
+              "evaluatedAt": "2026-12-25T17:38:26+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 3,
@@ -4373,12 +4395,12 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
                 "supplyTrendScore": 2.0,
                 "shortBalanceChangePct": 62.25504458402506
               },
-              "evaluatedAt": "2026-12-25T15:07:58+09:00",
+              "evaluatedAt": "2026-12-25T17:38:26+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           }
         ],
         "breakout": [
@@ -4988,7 +5010,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
               "selectionBasis": "historical_profile_ev",
               "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 13건)",
               "sampleCount": 13,
-              "ev": -1.7822
+              "ev": -1.6782
             },
             "recommendedStage": {
               "stageKey": "swing",
@@ -5065,12 +5087,12 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
                 "foreignRate": 0.9,
                 "supplyTrendScore": 2.0
               },
-              "evaluatedAt": "2026-12-25T15:07:58+09:00",
+              "evaluatedAt": "2026-12-25T17:38:26+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           }
         ],
         "accumulation": [
@@ -5755,7 +5777,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
               "selectionBasis": "historical_profile_ev",
               "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 58건)",
               "sampleCount": 58,
-              "ev": -1.6361
+              "ev": -1.6215
             },
             "recommendedStage": {
               "stageKey": "premarket",
@@ -5813,12 +5835,12 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
                 "foreignRate": 28.52,
                 "supplyTrendScore": 2.0
               },
-              "evaluatedAt": "2026-12-25T15:07:58+09:00",
+              "evaluatedAt": "2026-12-25T17:38:26+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 2,
@@ -6522,7 +6544,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
               "selectionBasis": "historical_profile_ev",
               "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 58건)",
               "sampleCount": 58,
-              "ev": -1.6361
+              "ev": -1.6215
             },
             "recommendedStage": {
               "stageKey": "premarket",
@@ -6584,12 +6606,12 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
                 "foreignRate": 0.9,
                 "supplyTrendScore": 2.0
               },
-              "evaluatedAt": "2026-12-25T15:07:58+09:00",
+              "evaluatedAt": "2026-12-25T17:38:26+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 3,
@@ -7293,7 +7315,7 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
               "selectionBasis": "historical_profile_ev",
               "reasonSummary": "리플레이 평균 수익률 기준 최적 프로필입니다. (과거 58건)",
               "sampleCount": 58,
-              "ev": -1.6361
+              "ev": -1.6215
             },
             "recommendedStage": {
               "stageKey": "premarket",
@@ -7355,12 +7377,12 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
                 "supplyTrendScore": 2.0,
                 "shortBalanceChangePct": 13.663605886817914
               },
-              "evaluatedAt": "2026-12-25T15:07:58+09:00",
+              "evaluatedAt": "2026-12-25T17:38:26+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           }
         ],
         "reversal": [
@@ -7944,12 +7966,12 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
                 "foreignRate": 0.9,
                 "supplyTrendScore": 2.0
               },
-              "evaluatedAt": "2026-12-25T15:07:58+09:00",
+              "evaluatedAt": "2026-12-25T17:38:26+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 2,
@@ -8529,12 +8551,12 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
                 "foreignRate": 0.77,
                 "supplyTrendScore": 2.0
               },
-              "evaluatedAt": "2026-12-25T15:07:58+09:00",
+              "evaluatedAt": "2026-12-25T17:38:26+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 3,
@@ -9117,12 +9139,12 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
                 "supplyTrendScore": 2.0,
                 "shortBalanceChangePct": 13.663605886817914
               },
-              "evaluatedAt": "2026-12-25T15:07:58+09:00",
+              "evaluatedAt": "2026-12-25T17:38:26+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           }
         ],
         "swing": []
@@ -9140,10 +9162,11 @@ window.JONGGA_DAILY_DATA["2026-12-25"] = {
   "analysisDate": "2026-12-25",
   "pointInTime": true,
   "pointInTimeStatus": "confirmed",
-  "analysisSession": "1500",
-  "analysisSessionLabel": "3시 분석",
+  "analysisSession": "1730",
+  "analysisSessionLabel": "5시반 분석",
   "sessionSources": [
-    "1500"
+    "1500",
+    "1730"
   ],
   "rescoreMeta": {
     "rescoredRules": {
