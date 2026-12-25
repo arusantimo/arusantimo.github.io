@@ -1398,5 +1398,25 @@
     "activeFrom": "2026-12-23T15:00:00+09:00",
     "activeUntil": "2026-12-23T15:00:00+09:00",
     "finalStatus": "cancelled"
+  },
+  {
+    "orderId": "20261222|stable|accumulation|018260-stop_touch",
+    "runId": "replay-20261223-060543-305ec57a",
+    "date": "2026-12-22",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "018260",
+    "name": "삼성에스디에스",
+    "side": "SELL",
+    "orderType": "STOP",
+    "requestedAt": "2026-12-24T15:00:00+09:00",
+    "requestedPrice": 284500.0,
+    "quantityPct": 80.0,
+    "reason": "스윙 손절가 이탈",
+    "sourceEntryKey": "20261222|stable|accumulation|018260",
+    "stageKey": "stop",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-24T15:00:00+09:00",
+    "activeUntil": "2026-12-24T15:00:00+09:00"
   }
 ]
