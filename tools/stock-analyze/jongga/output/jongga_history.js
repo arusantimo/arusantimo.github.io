@@ -1,5 +1,132 @@
 window.JONGGA_HISTORY_INDEX = [
   {
+    "date": "2026-12-28",
+    "variant": "stable",
+    "variantLabel": "현재 버전",
+    "jsFile": "jongga/output/202612/jongga_data_20261228.js",
+    "jsonFile": "jongga/output/202612/latest_20261228.json",
+    "inputArchiveFile": "jongga/output/archive/202612/inputs_20261228.json",
+    "inputArchiveVersion": "jongga_inputs.v1",
+    "payloadSourceMode": "live",
+    "rebuildable": true,
+    "generatedAt": "2026-12-28T06:05:11+00:00",
+    "pointInTime": true,
+    "pointInTimeStatus": "confirmed",
+    "status": "partial",
+    "buyCount": 10,
+    "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "셀트리온",
+        "code": "068270",
+        "score": 10.5,
+        "signalScore": 10.5,
+        "strictScore": 10.5,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 8.4,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G4)",
+        "entryEligible": false,
+        "currentPrice": 222500
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 8.5,
+        "signalScore": 8.5,
+        "strictScore": 8.5,
+        "scoreMax": 13.0,
+        "grade": "B",
+        "gradeScore": 6.8,
+        "statusLabel": "진입 가능(B·조건부)",
+        "entryEligible": true,
+        "currentPrice": 105900
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 7.4,
+        "signalScore": 7.4,
+        "strictScore": 7.4,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.2,
+        "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
+        "entryEligible": false,
+        "currentPrice": 105900
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "GC메디아이",
+        "code": "032620",
+        "score": 7.5,
+        "signalScore": 7.5,
+        "strictScore": 7.5,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 10.0,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 4715
+      }
+    ],
+    "blacklist": [
+      {
+        "code": "100790",
+        "name": "미래에셋벤처투자",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "053800",
+        "name": "안랩",
+        "reasons": [
+          "투자 주의",
+          "공매도 과열"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "263860",
+        "name": "지니언스",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "060720",
+        "name": "KH바텍",
+        "reasons": [
+          "투자 주의",
+          "공매도 과열"
+        ],
+        "sources": [
+          "kind",
+          "entry"
+        ],
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "variant": "stable",
     "variantLabel": "현재 버전",
