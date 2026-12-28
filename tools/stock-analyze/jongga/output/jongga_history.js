@@ -9,12 +9,27 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-28T06:05:11+00:00",
+    "generatedAt": "2026-12-28T08:35:18+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 12,
     "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "삼성전자",
+        "code": "005930",
+        "score": 11.0,
+        "signalScore": 11.0,
+        "strictScore": 11.0,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 8.8,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G2, G3, G13)",
+        "entryEligible": false,
+        "currentPrice": 179000
+      },
       {
         "strategy": "pullback",
         "scoreScope": "pullback",
@@ -28,66 +43,85 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 8.4,
         "statusLabel": "매매금지(핵심 Gate 미충족: G0, G1, G4)",
         "entryEligible": false,
-        "currentPrice": 222500
+        "currentPrice": 220000
       },
       {
         "strategy": "pullback",
         "scoreScope": "pullback",
-        "name": "LG씨엔에스",
-        "code": "064400",
-        "score": 8.5,
-        "signalScore": 8.5,
-        "strictScore": 8.5,
+        "name": "미래에셋벤처투자",
+        "code": "100790",
+        "score": 9.3,
+        "signalScore": 9.3,
+        "strictScore": 9.3,
         "scoreMax": 13.0,
-        "grade": "B",
-        "gradeScore": 6.8,
-        "statusLabel": "진입 가능(B·조건부)",
+        "grade": "S",
+        "gradeScore": 8.5,
+        "statusLabel": "강력매수",
         "entryEligible": true,
-        "currentPrice": 105900
+        "currentPrice": 24500
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "미래에셋벤처투자",
+        "code": "100790",
+        "score": 7.0,
+        "signalScore": 7.0,
+        "strictScore": 7.0,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.4,
+        "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
+        "entryEligible": false,
+        "currentPrice": 24500
       },
       {
         "strategy": "accumulation",
         "scoreScope": "accumulation",
         "name": "LG씨엔에스",
         "code": "064400",
-        "score": 7.4,
-        "signalScore": 7.4,
-        "strictScore": 7.4,
+        "score": 6.6,
+        "signalScore": 6.6,
+        "strictScore": 6.6,
         "scoreMax": 14.0,
         "grade": "B",
-        "gradeScore": 6.2,
+        "gradeScore": 5.5,
         "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
         "entryEligible": false,
-        "currentPrice": 105900
+        "currentPrice": 104600
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "SK스퀘어",
+        "code": "402340",
+        "score": 6.6,
+        "signalScore": 6.6,
+        "strictScore": 6.6,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 5.5,
+        "statusLabel": "관심후보",
+        "entryEligible": false,
+        "currentPrice": 684000
       },
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
         "name": "GC메디아이",
         "code": "032620",
-        "score": 7.5,
-        "signalScore": 7.5,
-        "strictScore": 7.5,
+        "score": 6.6,
+        "signalScore": 6.6,
+        "strictScore": 6.6,
         "scoreMax": 10.0,
         "grade": "S",
-        "gradeScore": 10.0,
+        "gradeScore": 9.4,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 4715
+        "currentPrice": 4440
       }
     ],
     "blacklist": [
-      {
-        "code": "100790",
-        "name": "미래에셋벤처투자",
-        "reasons": [
-          "투자 주의"
-        ],
-        "sources": [
-          "kind"
-        ],
-        "status": "confirmed"
-      },
       {
         "code": "053800",
         "name": "안랩",
