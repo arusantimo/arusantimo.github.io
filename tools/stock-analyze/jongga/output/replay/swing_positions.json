@@ -62,18 +62,6 @@
   {
     "runId": "replay-20261222-061336-2f8f8375",
     "entryDate": "2026-12-21",
-    "code": "028050",
-    "name": "삼성E&A",
-    "strategy": "accumulation",
-    "entryPrice": 72272.2,
-    "swingTargetPrice": 80142.0,
-    "stopPrice": 70034.0,
-    "qtyPct": 80.0,
-    "sourceEntryKey": "20261221|stable|accumulation|028050"
-  },
-  {
-    "runId": "replay-20261222-061336-2f8f8375",
-    "entryDate": "2026-12-21",
     "code": "035420",
     "name": "NAVER",
     "strategy": "accumulation",
@@ -106,5 +94,29 @@
     "stopPrice": 431165.0,
     "qtyPct": 60.0,
     "sourceEntryKey": "20261223|stable|accumulation|012330"
+  },
+  {
+    "runId": "replay-20261229-060551-bee8eeae",
+    "entryDate": "2026-12-28",
+    "code": "064400",
+    "name": "LG씨엔에스",
+    "strategy": "accumulation",
+    "entryPrice": 104704.6,
+    "swingTargetPrice": 116106.0,
+    "stopPrice": 100939.0,
+    "qtyPct": 35.0,
+    "sourceEntryKey": "20261228|stable|accumulation|064400"
+  },
+  {
+    "runId": "replay-20261229-060551-bee8eeae",
+    "entryDate": "2026-12-28",
+    "code": "100790",
+    "name": "미래에셋벤처투자",
+    "strategy": "accumulation",
+    "entryPrice": 24524.5,
+    "swingTargetPrice": 27195.0,
+    "stopPrice": 23642.0,
+    "qtyPct": 35.0,
+    "sourceEntryKey": "20261228|stable|accumulation|100790"
   }
 ]

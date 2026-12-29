@@ -523,5 +523,26 @@
     "barLow": 461000.0,
     "barClose": 473500.0,
     "fillRule": "time_stop_0915_market"
+  },
+  {
+    "orderId": "20261221|stable|accumulation|028050-stop_touch",
+    "sourceEntryKey": "20261221|stable|accumulation|028050",
+    "strategy": "accumulation",
+    "code": "028050",
+    "name": "삼성E&A",
+    "side": "SELL",
+    "stageKey": "stop",
+    "reason": "스윙 손절가 이탈",
+    "fillStatus": "filled",
+    "filledAt": "2026-12-28T15:00:00+09:00",
+    "fillPrice": 70034.0,
+    "filledQuantityPct": 80.0,
+    "slippagePct": 0.0,
+    "barTimestamp": "2026-12-28T15:00:00+09:00",
+    "barOpen": 70400.0,
+    "barHigh": 70800.0,
+    "barLow": 68300.0,
+    "barClose": 68300.0,
+    "fillRule": "stop_touch"
   }
 ]

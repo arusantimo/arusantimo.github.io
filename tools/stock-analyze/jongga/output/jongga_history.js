@@ -1,5 +1,164 @@
 window.JONGGA_HISTORY_INDEX = [
   {
+    "date": "2026-12-29",
+    "variant": "stable",
+    "variantLabel": "현재 버전",
+    "jsFile": "jongga/output/202612/jongga_data_20261229.js",
+    "jsonFile": "jongga/output/202612/latest_20261229.json",
+    "inputArchiveFile": "jongga/output/archive/202612/inputs_20261229.json",
+    "inputArchiveVersion": "jongga_inputs.v1",
+    "payloadSourceMode": "live",
+    "rebuildable": true,
+    "generatedAt": "2026-12-29T06:05:31+00:00",
+    "pointInTime": true,
+    "pointInTimeStatus": "confirmed",
+    "status": "partial",
+    "buyCount": 10,
+    "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 10.3,
+        "signalScore": 10.3,
+        "strictScore": 10.3,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 8.2,
+        "statusLabel": "매수추천",
+        "entryEligible": true,
+        "currentPrice": 102500
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "서진시스템",
+        "code": "178320",
+        "score": 9.3,
+        "signalScore": 9.3,
+        "strictScore": 9.3,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 8.5,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, G3, G6, G13)",
+        "entryEligible": false,
+        "currentPrice": 34850
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "삼성전자",
+        "code": "005930",
+        "score": 9.8,
+        "signalScore": 9.8,
+        "strictScore": 9.8,
+        "scoreMax": 14.0,
+        "grade": "A",
+        "gradeScore": 8.2,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
+        "entryEligible": false,
+        "currentPrice": 180300
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "SK하이닉스",
+        "code": "000660",
+        "score": 8.6,
+        "signalScore": 8.6,
+        "strictScore": 8.6,
+        "scoreMax": 14.0,
+        "grade": "A",
+        "gradeScore": 7.2,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
+        "entryEligible": false,
+        "currentPrice": 1154000
+      },
+      {
+        "strategy": "breakout",
+        "scoreScope": "breakout",
+        "name": "한화솔루션",
+        "code": "009830",
+        "score": 4.4,
+        "signalScore": 4.4,
+        "strictScore": 4.4,
+        "scoreMax": 12.5,
+        "grade": "C",
+        "gradeScore": 4.6,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G2, G6)",
+        "entryEligible": false,
+        "currentPrice": 27100
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "서진시스템",
+        "code": "178320",
+        "score": 7.5,
+        "signalScore": 7.5,
+        "strictScore": 7.5,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 10.0,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 34850
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "한화솔루션",
+        "code": "009830",
+        "score": 6.6,
+        "signalScore": 6.6,
+        "strictScore": 6.6,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 9.4,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 27100
+      }
+    ],
+    "blacklist": [
+      {
+        "code": "027360",
+        "name": "아주IB투자",
+        "reasons": [
+          "공매도 과열",
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "263860",
+        "name": "지니언스",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "347700",
+        "name": "스피어",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "variant": "stable",
     "variantLabel": "현재 버전",
