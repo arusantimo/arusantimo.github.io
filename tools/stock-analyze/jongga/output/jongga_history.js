@@ -9,11 +9,11 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-29T06:05:31+00:00",
+    "generatedAt": "2026-12-29T08:35:35+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 11,
     "topRecommendations": [
       {
         "strategy": "pullback",
@@ -28,7 +28,7 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 8.2,
         "statusLabel": "매수추천",
         "entryEligible": true,
-        "currentPrice": 102500
+        "currentPrice": 102800
       },
       {
         "strategy": "pullback",
@@ -43,7 +43,22 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 8.5,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, G3, G6, G13)",
         "entryEligible": false,
-        "currentPrice": 34850
+        "currentPrice": 35150
+      },
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "아주IB투자",
+        "code": "027360",
+        "score": 9.3,
+        "signalScore": 9.3,
+        "strictScore": 9.3,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 8.5,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G8)",
+        "entryEligible": false,
+        "currentPrice": 5150
       },
       {
         "strategy": "accumulation",
@@ -58,52 +73,37 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 8.2,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
         "entryEligible": false,
-        "currentPrice": 180300
+        "currentPrice": 180700
       },
       {
         "strategy": "accumulation",
         "scoreScope": "accumulation",
         "name": "SK하이닉스",
         "code": "000660",
-        "score": 8.6,
-        "signalScore": 8.6,
-        "strictScore": 8.6,
+        "score": 7.8,
+        "signalScore": 7.8,
+        "strictScore": 7.8,
         "scoreMax": 14.0,
-        "grade": "A",
-        "gradeScore": 7.2,
+        "grade": "B",
+        "gradeScore": 6.5,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
         "entryEligible": false,
-        "currentPrice": 1154000
+        "currentPrice": 1162000
       },
       {
         "strategy": "breakout",
         "scoreScope": "breakout",
-        "name": "한화솔루션",
-        "code": "009830",
-        "score": 4.4,
-        "signalScore": 4.4,
-        "strictScore": 4.4,
+        "name": "HD현대에너지솔루션",
+        "code": "322000",
+        "score": 5.6,
+        "signalScore": 5.6,
+        "strictScore": 5.6,
         "scoreMax": 12.5,
-        "grade": "C",
-        "gradeScore": 4.6,
+        "grade": "B",
+        "gradeScore": 6.6,
         "statusLabel": "매매금지(핵심 Gate 미충족: G2, G6)",
         "entryEligible": false,
-        "currentPrice": 27100
-      },
-      {
-        "strategy": "reversal",
-        "scoreScope": "reversal",
-        "name": "서진시스템",
-        "code": "178320",
-        "score": 7.5,
-        "signalScore": 7.5,
-        "strictScore": 7.5,
-        "scoreMax": 10.0,
-        "grade": "S",
-        "gradeScore": 10.0,
-        "statusLabel": "매매금지",
-        "entryEligible": false,
-        "currentPrice": 34850
+        "currentPrice": 111500
       },
       {
         "strategy": "reversal",
@@ -118,22 +118,25 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 9.4,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 27100
+        "currentPrice": 27800
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "서진시스템",
+        "code": "178320",
+        "score": 6.6,
+        "signalScore": 6.6,
+        "strictScore": 6.6,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 9.4,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 35150
       }
     ],
     "blacklist": [
-      {
-        "code": "027360",
-        "name": "아주IB투자",
-        "reasons": [
-          "공매도 과열",
-          "투자 주의"
-        ],
-        "sources": [
-          "kind"
-        ],
-        "status": "confirmed"
-      },
       {
         "code": "263860",
         "name": "지니언스",
