@@ -9,12 +9,27 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2026-12-30T06:13:36+00:00",
+    "generatedAt": "2026-12-30T08:35:02+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
-    "buyCount": 10,
+    "buyCount": 13,
     "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 9.6,
+        "signalScore": 9.6,
+        "strictScore": 9.6,
+        "scoreMax": 13.0,
+        "grade": "A",
+        "gradeScore": 7.7,
+        "statusLabel": "진입 가능(B·조건부)",
+        "entryEligible": true,
+        "currentPrice": 107000
+      },
       {
         "strategy": "pullback",
         "scoreScope": "pullback",
@@ -26,24 +41,9 @@ window.JONGGA_HISTORY_INDEX = [
         "scoreMax": 13.0,
         "grade": "S",
         "gradeScore": 8.5,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G1, G3)",
+        "statusLabel": "매매금지(핵심 Gate 미충족: G1, G3, G8, G13)",
         "entryEligible": false,
-        "currentPrice": 37550
-      },
-      {
-        "strategy": "pullback",
-        "scoreScope": "pullback",
-        "name": "미래에셋벤처투자",
-        "code": "100790",
-        "score": 9.3,
-        "signalScore": 9.3,
-        "strictScore": 9.3,
-        "scoreMax": 13.0,
-        "grade": "S",
-        "gradeScore": 8.5,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G8)",
-        "entryEligible": false,
-        "currentPrice": 26600
+        "currentPrice": 38050
       },
       {
         "strategy": "pullback",
@@ -65,15 +65,30 @@ window.JONGGA_HISTORY_INDEX = [
         "scoreScope": "accumulation",
         "name": "SK스퀘어",
         "code": "402340",
-        "score": 8.1,
-        "signalScore": 8.1,
-        "strictScore": 8.1,
+        "score": 9.5,
+        "signalScore": 9.5,
+        "strictScore": 9.5,
         "scoreMax": 14.0,
-        "grade": "B",
-        "gradeScore": 6.8,
+        "grade": "A",
+        "gradeScore": 7.9,
         "statusLabel": "관심후보",
         "entryEligible": false,
-        "currentPrice": 679000
+        "currentPrice": 685000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "NAVER",
+        "code": "035420",
+        "score": 7.9,
+        "signalScore": 7.9,
+        "strictScore": 7.9,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.6,
+        "statusLabel": "관심후보",
+        "entryEligible": false,
+        "currentPrice": 155300
       },
       {
         "strategy": "accumulation",
@@ -88,67 +103,52 @@ window.JONGGA_HISTORY_INDEX = [
         "gradeScore": 5.8,
         "statusLabel": "매매금지(핵심 Gate 미충족: G1, Q1)",
         "entryEligible": false,
-        "currentPrice": 472500
-      },
-      {
-        "strategy": "accumulation",
-        "scoreScope": "accumulation",
-        "name": "한화솔루션",
-        "code": "009830",
-        "score": 6.6,
-        "signalScore": 6.6,
-        "strictScore": 6.6,
-        "scoreMax": 14.0,
-        "grade": "B",
-        "gradeScore": 5.5,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G4, Q1)",
-        "entryEligible": false,
-        "currentPrice": 27150
+        "currentPrice": 472000
       },
       {
         "strategy": "breakout",
         "scoreScope": "breakout",
-        "name": "서진시스템",
-        "code": "178320",
-        "score": 4.3,
-        "signalScore": 4.3,
-        "strictScore": 4.3,
+        "name": "에코프로머티",
+        "code": "450080",
+        "score": 4.5,
+        "signalScore": 4.5,
+        "strictScore": 4.5,
         "scoreMax": 12.5,
         "grade": "C",
-        "gradeScore": 5.1,
-        "statusLabel": "매매금지(핵심 Gate 미충족: G2)",
+        "gradeScore": 5.3,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G2, G6)",
         "entryEligible": false,
-        "currentPrice": 37550
+        "currentPrice": 39800
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 5.7,
+        "signalScore": 5.7,
+        "strictScore": 5.7,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 8.1,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 107000
       },
       {
         "strategy": "reversal",
         "scoreScope": "reversal",
         "name": "삼성SDI",
         "code": "006400",
-        "score": 6.6,
-        "signalScore": 6.6,
-        "strictScore": 6.6,
+        "score": 5.7,
+        "signalScore": 5.7,
+        "strictScore": 5.7,
         "scoreMax": 10.0,
-        "grade": "S",
-        "gradeScore": 9.4,
+        "grade": "A",
+        "gradeScore": 8.1,
         "statusLabel": "매매금지",
         "entryEligible": false,
-        "currentPrice": 472500
-      },
-      {
-        "strategy": "reversal",
-        "scoreScope": "reversal",
-        "name": "한국정보인증",
-        "code": "053300",
-        "score": 6.1,
-        "signalScore": 6.1,
-        "strictScore": 6.1,
-        "scoreMax": 10.0,
-        "grade": "S",
-        "gradeScore": 8.7,
-        "statusLabel": "매매금지",
-        "entryEligible": false,
-        "currentPrice": 10300
+        "currentPrice": 472000
       },
       {
         "strategy": "reversal",
@@ -166,7 +166,30 @@ window.JONGGA_HISTORY_INDEX = [
         "currentPrice": 37550
       }
     ],
-    "blacklist": []
+    "blacklist": [
+      {
+        "code": "100790",
+        "name": "미래에셋벤처투자",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "053300",
+        "name": "한국정보인증",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      }
+    ]
   },
   {
     "date": "2026-12-29",
