@@ -96,27 +96,15 @@
     "sourceEntryKey": "20261223|stable|accumulation|012330"
   },
   {
-    "runId": "replay-20261229-060551-bee8eeae",
-    "entryDate": "2026-12-28",
-    "code": "064400",
-    "name": "LG씨엔에스",
-    "strategy": "accumulation",
-    "entryPrice": 104704.6,
-    "swingTargetPrice": 116106.0,
-    "stopPrice": 100939.0,
-    "qtyPct": 35.0,
-    "sourceEntryKey": "20261228|stable|accumulation|064400"
-  },
-  {
-    "runId": "replay-20261229-060551-bee8eeae",
-    "entryDate": "2026-12-28",
-    "code": "100790",
-    "name": "미래에셋벤처투자",
-    "strategy": "accumulation",
-    "entryPrice": 24524.5,
-    "swingTargetPrice": 27195.0,
-    "stopPrice": 23642.0,
-    "qtyPct": 35.0,
-    "sourceEntryKey": "20261228|stable|accumulation|100790"
+    "runId": "replay-20261230-061354-2cffbeb5",
+    "entryDate": "2026-12-29",
+    "code": "322000",
+    "name": "HD현대에너지솔루션",
+    "strategy": "breakout",
+    "entryPrice": 111611.5,
+    "swingTargetPrice": 126552.0,
+    "stopPrice": 108600.0,
+    "qtyPct": 60.0,
+    "sourceEntryKey": "20261229|stable|breakout|322000"
   }
 ]
