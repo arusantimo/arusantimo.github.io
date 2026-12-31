@@ -1238,5 +1238,25 @@
     "activeFrom": "2026-12-30T15:00:00+09:00",
     "activeUntil": "2026-12-30T15:00:00+09:00",
     "finalStatus": "cancelled"
+  },
+  {
+    "orderId": "20261229|stable|breakout|322000-stop_touch",
+    "runId": "replay-20261230-061354-2cffbeb5",
+    "date": "2026-12-29",
+    "variant": "stable",
+    "strategy": "breakout",
+    "code": "322000",
+    "name": "HD현대에너지솔루션",
+    "side": "SELL",
+    "orderType": "STOP",
+    "requestedAt": "2026-12-30T15:00:00+09:00",
+    "requestedPrice": 108600.0,
+    "quantityPct": 60.0,
+    "reason": "스윙 손절가 이탈",
+    "sourceEntryKey": "20261229|stable|breakout|322000",
+    "stageKey": "stop",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-30T15:00:00+09:00",
+    "activeUntil": "2026-12-30T15:00:00+09:00"
   }
 ]

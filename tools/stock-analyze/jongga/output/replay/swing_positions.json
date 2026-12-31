@@ -2,18 +2,6 @@
   {
     "runId": "replay-20261217-060459-2c8183ca",
     "entryDate": "2026-12-16",
-    "code": "402340",
-    "name": "SK스퀘어",
-    "strategy": "accumulation",
-    "entryPrice": 704704.0,
-    "swingTargetPrice": 781440.0,
-    "stopPrice": 675840.0,
-    "qtyPct": 80.0,
-    "sourceEntryKey": "20261216|stable|accumulation|402340"
-  },
-  {
-    "runId": "replay-20261217-060459-2c8183ca",
-    "entryDate": "2026-12-16",
     "code": "035420",
     "name": "NAVER",
     "strategy": "accumulation",
@@ -34,18 +22,6 @@
     "stopPrice": 144239.0,
     "qtyPct": 80.0,
     "sourceEntryKey": "20261217|stable|accumulation|035420"
-  },
-  {
-    "runId": "replay-20261221-060607-71e5ae7c",
-    "entryDate": "2026-12-18",
-    "code": "018260",
-    "name": "삼성에스디에스",
-    "strategy": "accumulation",
-    "entryPrice": 283783.5,
-    "swingTargetPrice": 314685.0,
-    "stopPrice": 273578.0,
-    "qtyPct": 15.0,
-    "sourceEntryKey": "20261218|stable|accumulation|018260"
   },
   {
     "runId": "replay-20261221-060607-71e5ae7c",
@@ -94,17 +70,5 @@
     "stopPrice": 431165.0,
     "qtyPct": 60.0,
     "sourceEntryKey": "20261223|stable|accumulation|012330"
-  },
-  {
-    "runId": "replay-20261230-061354-2cffbeb5",
-    "entryDate": "2026-12-29",
-    "code": "322000",
-    "name": "HD현대에너지솔루션",
-    "strategy": "breakout",
-    "entryPrice": 111611.5,
-    "swingTargetPrice": 126552.0,
-    "stopPrice": 108600.0,
-    "qtyPct": 60.0,
-    "sourceEntryKey": "20261229|stable|breakout|322000"
   }
 ]

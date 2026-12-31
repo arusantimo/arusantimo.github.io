@@ -1,5 +1,164 @@
 window.JONGGA_HISTORY_INDEX = [
   {
+    "date": "2026-12-31",
+    "variant": "stable",
+    "variantLabel": "현재 버전",
+    "jsFile": "jongga/output/202612/jongga_data_20261231.js",
+    "jsonFile": "jongga/output/202612/latest_20261231.json",
+    "inputArchiveFile": "jongga/output/archive/202612/inputs_20261231.json",
+    "inputArchiveVersion": "jongga_inputs.v1",
+    "payloadSourceMode": "live",
+    "rebuildable": true,
+    "generatedAt": "2026-12-31T06:05:06+00:00",
+    "pointInTime": true,
+    "pointInTimeStatus": "confirmed",
+    "status": "partial",
+    "buyCount": 10,
+    "topRecommendations": [
+      {
+        "strategy": "pullback",
+        "scoreScope": "pullback",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 11.0,
+        "signalScore": 11.0,
+        "strictScore": 11.0,
+        "scoreMax": 13.0,
+        "grade": "S",
+        "gradeScore": 8.8,
+        "statusLabel": "매수추천",
+        "entryEligible": true,
+        "currentPrice": 107200
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 9.1,
+        "signalScore": 9.1,
+        "strictScore": 9.1,
+        "scoreMax": 14.0,
+        "grade": "A",
+        "gradeScore": 7.6,
+        "statusLabel": "매매금지(핵심 Gate 미충족: Q1)",
+        "entryEligible": false,
+        "currentPrice": 107200
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "SK스퀘어",
+        "code": "402340",
+        "score": 8.6,
+        "signalScore": 8.6,
+        "strictScore": 8.6,
+        "scoreMax": 14.0,
+        "grade": "A",
+        "gradeScore": 7.2,
+        "statusLabel": "관심후보",
+        "entryEligible": false,
+        "currentPrice": 685000
+      },
+      {
+        "strategy": "accumulation",
+        "scoreScope": "accumulation",
+        "name": "삼성바이오로직스",
+        "code": "207940",
+        "score": 7.4,
+        "signalScore": 7.4,
+        "strictScore": 7.4,
+        "scoreMax": 14.0,
+        "grade": "B",
+        "gradeScore": 6.2,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G4, Q1)",
+        "entryEligible": false,
+        "currentPrice": 1588000
+      },
+      {
+        "strategy": "breakout",
+        "scoreScope": "breakout",
+        "name": "서진시스템",
+        "code": "178320",
+        "score": 4.3,
+        "signalScore": 4.3,
+        "strictScore": 4.3,
+        "scoreMax": 12.5,
+        "grade": "C",
+        "gradeScore": 5.1,
+        "statusLabel": "매매금지(핵심 Gate 미충족: G2)",
+        "entryEligible": false,
+        "currentPrice": 38000
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "삼성바이오로직스",
+        "code": "207940",
+        "score": 6.6,
+        "signalScore": 6.6,
+        "strictScore": 6.6,
+        "scoreMax": 10.0,
+        "grade": "S",
+        "gradeScore": 9.4,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 1588000
+      },
+      {
+        "strategy": "reversal",
+        "scoreScope": "reversal",
+        "name": "LG씨엔에스",
+        "code": "064400",
+        "score": 5.7,
+        "signalScore": 5.7,
+        "strictScore": 5.7,
+        "scoreMax": 10.0,
+        "grade": "A",
+        "gradeScore": 8.1,
+        "statusLabel": "매매금지",
+        "entryEligible": false,
+        "currentPrice": 107200
+      }
+    ],
+    "blacklist": [
+      {
+        "code": "053300",
+        "name": "한국정보인증",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "203650",
+        "name": "드림시큐리티",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "code": "263860",
+        "name": "지니언스",
+        "reasons": [
+          "투자 주의"
+        ],
+        "sources": [
+          "kind",
+          "toss"
+        ],
+        "status": "confirmed"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "variant": "stable",
     "variantLabel": "현재 버전",

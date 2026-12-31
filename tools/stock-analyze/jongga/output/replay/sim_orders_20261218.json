@@ -1678,5 +1678,25 @@
     "finalStatus": "filled",
     "activeFrom": "2026-12-23T15:00:00+09:00",
     "activeUntil": "2026-12-23T15:00:00+09:00"
+  },
+  {
+    "orderId": "20261218|stable|accumulation|018260-swing_touch",
+    "runId": "replay-20261221-060607-71e5ae7c",
+    "date": "2026-12-18",
+    "variant": "stable",
+    "strategy": "accumulation",
+    "code": "018260",
+    "name": "삼성에스디에스",
+    "side": "SELL",
+    "orderType": "LIMIT",
+    "requestedAt": "2026-12-30T15:00:00+09:00",
+    "requestedPrice": 314685.0,
+    "quantityPct": 15.0,
+    "reason": "스윙 목표가 도달",
+    "sourceEntryKey": "20261218|stable|accumulation|018260",
+    "stageKey": "swing",
+    "finalStatus": "filled",
+    "activeFrom": "2026-12-30T15:00:00+09:00",
+    "activeUntil": "2026-12-30T15:00:00+09:00"
   }
 ]
