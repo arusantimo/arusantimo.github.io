@@ -1,12 +1,12 @@
 window.__MARKET_ANALYZE_RESULT__ = {
   "meta": {
-    "resultDate": "20261231",
-    "generatedAt": "2026-12-31T05:07:35+00:00",
+    "resultDate": "20270101",
+    "generatedAt": "2027-01-01T05:04:24+00:00",
     "schemaVersion": "1.2.2"
   },
   "data": {
-    "fx": 1333.88472,
-    "vix": 16.82,
+    "fx": 1329.66746,
+    "vix": 17.69,
     "sentiment": 0.6863460799714907,
     "gold": 4387.5,
     "disparity": 109.31730399857453,
@@ -347,18 +347,18 @@ window.__MARKET_ANALYZE_RESULT__ = {
           "compositeGrowthPct": 183.9,
           "availableRegions": 1
         },
-        "updatedAt": "2026-12-31T05:06:52+00:00"
+        "updatedAt": "2027-01-01T05:03:35+00:00"
       },
       "ipo": {
-        "score": 48.19,
+        "score": 47.71,
         "state": "watch",
         "critical": false,
         "label": "공모주 광풍",
-        "reason": "최근 4건 IPO의 평균 초과수익률 48.0%와 적자/비수익 100.0% (4/4 커버), IPO ETF의 QQQ 대비 20일 초과수익 0.0%를 반영했습니다. 수익성 프록시는 StockAnalysis EPS 4건 기반입니다. IPO ETF 상대강도는 일부 미수집(Yahoo 차트 다중 엔드포인트 실패 (query1.finance.yahoo.com: Yahoo 차트 JSON 파싱 실패 (Expecting value: line 1 column 1 (char 0)) · 응답 시작: Too Many Requests / query2.finance.yahoo.com: Yahoo 차트 JSON 파싱 실패 (Expecting value: line 1 column 1 (char 0)) · 응답 시작: Too Many Requests / query1.finance.yahoo.com: Yahoo spark JSON 파싱 실패 (Expecting value: line 1 column 1 (char 0)) · 응답 시작: Too Many Requests)) 상태라 점수를 보수적으로 유지합니다.",
+        "reason": "최근 4건 IPO의 평균 초과수익률 46.8%와 적자/비수익 100.0% (4/4 커버), IPO ETF의 QQQ 대비 20일 초과수익 0.0%를 반영했습니다. 수익성 프록시는 StockAnalysis EPS 4건 기반입니다. IPO ETF 상대강도는 일부 미수집(Yahoo 차트 다중 엔드포인트 실패 (query1.finance.yahoo.com: Yahoo 차트 JSON 파싱 실패 (Expecting value: line 1 column 1 (char 0)) · 응답 시작: Too Many Requests / query2.finance.yahoo.com: Yahoo 차트 JSON 파싱 실패 (Expecting value: line 1 column 1 (char 0)) · 응답 시작: Too Many Requests / query1.finance.yahoo.com: Yahoo spark JSON 파싱 실패 (Expecting value: line 1 column 1 (char 0)) · 응답 시작: Too Many Requests)) 상태라 점수를 보수적으로 유지합니다.",
         "metrics": {
           "sampleWindowDays": 90,
           "sampleCount": 4,
-          "avgFirstDayExcessReturnPct": 47.98,
+          "avgFirstDayExcessReturnPct": 46.77,
           "returnProxy": true,
           "lossMakingRatioPct": 100.0,
           "ipoEtfPrice": null,
@@ -378,7 +378,7 @@ window.__MARKET_ANALYZE_RESULT__ = {
           "profitabilityMethod": "negative EPS/net income proxy",
           "profitabilityMissingTickers": []
         },
-        "updatedAt": "2026-12-31T05:06:54+00:00"
+        "updatedAt": "2027-01-01T05:03:37+00:00"
       },
       "trash": {
         "score": 0.0,
@@ -417,7 +417,7 @@ window.__MARKET_ANALYZE_RESULT__ = {
         "updatedAt": "2026-05-27T05:55:11+00:00"
       }
     },
-    "bubbleIndex": 47.05,
+    "bubbleIndex": 46.93,
     "bubbleActiveFlagCount": 1,
     "bubbleCriticalTrigger": false,
     "bubbleCriticalReason": "Critical Trigger 미발동 · BI 47 / active 1개",
@@ -437,12 +437,12 @@ window.__MARKET_ANALYZE_RESULT__ = {
     "fx": {
       "state": "ok",
       "source": "open.er-api.com",
-      "message": "원/달러 환율 1,333.885원 수집"
+      "message": "원/달러 환율 1,329.667원 수집"
     },
     "vix": {
       "state": "ok",
       "source": "cdn.cboe.com",
-      "message": "CBOE VIX 16.82 수집"
+      "message": "CBOE VIX 17.69 수집"
     },
     "gold": {
       "state": "partial",
@@ -492,13 +492,13 @@ window.__MARKET_ANALYZE_RESULT__ = {
     "anchor": {
       "export": {
         "state": "partial",
-        "source": "store/results/result-20261230.js · store/results/result-20261229.js · store/results/result-20261228.js · store/results/result-20261225.js · store/results/result-20261224.js · store/results/result-20261223.js · store/results/result-20261222.js · tradingeconomics.com",
-        "message": "공개 수출 소스 수집 실패 · 최근 성공 생성본 사용 (2026-12-30T05:15:34+00:00)"
+        "source": "store/results/result-20261231.js · store/results/result-20261230.js · store/results/result-20261229.js · store/results/result-20261228.js · store/results/result-20261225.js · store/results/result-20261224.js · store/results/result-20261223.js · store/results/result-20261222.js · tradingeconomics.com",
+        "message": "공개 수출 소스 수집 실패 · 최근 성공 생성본 사용 (2026-12-31T05:07:35+00:00)"
       },
       "earnings": {
-        "state": "ok",
-        "source": "opendart.fss.or.kr",
-        "message": "실적 breadth 12/12종목 반영 · 2026 3Q"
+        "state": "partial",
+        "source": "store/results/result-20261231.js · opendart.fss.or.kr",
+        "message": "실적 breadth 수집 실패 (DART 재무 데이터 확보 실패) · 최근 성공 생성본 사용 (2026-12-31T05:07:35+00:00)"
       },
       "broadening": {
         "state": "ok",
@@ -512,12 +512,12 @@ window.__MARKET_ANALYZE_RESULT__ = {
       },
       "valuation": {
         "state": "partial",
-        "source": "store/results/result-20261230.js · store/results/result-20261229.js · store/results/result-20261228.js · store/results/result-20261225.js · store/results/result-20261224.js · store/results/result-20261223.js · store/results/result-20261222.js · store/results/result-20261221.js · store/results/result-20261218.js · store/results/result-20261217.js · store/results/result-20261216.js · store/results/result-20261215.js · store/results/result-20261214.js · store/results/result-20261211.js · store/results/result-20261210.js · store/results/result-20261209.js · store/results/result-20261208.js · store/results/result-20261207.js · store/results/result-20261204.js · store/results/result-20261203.js · store/results/result-20261202.js · store/results/result-20261201.js · store/results/result-20261130.js · store/results/result-20261127.js · store/results/result-20261126.js · store/results/result-20261125.js · store/results/result-20261124.js · store/results/result-20261123.js · store/results/result-20261120.js · store/results/result-20261119.js · store/results/result-20261118.js · store/results/result-20261117.js · store/results/result-20261116.js · store/results/result-20261113.js · store/results/result-20261112.js · store/results/result-20261111.js · store/results/result-20261110.js · store/results/result-20261109.js · store/results/result-20261106.js · store/results/result-20261105.js · store/results/result-20261104.js · store/results/result-20261103.js · store/results/result-20261102.js · store/results/result-20261030.js · store/results/result-20261029.js · store/results/result-20261028.js · store/results/result-20261027.js · store/results/result-20261026.js · store/results/result-20261023.js · store/results/result-20261022.js · store/results/result-20261021.js · store/results/result-20261020.js · store/results/result-20261019.js · store/results/result-20261016.js · store/results/result-20261015.js · store/results/result-20261014.js · store/results/result-20261013.js · store/results/result-20261012.js · store/results/result-20261009.js · store/results/result-20261008.js · store/results/result-20261007.js · store/results/result-20261006.js · store/results/result-20261005.js · store/results/result-20261002.js · store/results/result-20261001.js · store/results/result-20260930.js · store/results/result-20260929.js · store/results/result-20260928.js · store/results/result-20260925.js · store/results/result-20260924.js · store/results/result-20260923.js · store/results/result-20260922.js · store/results/result-20260921.js · store/results/result-20260918.js · store/results/result-20260917.js · store/results/result-20260916.js · store/results/result-20260915.js · store/results/result-20260914.js · store/results/result-20260911.js · store/results/result-20260910.js · finance.naver.com",
-        "message": "밸류에이션 안정도 수집 실패 (유효 Fwd PER 없음) · 최근 성공 생성본 사용 (2026-12-30T05:15:34+00:00)"
+        "source": "store/results/result-20261231.js · store/results/result-20261230.js · store/results/result-20261229.js · store/results/result-20261228.js · store/results/result-20261225.js · store/results/result-20261224.js · store/results/result-20261223.js · store/results/result-20261222.js · store/results/result-20261221.js · store/results/result-20261218.js · store/results/result-20261217.js · store/results/result-20261216.js · store/results/result-20261215.js · store/results/result-20261214.js · store/results/result-20261211.js · store/results/result-20261210.js · store/results/result-20261209.js · store/results/result-20261208.js · store/results/result-20261207.js · store/results/result-20261204.js · store/results/result-20261203.js · store/results/result-20261202.js · store/results/result-20261201.js · store/results/result-20261130.js · store/results/result-20261127.js · store/results/result-20261126.js · store/results/result-20261125.js · store/results/result-20261124.js · store/results/result-20261123.js · store/results/result-20261120.js · store/results/result-20261119.js · store/results/result-20261118.js · store/results/result-20261117.js · store/results/result-20261116.js · store/results/result-20261113.js · store/results/result-20261112.js · store/results/result-20261111.js · store/results/result-20261110.js · store/results/result-20261109.js · store/results/result-20261106.js · store/results/result-20261105.js · store/results/result-20261104.js · store/results/result-20261103.js · store/results/result-20261102.js · store/results/result-20261030.js · store/results/result-20261029.js · store/results/result-20261028.js · store/results/result-20261027.js · store/results/result-20261026.js · store/results/result-20261023.js · store/results/result-20261022.js · store/results/result-20261021.js · store/results/result-20261020.js · store/results/result-20261019.js · store/results/result-20261016.js · store/results/result-20261015.js · store/results/result-20261014.js · store/results/result-20261013.js · store/results/result-20261012.js · store/results/result-20261009.js · store/results/result-20261008.js · store/results/result-20261007.js · store/results/result-20261006.js · store/results/result-20261005.js · store/results/result-20261002.js · store/results/result-20261001.js · store/results/result-20260930.js · store/results/result-20260929.js · store/results/result-20260928.js · store/results/result-20260925.js · store/results/result-20260924.js · store/results/result-20260923.js · store/results/result-20260922.js · store/results/result-20260921.js · store/results/result-20260918.js · store/results/result-20260917.js · store/results/result-20260916.js · store/results/result-20260915.js · store/results/result-20260914.js · store/results/result-20260911.js · store/results/result-20260910.js · finance.naver.com",
+        "message": "밸류에이션 안정도 수집 실패 (유효 Fwd PER 없음) · 최근 성공 생성본 사용 (2026-12-31T05:07:35+00:00)"
       },
       "support": {
         "state": "partial",
-        "source": "broadening-proxy · store/results/result-20261230.js · store/results/result-20261229.js · store/results/result-20261228.js · store/results/result-20261225.js · store/results/result-20261224.js · store/results/result-20261223.js · store/results/result-20261222.js · store/results/result-20261221.js · store/results/result-20261218.js · store/results/result-20261217.js · store/results/result-20261216.js · store/results/result-20261215.js · store/results/result-20261214.js · store/results/result-20261211.js · store/results/result-20261210.js · store/results/result-20261209.js · store/results/result-20261208.js · store/results/result-20261207.js · store/results/result-20261204.js · store/results/result-20261203.js · store/results/result-20261202.js · store/results/result-20261201.js · store/results/result-20261130.js · store/results/result-20261127.js · store/results/result-20261126.js · store/results/result-20261125.js · store/results/result-20261124.js · store/results/result-20261123.js · store/results/result-20261120.js · store/results/result-20261119.js · store/results/result-20261118.js · store/results/result-20261117.js · store/results/result-20261116.js · store/results/result-20261113.js · store/results/result-20261112.js · store/results/result-20261111.js · store/results/result-20261110.js · store/results/result-20261109.js · store/results/result-20261106.js · store/results/result-20261105.js · store/results/result-20261104.js · store/results/result-20261103.js · store/results/result-20261102.js · store/results/result-20261030.js · store/results/result-20261029.js · store/results/result-20261028.js · store/results/result-20261027.js · store/results/result-20261026.js · store/results/result-20261023.js · store/results/result-20261022.js · store/results/result-20261021.js · store/results/result-20261020.js · store/results/result-20261019.js · store/results/result-20261016.js · store/results/result-20261015.js · store/results/result-20261014.js · store/results/result-20261013.js · store/results/result-20261012.js · store/results/result-20261009.js · store/results/result-20261008.js · store/results/result-20261007.js · store/results/result-20261006.js · store/results/result-20261005.js · store/results/result-20261002.js · store/results/result-20261001.js · store/results/result-20260930.js · store/results/result-20260929.js · store/results/result-20260928.js · store/results/result-20260925.js · store/results/result-20260924.js · store/results/result-20260923.js · store/results/result-20260922.js · store/results/result-20260921.js · store/results/result-20260918.js · store/results/result-20260917.js · store/results/result-20260916.js · store/results/result-20260915.js · store/results/result-20260914.js · store/results/result-20260911.js · store/results/result-20260910.js · finance.naver.com",
+        "source": "broadening-proxy · store/results/result-20261231.js · store/results/result-20261230.js · store/results/result-20261229.js · store/results/result-20261228.js · store/results/result-20261225.js · store/results/result-20261224.js · store/results/result-20261223.js · store/results/result-20261222.js · store/results/result-20261221.js · store/results/result-20261218.js · store/results/result-20261217.js · store/results/result-20261216.js · store/results/result-20261215.js · store/results/result-20261214.js · store/results/result-20261211.js · store/results/result-20261210.js · store/results/result-20261209.js · store/results/result-20261208.js · store/results/result-20261207.js · store/results/result-20261204.js · store/results/result-20261203.js · store/results/result-20261202.js · store/results/result-20261201.js · store/results/result-20261130.js · store/results/result-20261127.js · store/results/result-20261126.js · store/results/result-20261125.js · store/results/result-20261124.js · store/results/result-20261123.js · store/results/result-20261120.js · store/results/result-20261119.js · store/results/result-20261118.js · store/results/result-20261117.js · store/results/result-20261116.js · store/results/result-20261113.js · store/results/result-20261112.js · store/results/result-20261111.js · store/results/result-20261110.js · store/results/result-20261109.js · store/results/result-20261106.js · store/results/result-20261105.js · store/results/result-20261104.js · store/results/result-20261103.js · store/results/result-20261102.js · store/results/result-20261030.js · store/results/result-20261029.js · store/results/result-20261028.js · store/results/result-20261027.js · store/results/result-20261026.js · store/results/result-20261023.js · store/results/result-20261022.js · store/results/result-20261021.js · store/results/result-20261020.js · store/results/result-20261019.js · store/results/result-20261016.js · store/results/result-20261015.js · store/results/result-20261014.js · store/results/result-20261013.js · store/results/result-20261012.js · store/results/result-20261009.js · store/results/result-20261008.js · store/results/result-20261007.js · store/results/result-20261006.js · store/results/result-20261005.js · store/results/result-20261002.js · store/results/result-20261001.js · store/results/result-20260930.js · store/results/result-20260929.js · store/results/result-20260928.js · store/results/result-20260925.js · store/results/result-20260924.js · store/results/result-20260923.js · store/results/result-20260922.js · store/results/result-20260921.js · store/results/result-20260918.js · store/results/result-20260917.js · store/results/result-20260916.js · store/results/result-20260915.js · store/results/result-20260914.js · store/results/result-20260911.js · store/results/result-20260910.js · finance.naver.com",
         "message": "업종 확산 34/50 · 밸류에이션 0/50 · 업종 프록시 확산 69% (비주도주 20일 수익률/20일선 breadth 기반 업종 프록시) · 가중 Fwd PER 14.1배 > 13.0배"
       }
     },
