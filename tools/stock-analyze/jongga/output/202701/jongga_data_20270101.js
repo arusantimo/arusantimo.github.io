@@ -1,7 +1,7 @@
 window.JONGGA_DAILY_DATA = window.JONGGA_DAILY_DATA || {};
 window.JONGGA_DAILY_DATA["2027-01-01"] = {
   "schemaVersion": "jongga_result.v1",
-  "generatedAt": "2027-01-01T06:04:48+00:00",
+  "generatedAt": "2027-01-01T08:42:38+00:00",
   "variant": "stable",
   "payloadSourceMode": "live",
   "rebuildable": true,
@@ -14,7 +14,7 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
         "투자 주의"
       ],
       "sources": [
-        "kind"
+        "toss"
       ],
       "status": "confirmed"
     }
@@ -25,50 +25,70 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
       "total": 24,
       "failed": 0,
       "stale": 0,
-      "manual": 11,
-      "fallback": 0,
+      "manual": 12,
+      "fallback": 1,
       "slots": 1
     },
     "failedKeys": [
-      "toss 273940: HTTP Error 400: Bad Request",
       "toss 053800: HTTP Error 400: Bad Request",
-      "toss 263860: HTTP Error 400: Bad Request",
+      "toss 064400: HTTP Error 400: Bad Request",
+      "toss 009150: HTTP Error 400: Bad Request",
       "toss 005930: HTTP Error 400: Bad Request",
       "toss 000660: HTTP Error 400: Bad Request",
-      "toss 009150: HTTP Error 400: Bad Request",
+      "toss 273940: HTTP Error 400: Bad Request",
+      "toss 263860: HTTP Error 400: Bad Request",
       "toss 480200: HTTP Error 400: Bad Request",
-      "toss 064400: HTTP Error 400: Bad Request",
-      "toss 402340: HTTP Error 400: Bad Request",
-      "toss 207940: HTTP Error 400: Bad Request",
       "toss 178320: HTTP Error 400: Bad Request",
+      "toss 018260: HTTP Error 400: Bad Request",
+      "toss 402340: HTTP Error 400: Bad Request",
       "toss 054920: HTTP Error 400: Bad Request",
+      "toss 006400: HTTP Error 400: Bad Request",
+      "toss 207940: HTTP Error 400: Bad Request",
       "toss 100790: HTTP Error 400: Bad Request",
       "toss 068270: HTTP Error 400: Bad Request",
-      "toss 018260: HTTP Error 400: Bad Request",
-      "toss 006400: HTTP Error 400: Bad Request",
-      "toss 203650: HTTP Error 400: Bad Request",
-      "toss 035420: HTTP Error 400: Bad Request",
+      "toss 053300: HTTP Error 400: Bad Request",
+      "toss 005380: HTTP Error 400: Bad Request",
+      "toss 356680: HTTP Error 400: Bad Request",
       "toss 028050: HTTP Error 400: Bad Request",
       "toss 009830: HTTP Error 400: Bad Request",
-      "toss 005380: HTTP Error 400: Bad Request",
-      "toss 053300: HTTP Error 400: Bad Request",
-      "toss 356680: HTTP Error 400: Bad Request",
+      "toss 035420: HTTP Error 400: Bad Request",
+      "toss 203650: HTTP Error 400: Bad Request",
       "toss 450080: HTTP Error 400: Bad Request",
-      "news 178320: HTTP Error 410: 410",
-      "news 480200: HTTP Error 410: 410",
+      "kind 480200: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 064400: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 178320: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 018260: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 006400: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 207940: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 100790: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 009830: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 450080: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 263860: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 207940: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "kind 064400: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "blacklist kind 207940: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "blacklist kind 064400: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "blacklist kind 178320: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "blacklist kind 402340: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
+      "blacklist kind 263860: Page.fill: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#AKCKwdTop\")\n",
       "news 064400: HTTP Error 410: 410",
+      "news 178320: HTTP Error 410: 410",
       "news 018260: HTTP Error 410: 410",
+      "news 480200: HTTP Error 410: 410",
       "news 006400: HTTP Error 410: 410",
-      "news 207940: HTTP Error 410: 410",
       "news 009830: HTTP Error 410: 410",
+      "news 207940: HTTP Error 410: 410",
       "news 100790: HTTP Error 410: 410",
       "news 450080: HTTP Error 410: 410"
     ],
     "staleKeys": [],
     "manualKeys": [
-      "toss_metrics"
+      "toss_metrics",
+      "event_filters"
     ],
-    "fallbackKeys": [],
+    "fallbackKeys": [
+      "overtime_price"
+    ],
     "providerHealth": {
       "naver_mobile": {
         "ok": 24
@@ -77,7 +97,7 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
         "ok": 24
       },
       "naver_integration_schedule": {
-        "ok": 10
+        "ok": 0
       },
       "yahoo_chart": {
         "ok": 5,
@@ -96,7 +116,7 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
         "ok": 0
       },
       "kind_playwright_disclosure": {
-        "ok": 10
+        "ok": 0
       },
       "naver_item_news": {
         "ok": 9
@@ -104,17 +124,29 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
       "cnbc_quote": {
         "ok": 1
       },
+      "naver_overtime_board": {
+        "fallback": 1
+      },
       "krx_pykrx_short_balance": {
         "ok": 13
       }
     },
-    "fallbackUsage": [],
+    "fallbackUsage": [
+      {
+        "key": "overtime_price",
+        "provider": "naver_overtime_board",
+        "layer": "session_close",
+        "fallbackLevel": 1,
+        "confidence": 0.4,
+        "stale": false
+      }
+    ],
     "collectionLog": [
       {
         "step": "vkospi_quote",
         "label": "VKOSPI 수집",
         "status": "ok",
-        "durationMs": 908.0,
+        "durationMs": 2317.2,
         "detail": "VKOSPI",
         "count": 1
       },
@@ -122,7 +154,7 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
         "step": "macro_quotes",
         "label": "글로벌 매크로 지표 수집",
         "status": "ok",
-        "durationMs": 623.2,
+        "durationMs": 357.0,
         "detail": "Yahoo chart 5종",
         "count": 5
       },
@@ -130,35 +162,43 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
         "step": "gap_score",
         "label": "갭 스코어 계산",
         "status": "ok",
-        "durationMs": 0.0,
+        "durationMs": 0.1,
         "detail": "G-E 🔴"
       },
       {
         "step": "kospi_history",
         "label": "KOSPI 히스토리 수집",
         "status": "ok",
-        "durationMs": 1757.2,
+        "durationMs": 1337.8,
         "count": 90
       },
       {
         "step": "market_context",
         "label": "시장 레짐 계산",
         "status": "ok",
-        "durationMs": 669.9,
+        "durationMs": 800.5,
         "detail": "박스권 ⚠️ (거시 완충)"
       },
       {
         "step": "top_trading",
         "label": "거래대금 상위 종목 수집",
         "status": "ok",
-        "durationMs": 53965.0,
+        "durationMs": 45014.0,
         "count": 24
+      },
+      {
+        "step": "overtime_price",
+        "label": "시간외 단일가 종가 보강",
+        "status": "fallback",
+        "durationMs": 952.4,
+        "detail": "정규장 종가로 대체",
+        "count": 0
       },
       {
         "step": "short_balance_trend",
         "label": "대차잔고(공매도) 추이 보강 (대형주)",
         "status": "ok",
-        "durationMs": 35398.0,
+        "durationMs": 30734.0,
         "detail": "후보 13종목 중 13건 수집",
         "count": 13
       },
@@ -166,7 +206,7 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
         "step": "stock_snapshots",
         "label": "종목 상세 스냅샷 수집",
         "status": "ok",
-        "durationMs": 7806.3,
+        "durationMs": 7326.1,
         "detail": "성공 24 / 실패 0",
         "count": 24
       },
@@ -174,7 +214,7 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
         "step": "http_enrichment",
         "label": "토스 API 보강 수집",
         "status": "partial",
-        "durationMs": 8331.3,
+        "durationMs": 5604.6,
         "detail": "direct-http · 체결강도 0 / 호가 0 / 틱프록시 0",
         "count": 24
       },
@@ -182,17 +222,17 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
         "step": "entry_scoring",
         "label": "전략별 후보 계산",
         "status": "ok",
-        "durationMs": 36701.7,
+        "durationMs": 273047.1,
         "detail": "pullback 3, breakout 1, accumulation 3, reversal 3",
         "count": 10
       },
       {
         "step": "browser_enrichment",
         "label": "KIND 브라우저 보강",
-        "status": "ok",
-        "durationMs": 6280.6,
-        "detail": "playwright-chromium · KIND 1",
-        "count": 1
+        "status": "partial",
+        "durationMs": 90739.1,
+        "detail": "playwright-chromium · KIND 0",
+        "count": 3
       },
       {
         "step": "pullback_news_enrichment",
@@ -205,8 +245,8 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
       {
         "step": "blacklist_check",
         "label": "공매도 과열·투자 주의 검증",
-        "status": "ok",
-        "durationMs": 33226.8,
+        "status": "partial",
+        "durationMs": 162641.2,
         "detail": "확정 1 · 미확인 0",
         "count": 10
       }
@@ -636,13 +676,7 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
               "뉴스 수집 실패: HTTP Error 410: 410"
             ],
             "toss": {},
-            "eventFilter": {
-              "blocked": false,
-              "earningsDays": null,
-              "corporateActionDays": null,
-              "note": "KIND 최근공시 2026-12-31까지 위험 공시 없음",
-              "source": "kind_playwright_recent_disclosure"
-            },
+            "eventFilter": {},
             "pullbackContext": {
               "support": {
                 "summary": "주지지 1,394,723원 (12.17% 아래) · 강도 90점 · family 3개 · 수평 지지·스윙로우 군집·매물대 지지",
@@ -1103,11 +1137,24 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                     "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
                     "예: 101.5 처럼 숫자만 붙여넣습니다."
                   ]
+                },
+                {
+                  "fieldKey": "eventFilter",
+                  "label": "실적/기업행사 필터",
+                  "sourceName": "KIND 공시",
+                  "sourceUrl": "https://kind.krx.co.kr/disclosure/disclosurecompany.do?method=searchDisclosureCompanyMain",
+                  "copyHint": "실적 발표와 분할/합병/배당락까지 남은 일수만 입력하거나 차단을 체크합니다.",
+                  "instructions": [
+                    "KIND 공시에서 삼성바이오로직스 (207940) 종목 공시를 조회합니다.",
+                    "실적 발표 예정일, 분할/합병/배당락 일정을 확인합니다.",
+                    "남은 일수를 입력하거나 위험 이벤트가 임박했으면 차단을 체크합니다."
+                  ]
                 }
               ],
               "missingFieldCodes": [
                 "toss.avgStrength",
-                "toss.lastHourAvgStrength"
+                "toss.lastHourAvgStrength",
+                "eventFilter"
               ],
               "summary": "수동 입력이 필요한 필드만 남겨둔 항목입니다.",
               "source": "browser_manual_override"
@@ -1473,12 +1520,12 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                 "supplyTrendScore": 2.0,
                 "shortBalanceChangePct": -6.09488141921868
               },
-              "evaluatedAt": "2027-01-01T15:04:09+09:00",
+              "evaluatedAt": "2027-01-01T17:38:24+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 2,
@@ -1722,13 +1769,7 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
               "뉴스 수집 실패: HTTP Error 410: 410"
             ],
             "toss": {},
-            "eventFilter": {
-              "blocked": false,
-              "earningsDays": null,
-              "corporateActionDays": null,
-              "note": "KIND 최근공시 2026-12-30까지 위험 공시 없음",
-              "source": "kind_playwright_recent_disclosure"
-            },
+            "eventFilter": {},
             "pullbackContext": {
               "support": {
                 "summary": "주지지 96,730원 (9.77% 아래) · 강도 65점 · family 4개 · 수평 지지·매물대 지지",
@@ -2348,11 +2389,24 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                     "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
                     "예: 101.5 처럼 숫자만 붙여넣습니다."
                   ]
+                },
+                {
+                  "fieldKey": "eventFilter",
+                  "label": "실적/기업행사 필터",
+                  "sourceName": "KIND 공시",
+                  "sourceUrl": "https://kind.krx.co.kr/disclosure/disclosurecompany.do?method=searchDisclosureCompanyMain",
+                  "copyHint": "실적 발표와 분할/합병/배당락까지 남은 일수만 입력하거나 차단을 체크합니다.",
+                  "instructions": [
+                    "KIND 공시에서 LG씨엔에스 (064400) 종목 공시를 조회합니다.",
+                    "실적 발표 예정일, 분할/합병/배당락 일정을 확인합니다.",
+                    "남은 일수를 입력하거나 위험 이벤트가 임박했으면 차단을 체크합니다."
+                  ]
                 }
               ],
               "missingFieldCodes": [
                 "toss.avgStrength",
-                "toss.lastHourAvgStrength"
+                "toss.lastHourAvgStrength",
+                "eventFilter"
               ],
               "summary": "수동 입력이 필요한 필드만 남겨둔 항목입니다.",
               "source": "browser_manual_override"
@@ -2717,12 +2771,12 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                 "supplyTrendScore": 2.0,
                 "shortBalanceChangePct": -22.74868435159691
               },
-              "evaluatedAt": "2027-01-01T15:04:09+09:00",
+              "evaluatedAt": "2027-01-01T17:38:24+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 3,
@@ -2967,13 +3021,7 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
               "대차잔고 추이 데이터 부족 (대형주만 수집)"
             ],
             "toss": {},
-            "eventFilter": {
-              "blocked": false,
-              "earningsDays": null,
-              "corporateActionDays": null,
-              "note": "KIND 최근공시 2026-12-30까지 위험 공시 없음",
-              "source": "kind_playwright_recent_disclosure"
-            },
+            "eventFilter": {},
             "pullbackContext": {
               "support": {
                 "summary": "주지지 32,340원 (14.89% 아래) · 강도 65점 · family 4개 · 수평 지지·매물대 지지",
@@ -3554,11 +3602,24 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                     "종가 직전 최근 1시간 구간의 체결강도 평균을 확인합니다.",
                     "예: 101.5 처럼 숫자만 붙여넣습니다."
                   ]
+                },
+                {
+                  "fieldKey": "eventFilter",
+                  "label": "실적/기업행사 필터",
+                  "sourceName": "KIND 공시",
+                  "sourceUrl": "https://kind.krx.co.kr/disclosure/disclosurecompany.do?method=searchDisclosureCompanyMain",
+                  "copyHint": "실적 발표와 분할/합병/배당락까지 남은 일수만 입력하거나 차단을 체크합니다.",
+                  "instructions": [
+                    "KIND 공시에서 서진시스템 (178320) 종목 공시를 조회합니다.",
+                    "실적 발표 예정일, 분할/합병/배당락 일정을 확인합니다.",
+                    "남은 일수를 입력하거나 위험 이벤트가 임박했으면 차단을 체크합니다."
+                  ]
                 }
               ],
               "missingFieldCodes": [
                 "toss.avgStrength",
-                "toss.lastHourAvgStrength"
+                "toss.lastHourAvgStrength",
+                "eventFilter"
               ],
               "summary": "수동 입력이 필요한 필드만 남겨둔 항목입니다.",
               "source": "browser_manual_override"
@@ -3925,12 +3986,12 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                 "foreignRate": 12.96,
                 "supplyTrendScore": 4.0
               },
-              "evaluatedAt": "2027-01-01T15:04:09+09:00",
+              "evaluatedAt": "2027-01-01T17:38:24+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           }
         ],
         "breakout": [
@@ -4617,12 +4678,12 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                 "foreignRate": 12.96,
                 "supplyTrendScore": 4.0
               },
-              "evaluatedAt": "2027-01-01T15:04:09+09:00",
+              "evaluatedAt": "2027-01-01T17:38:24+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           }
         ],
         "accumulation": [
@@ -5390,12 +5451,12 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                 "supplyTrendScore": 2.0,
                 "shortBalanceChangePct": -22.74868435159691
               },
-              "evaluatedAt": "2027-01-01T15:04:09+09:00",
+              "evaluatedAt": "2027-01-01T17:38:24+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 2,
@@ -6162,12 +6223,12 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                 "supplyTrendScore": 2.0,
                 "shortBalanceChangePct": -6.09488141921868
               },
-              "evaluatedAt": "2027-01-01T15:04:09+09:00",
+              "evaluatedAt": "2027-01-01T17:38:24+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 3,
@@ -6933,12 +6994,12 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                 "supplyTrendScore": 0.0,
                 "shortBalanceChangePct": -14.465158670975226
               },
-              "evaluatedAt": "2027-01-01T15:04:09+09:00",
+              "evaluatedAt": "2027-01-01T17:38:24+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           }
         ],
         "reversal": [
@@ -7038,8 +7099,8 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
               },
               {
                 "code": "F3",
-                "status": "✅",
-                "note": "KIND 최근공시 2026-12-30까지 위험 공시 없음",
+                "status": "⚠️",
+                "note": "실적/배당/분할 일정 수동 확인 필요",
                 "evalStatus": "manual_required"
               },
               {
@@ -7141,7 +7202,8 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
             "notes": [
               "토스 체결강도 미반영",
               "마지막 1시간 체결강도 미반영",
-              "호가잔량 미반영"
+              "호가잔량 미반영",
+              "기업 이벤트 필터는 미반영"
             ],
             "manualInput": {
               "required": true,
@@ -7181,23 +7243,30 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                     "총 매수잔량과 총 매도잔량을 확인합니다.",
                     "매수잔량을 매도잔량으로 나눈 비율만 입력합니다. 예: 1.08"
                   ]
+                },
+                {
+                  "fieldKey": "eventFilter",
+                  "label": "실적/기업행사 필터",
+                  "sourceName": "KIND 공시",
+                  "sourceUrl": "https://kind.krx.co.kr/disclosure/disclosurecompany.do?method=searchDisclosureCompanyMain",
+                  "copyHint": "실적 발표와 분할/합병/배당락까지 남은 일수만 입력하거나 차단을 체크합니다.",
+                  "instructions": [
+                    "KIND 공시에서 지니언스 (263860) 종목 공시를 조회합니다.",
+                    "실적 발표 예정일, 분할/합병/배당락 일정을 확인합니다.",
+                    "남은 일수를 입력하거나 위험 이벤트가 임박했으면 차단을 체크합니다."
+                  ]
                 }
               ],
               "missingFieldCodes": [
                 "toss.avgStrength",
                 "toss.lastHourAvgStrength",
-                "orderbook.bidAskRatio"
+                "orderbook.bidAskRatio",
+                "eventFilter"
               ],
               "summary": "수동 입력이 필요한 필드만 남겨둔 항목입니다.",
               "source": "browser_manual_override"
             },
-            "eventFilter": {
-              "blocked": false,
-              "earningsDays": null,
-              "corporateActionDays": null,
-              "note": "KIND 최근공시 2026-12-30까지 위험 공시 없음",
-              "source": "kind_playwright_recent_disclosure"
-            },
+            "eventFilter": null,
             "intraday30m": {
               "available": true,
               "signal": false,
@@ -7514,12 +7583,12 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                 "foreignRate": 12.86,
                 "supplyTrendScore": -2.0
               },
-              "evaluatedAt": "2027-01-01T15:04:09+09:00",
+              "evaluatedAt": "2027-01-01T17:38:24+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSDAQ",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 2,
@@ -7617,9 +7686,9 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
               },
               {
                 "code": "F3",
-                "status": "✅",
-                "note": "KIND 최근공시 2026-12-31까지 위험 공시 없음",
-                "evalStatus": "met"
+                "status": "⚠️",
+                "note": "실적/배당/분할 일정 수동 확인 필요",
+                "evalStatus": "manual_required"
               },
               {
                 "code": "F4",
@@ -7720,7 +7789,8 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
             "notes": [
               "토스 체결강도 미반영",
               "마지막 1시간 체결강도 미반영",
-              "호가잔량 미반영"
+              "호가잔량 미반영",
+              "기업 이벤트 필터는 미반영"
             ],
             "manualInput": {
               "required": true,
@@ -7760,23 +7830,30 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                     "총 매수잔량과 총 매도잔량을 확인합니다.",
                     "매수잔량을 매도잔량으로 나눈 비율만 입력합니다. 예: 1.08"
                   ]
+                },
+                {
+                  "fieldKey": "eventFilter",
+                  "label": "실적/기업행사 필터",
+                  "sourceName": "KIND 공시",
+                  "sourceUrl": "https://kind.krx.co.kr/disclosure/disclosurecompany.do?method=searchDisclosureCompanyMain",
+                  "copyHint": "실적 발표와 분할/합병/배당락까지 남은 일수만 입력하거나 차단을 체크합니다.",
+                  "instructions": [
+                    "KIND 공시에서 삼성바이오로직스 (207940) 종목 공시를 조회합니다.",
+                    "실적 발표 예정일, 분할/합병/배당락 일정을 확인합니다.",
+                    "남은 일수를 입력하거나 위험 이벤트가 임박했으면 차단을 체크합니다."
+                  ]
                 }
               ],
               "missingFieldCodes": [
                 "toss.avgStrength",
                 "toss.lastHourAvgStrength",
-                "orderbook.bidAskRatio"
+                "orderbook.bidAskRatio",
+                "eventFilter"
               ],
               "summary": "수동 입력이 필요한 필드만 남겨둔 항목입니다.",
               "source": "browser_manual_override"
             },
-            "eventFilter": {
-              "blocked": false,
-              "earningsDays": null,
-              "corporateActionDays": null,
-              "note": "KIND 최근공시 2026-12-31까지 위험 공시 없음",
-              "source": "kind_playwright_recent_disclosure"
-            },
+            "eventFilter": null,
             "intraday30m": {
               "available": true,
               "signal": false,
@@ -8093,12 +8170,12 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                 "supplyTrendScore": 2.0,
                 "shortBalanceChangePct": -6.09488141921868
               },
-              "evaluatedAt": "2027-01-01T15:04:09+09:00",
+              "evaluatedAt": "2027-01-01T17:38:24+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           },
           {
             "rank": 3,
@@ -8196,9 +8273,9 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
               },
               {
                 "code": "F3",
-                "status": "✅",
-                "note": "KIND 최근공시 2026-12-30까지 위험 공시 없음",
-                "evalStatus": "met"
+                "status": "⚠️",
+                "note": "실적/배당/분할 일정 수동 확인 필요",
+                "evalStatus": "manual_required"
               },
               {
                 "code": "F4",
@@ -8299,7 +8376,8 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
             "notes": [
               "토스 체결강도 미반영",
               "마지막 1시간 체결강도 미반영",
-              "호가잔량 미반영"
+              "호가잔량 미반영",
+              "기업 이벤트 필터는 미반영"
             ],
             "manualInput": {
               "required": true,
@@ -8339,23 +8417,30 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                     "총 매수잔량과 총 매도잔량을 확인합니다.",
                     "매수잔량을 매도잔량으로 나눈 비율만 입력합니다. 예: 1.08"
                   ]
+                },
+                {
+                  "fieldKey": "eventFilter",
+                  "label": "실적/기업행사 필터",
+                  "sourceName": "KIND 공시",
+                  "sourceUrl": "https://kind.krx.co.kr/disclosure/disclosurecompany.do?method=searchDisclosureCompanyMain",
+                  "copyHint": "실적 발표와 분할/합병/배당락까지 남은 일수만 입력하거나 차단을 체크합니다.",
+                  "instructions": [
+                    "KIND 공시에서 LG씨엔에스 (064400) 종목 공시를 조회합니다.",
+                    "실적 발표 예정일, 분할/합병/배당락 일정을 확인합니다.",
+                    "남은 일수를 입력하거나 위험 이벤트가 임박했으면 차단을 체크합니다."
+                  ]
                 }
               ],
               "missingFieldCodes": [
                 "toss.avgStrength",
                 "toss.lastHourAvgStrength",
-                "orderbook.bidAskRatio"
+                "orderbook.bidAskRatio",
+                "eventFilter"
               ],
               "summary": "수동 입력이 필요한 필드만 남겨둔 항목입니다.",
               "source": "browser_manual_override"
             },
-            "eventFilter": {
-              "blocked": false,
-              "earningsDays": null,
-              "corporateActionDays": null,
-              "note": "KIND 최근공시 2026-12-30까지 위험 공시 없음",
-              "source": "kind_playwright_recent_disclosure"
-            },
+            "eventFilter": null,
             "intraday30m": {
               "available": true,
               "signal": false,
@@ -8672,12 +8757,12 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
                 "supplyTrendScore": 2.0,
                 "shortBalanceChangePct": -22.74868435159691
               },
-              "evaluatedAt": "2027-01-01T15:04:09+09:00",
+              "evaluatedAt": "2027-01-01T17:38:24+09:00",
               "source": "jongga_analysis"
             },
             "stockExchangeName": "KOSPI",
-            "analysisSession": "1500",
-            "analysisSessionLabel": "3시 분석"
+            "analysisSession": "1730",
+            "analysisSessionLabel": "5시반 분석"
           }
         ],
         "swing": []
@@ -8695,10 +8780,11 @@ window.JONGGA_DAILY_DATA["2027-01-01"] = {
   "analysisDate": "2027-01-01",
   "pointInTime": true,
   "pointInTimeStatus": "confirmed",
-  "analysisSession": "1500",
-  "analysisSessionLabel": "3시 분석",
+  "analysisSession": "1730",
+  "analysisSessionLabel": "5시반 분석",
   "sessionSources": [
-    "1500"
+    "1500",
+    "1730"
   ],
   "rescoreMeta": {
     "rescoredRules": {

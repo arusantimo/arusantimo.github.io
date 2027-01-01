@@ -9,7 +9,7 @@ window.JONGGA_HISTORY_INDEX = [
     "inputArchiveVersion": "jongga_inputs.v1",
     "payloadSourceMode": "live",
     "rebuildable": true,
-    "generatedAt": "2027-01-01T06:04:48+00:00",
+    "generatedAt": "2027-01-01T08:42:38+00:00",
     "pointInTime": true,
     "pointInTimeStatus": "confirmed",
     "status": "partial",
@@ -159,7 +159,7 @@ window.JONGGA_HISTORY_INDEX = [
           "투자 주의"
         ],
         "sources": [
-          "kind"
+          "toss"
         ],
         "status": "confirmed"
       }
